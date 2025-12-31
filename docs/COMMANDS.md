@@ -4,7 +4,7 @@
 
 | Version | 2.4.1 |
 |---------|-------|
-| Stand | 2025-12-30 |
+| Stand | 2025-12-31 |
 
 ---
 
@@ -24,6 +24,9 @@
 ---
 
 ## 2 Server starten
+
+> **URL-Hinweis:** `raspberrypi.local` funktioniert auf allen Geräten (Mac, iPhone, iPad).
+> Alternative: IP-Adresse direkt verwenden (`http://192.168.x.x:8080/`)
 
 ```bash
 # Auf dem Pi

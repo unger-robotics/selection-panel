@@ -4,7 +4,7 @@
 
 | Version | 2.4.1 |
 |---------|-------|
-| Stand | 2025-12-30 |
+| Stand | 2025-12-31 |
 
 ---
 
@@ -92,6 +92,9 @@ echo "LEDCLR" > /dev/ttyACM0    # Alle LEDs aus
 1. „Sound aktivieren"-Button klicken (Autoplay-Sperre)
 2. Audio-Status muss **grün** werden
 3. DevTools → Console auf Fehler prüfen
+
+> **iOS/Safari:** Falls Unlock fehlschlägt, Safari komplett schließen und neu öffnen.
+> Dashboard v2.2.5 verwendet AudioContext API für bessere iOS-Kompatibilität.
 
 ### WebSocket-Verbindung
 
@@ -267,6 +270,7 @@ echo "VERSION" > /dev/ttyACM0 && sleep 0.5 && cat /dev/ttyACM0
 
 | Problem | Status | Lösung |
 |---------|--------|--------|
+| iOS Audio-Unlock fehlgeschlagen | ✅ Behoben | Dashboard v2.2.5 mit AudioContext API |
 | ESP32-S3 USB-CDC fragmentiert | ✅ Behoben | Firmware v2.4.0 mit `Serial.flush()` |
 | pyserial funktioniert nicht | ✅ Behoben | Server v2.4.1 mit `os.open` |
 | Falsche Taster-Zuordnung | ✅ Behoben | Bit-Mapping in config.h |
