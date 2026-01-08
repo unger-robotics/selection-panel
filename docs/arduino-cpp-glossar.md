@@ -9,8 +9,6 @@ Beschreibt, welcher Pegel einen Zustand "aktiviert":
 - **Active-High:** Logisch 1 (HIGH, +3.3V) = aktiv. Die LED leuchtet bei HIGH.
 - **Active-Low:** Logisch 0 (LOW, GND) = aktiv. Der Taster gilt als "gedrückt" bei LOW.
 
----
-
 ## B
 
 ### Bit (Binary Digit)
@@ -20,8 +18,6 @@ Die kleinste Informationseinheit: 0 oder 1. Acht Bits bilden ein Byte.
 ### Byte
 
 Eine Gruppe von 8 Bits. Wertebereich: 0–255 (dezimal) oder 0x00–0xFF (hexadezimal).
-
----
 
 ## C
 
@@ -40,8 +36,6 @@ Definiert den Ruhezustand der Taktleitung:
 
 - CPOL=0: Takt ruht auf LOW
 - CPOL=1: Takt ruht auf HIGH
-
----
 
 ## D
 
@@ -62,8 +56,6 @@ ESP32 ──► IC#0 ──► IC#1 ──► IC#2
 
 Ein IC-Gehäuse mit zwei parallelen Pinreihen. "DIP-16" bedeutet 16 Pins (8 pro Seite). Gut für Steckplatinen (Breadboards).
 
----
-
 ## F
 
 ### First-Bit-Problem
@@ -71,8 +63,6 @@ Ein IC-Gehäuse mit zwei parallelen Pinreihen. "DIP-16" bedeutet 16 Pins (8 pro 
 Eine Eigenheit des CD4021B: Nach dem Parallel-Load liegt das erste Bit sofort am Ausgang an – noch **bevor** der erste Taktimpuls kommt. SPI erwartet aber, dass sich Daten erst **nach** dem ersten Takt ändern.
 
 **Lösung:** Das erste Bit vor dem SPI-Transfer per `digitalRead()` sichern.
-
----
 
 ## G
 
@@ -83,8 +73,6 @@ Ein frei konfigurierbarer Pin am Mikrocontroller. Kann als Eingang (Taster lesen
 ### GND (Ground)
 
 Das Bezugspotential der Schaltung – der "Minuspol". Alle Spannungen werden relativ zu GND gemessen.
-
----
 
 ## H
 
@@ -99,15 +87,11 @@ Die beiden logischen Pegel:
 
 Ein Ausgang, der "abgeschaltet" ist – weder HIGH noch LOW, sondern elektrisch nicht verbunden. Ermöglicht, dass mehrere ICs dieselbe Leitung nutzen können.
 
----
-
 ## I
 
 ### IC (Integrated Circuit)
 
 Ein integrierter Schaltkreis – viele Transistoren in einem Gehäuse. Der 74HC595 enthält z.B. Schieberegister, Speicher und Ausgangstreiber.
-
----
 
 ## L
 
@@ -122,8 +106,6 @@ Das "unwichtigste" Bit – ganz rechts in der Binärdarstellung. Bei `0b00000001
 ### LSB-first
 
 Die Sendereihenfolge, bei der das niederwertigste Bit zuerst übertragen wird. Beim 74HC595 landet das erste gesendete Bit am Ausgang QA (Bit 0).
-
----
 
 ## M
 
@@ -143,15 +125,11 @@ Das "wichtigste" Bit – ganz links in der Binärdarstellung. Bei `0b10000000` i
 
 Die Sendereihenfolge, bei der das höchstwertigste Bit zuerst übertragen wird. Beim CD4021B erscheint P1 (Taster 1) als erstes Bit am Ausgang Q8.
 
----
-
 ## O
 
 ### OE (Output Enable)
 
 Ein Steuerpin, der die Ausgänge ein- oder ausschaltet. Beim 74HC595 ist OE **active-low**: LOW = Ausgänge aktiv, HIGH = Ausgänge hochohmig (aus).
-
----
 
 ## P
 
@@ -185,8 +163,6 @@ Eine Technik zum "Dimmen" durch schnelles Ein- und Ausschalten. Das Verhältnis 
  10% Duty: █             (sehr dunkel)
 ```
 
----
-
 ## Q
 
 ### Q7S (Serial Output)
@@ -197,15 +173,11 @@ Der serielle Ausgang des 74HC595. Hier "fällt" das Bit heraus, das aus dem Regi
 
 Der serielle Ausgang des CD4021B. Entspricht Q7S beim 74HC595 – liefert die ausgeschobenen Bits.
 
----
-
 ## R
 
 ### RCK (Register Clock / Latch Clock)
 
 Der Takteingang für den Latch im 74HC595. Eine steigende Flanke übernimmt den Inhalt des Schieberegisters in das Ausgangsregister.
-
----
 
 ## S
 
@@ -263,8 +235,6 @@ Ein Reset-Eingang am 74HC595. Wird normalerweise auf HIGH gelegt (= nicht lösch
 ### STCP (Storage Clock Pulse)
 
 Anderer Name für RCK – der Latch-Takt.
-
----
 
 ## V
 

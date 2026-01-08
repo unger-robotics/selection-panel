@@ -2,8 +2,6 @@
 
 Selection-Panel-Codes
 
----
-
 ## 1. Was ist Embedded Firmware?
 
 **Firmware** ist Software, die direkt auf Hardware läuft – ohne Betriebssystem dazwischen. Sie steuert Mikrocontroller, die in Geräten "eingebettet" (embedded) sind.
@@ -37,8 +35,6 @@ Selection-Panel-Codes
 | Multitasking | OS regelt | Du regelst |
 | Timing | Unkritisch | Oft kritisch |
 | Fehler | Absturz → Neustart | Kann Hardware beschädigen |
-
----
 
 ## 2. Arduino C++: Welche Version?
 
@@ -86,8 +82,6 @@ int main() {
     return 0;
 }
 ```
-
----
 
 ## 3. Programmierdogma: Embedded Best Practices
 
@@ -138,8 +132,6 @@ void loop() {
     }
 }
 ```
-
----
 
 ## 4. Code-Aufbau: Die Anatomie der Firmware
 
@@ -218,8 +210,6 @@ void loop() {
     // Hauptschleife
 }
 ```
-
----
 
 ## 5. C++ Syntax im Detail
 
@@ -542,8 +532,6 @@ if (memcmp(src, dst, 10) == 0) {
 }
 ```
 
----
-
 ## 6. Arduino-spezifische Funktionen
 
 ### Digitale I/O
@@ -591,8 +579,6 @@ ledcSetup(channel, freq, resolution);     // Kanal konfigurieren
 ledcAttachPin(pin, channel);              // Pin zuweisen
 ledcWrite(channel, duty);                 // Duty Cycle setzen
 ```
-
----
 
 ## 7. Der Code im Kontext
 
@@ -666,23 +652,19 @@ Taster ──────────► btnRaw[]
                                 ──────────────► LEDs
 ```
 
----
-
 ## 8. Zusammenfassung
 
 ### Checkliste für guten Embedded-Code
 
-```
-□ Exakte Datentypen verwenden (uint8_t, uint32_t, ...)
-□ static für datei-lokale Variablen und Funktionen
-□ constexpr für Compile-Zeit-Konstanten
-□ Kein dynamischer Speicher in loop()
-□ Blockierende Wartezeiten vermeiden
-□ Bit-Operationen statt Division/Multiplikation wo möglich
-□ Fehlerprüfung bei Parametern (Range-Checks)
-□ Aussagekräftige Namen (nicht x, temp, data)
-□ Kommentare erklären WARUM, nicht WAS
-```
+- [ ] Exakte Datentypen verwenden (uint8_t, uint32_t, ...)
+- [ ] static für datei-lokale Variablen und Funktionen
+- [ ] constexpr für Compile-Zeit-Konstanten
+- [ ] Kein dynamischer Speicher in loop()
+- [ ] Blockierende Wartezeiten vermeiden
+- [ ] Bit-Operationen statt Division/Multiplikation wo möglich
+- [ ] Fehlerprüfung bei Parametern (Range-Checks)
+- [ ] Aussagekräftige Namen (nicht x, temp, data)
+- [ ] Kommentare erklären WARUM, nicht WAS
 
 ### Schnellreferenz: Schlüsselwörter
 
