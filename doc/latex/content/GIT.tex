@@ -1,7 +1,7 @@
 % =============================================================================
 % GIT.tex – Git-Workflow und Versionskontrolle
 % Modulares Fragment (kein \documentclass, kein \begin{document})
-% Stand: 2026-01-08 | Version: 2.5.2
+% Stand: 2026-10-11 | Version: 2.5.3
 % =============================================================================
 
 \section{Git-Workflow}
@@ -171,15 +171,14 @@ ssh raspberrypi 'cd ~/selection-panel && git pull && sudo systemctl restart sele
 Diese Dateien und Verzeichnisse schließen wir von der Versionskontrolle aus:
 
 \begin{lstlisting}[style=shell,numbers=none]
-firmware/.pio/
-firmware/.vscode/
-hardwaretest_firmware/*/.pio/
-hardwaretest_firmware/*/.vscode/
+.pio/
+.vscode/
 __pycache__/
 *.pyc
 venv/
 .DS_Store
-docs/_site/
+doc/html/_site/
+*.synctex.gz
 \end{lstlisting}
 
 % -----------------------------------------------------------------------------

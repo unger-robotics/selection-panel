@@ -1,6 +1,6 @@
-# PlatformIO
-button_panel_firmware/.pio/
-button_panel_firmware/.vscode/
+# PlatformIO / VS Code (in allen Unterprojekten)
+.pio/
+.vscode/
 
 # Python
 __pycache__/
@@ -11,6 +11,7 @@ venv/
 .DS_Store
 
 # Generiert
-docs/_site/
+doc/html/_site/
 start.html
 video.mp4
+*.synctex.gz
