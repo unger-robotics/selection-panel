@@ -15,3 +15,12 @@ doc/html/_site/
 start.html
 video.mp4
 *.synctex.gz
+
+# Lokal / privat (öffentliches Repo)
+CLAUDE.local.md
+.claude/settings.local.json
+.env
+
+# LaTeX-Build (PDFs lokal mit make in doc/latex bauen)
+doc/latex/build/
+doc/latex/main/out/
