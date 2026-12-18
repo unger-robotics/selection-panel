@@ -40,8 +40,10 @@ Datum: 2026-01-08
 """
 
 import asyncio
+import glob
 import json
 import logging
+import os
 import threading
 import time
 from pathlib import Path
@@ -59,9 +61,14 @@ VERSION = "2.5.3"
 PROTOTYPE_MODE = True  # True = 10 Medien, False = 100 Medien
 NUM_MEDIA = 10 if PROTOTYPE_MODE else 100
 
-# Serial-Port zum ESP32
-# Port wechselt zwischen ttyACM0 und ttyACM1
-SERIAL_PORT = "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_XX:XX:XX:XX:XX:XX-if00"
+# Serial-Port zum ESP32 (gerätespezifisch, daher nicht im Code)
+# 1. Umgebungsvariable SERIAL_PORT, z. B.
+#    SERIAL_PORT=/dev/serial/by-id/usb-Espressif_..._XX:XX:XX:XX:XX:XX-if00
+# 2. sonst automatische Suche nach SERIAL_PORT_PATTERN (stabiler by-id Pfad)
+# 3. sonst SERIAL_PORT_FALLBACK (ttyACM-Nummer kann nach Reboot wechseln)
+SERIAL_PORT: Optional[str] = os.environ.get("SERIAL_PORT", "").strip() or None
+SERIAL_PORT_PATTERN = "/dev/serial/by-id/usb-Espressif*"
+SERIAL_PORT_FALLBACK = "/dev/ttyACM0"
 SERIAL_BAUD = 115200
 
 # HTTP-Server
@@ -102,6 +109,7 @@ class AppState:
         self.current_id: Optional[int] = None  # 1-basiert (1-100)
         self.ws_clients: set[web.WebSocketResponse] = set()
         self.serial_fd: Optional[int] = None  # File descriptor für Serial
+        self.serial_port: Optional[str] = None  # Zuletzt verwendeter Port
         self.serial_connected: bool = False
         self.serial_lock = threading.Lock()
         self.media_valid: dict[int, dict[str, bool]] = {}
@@ -127,7 +135,6 @@ class AppState:
 
     async def send_serial(self, command: str) -> bool:
         """Sendet Befehl an ESP32."""
-        import os
 
         if self.serial_fd is None or not self.serial_connected:
             logging.warning(f"Serial nicht verbunden: {command}")
@@ -334,9 +341,31 @@ async def handle_playback_ended(ended_id: int) -> None:
         logging.debug(f"Race-Condition vermieden: ended={ended_id}, current={state.current_id}")
 
 
+def resolve_serial_port() -> str:
+    """
+    Ermittelt den Serial-Port zum ESP32.
+
+    Reihenfolge: Umgebungsvariable SERIAL_PORT, dann by-id-Suche,
+    dann Fallback. Wird bei jedem Verbindungsversuch neu aufgerufen,
+    damit ein später angestecktes Gerät gefunden wird.
+    """
+    if SERIAL_PORT:
+        return SERIAL_PORT
+
+    matches = sorted(glob.glob(SERIAL_PORT_PATTERN))
+    if len(matches) > 1:
+        logging.warning(
+            f"Mehrere ESP32 gefunden, nutze {matches[0]} "
+            f"(per Umgebungsvariable SERIAL_PORT festlegen): {matches}"
+        )
+    if matches:
+        return matches[0]
+
+    return SERIAL_PORT_FALLBACK
+
+
 async def serial_reader_task() -> None:
     """Liest kontinuierlich vom Serial-Port mit Reconnect (Thread-basiert)."""
-    import os
     import select
     import subprocess
 
@@ -347,20 +376,25 @@ async def serial_reader_task() -> None:
         while True:
             fd_read = None
             fd_write = None
+            port = resolve_serial_port()
+            state.serial_port = port
 
             try:
+                if not os.path.exists(port):
+                    raise FileNotFoundError(port)
+
                 subprocess.run(
-                    ["stty", "-F", SERIAL_PORT, str(SERIAL_BAUD), "raw", "-echo"],
+                    ["stty", "-F", port, str(SERIAL_BAUD), "raw", "-echo"],
                     check=True,
                     capture_output=True,
                 )
 
-                fd_read = os.open(SERIAL_PORT, os.O_RDONLY | os.O_NONBLOCK)
-                fd_write = os.open(SERIAL_PORT, os.O_WRONLY)
+                fd_read = os.open(port, os.O_RDONLY | os.O_NONBLOCK)
+                fd_write = os.open(port, os.O_WRONLY)
 
                 state.serial_fd = fd_write
                 state.serial_connected = True
-                logging.info(f"Serial verbunden: {SERIAL_PORT}")
+                logging.info(f"Serial verbunden: {port}")
 
                 buffer = b""
                 pending_fragment = ""
@@ -424,9 +458,9 @@ async def serial_reader_task() -> None:
                         break
 
             except FileNotFoundError:
-                logging.error(f"Serial-Port nicht gefunden: {SERIAL_PORT}")
+                logging.error(f"Serial-Port nicht gefunden: {port}")
             except PermissionError:
-                logging.error(f"Keine Berechtigung fuer {SERIAL_PORT}")
+                logging.error(f"Keine Berechtigung fuer {port}")
             except subprocess.CalledProcessError as e:
                 logging.error(f"stty Fehler: {e}")
             except Exception as e:
@@ -562,7 +596,7 @@ async def status_handler(request: web.Request) -> web.Response:
             "current_button": state.current_id,
             "ws_clients": len(state.ws_clients),
             "serial_connected": state.serial_connected,
-            "serial_port": SERIAL_PORT,
+            "serial_port": state.serial_port,
             "media_missing": len(state.missing_media),
             "missing_files": state.missing_media[:10] if state.missing_media else [],
             "esp32_local_led": ESP32_SETS_LED_LOCALLY,
@@ -641,7 +675,10 @@ def main() -> None:
     logging.info("=" * 50)
     logging.info(f"Medien: {NUM_MEDIA} erwartet (IDs: 001-{NUM_MEDIA:03d})")
     logging.info(f"Taster: 1-{NUM_MEDIA} (1-basiert)")
-    logging.info(f"Serial: {SERIAL_PORT}")
+    if SERIAL_PORT:
+        logging.info(f"Serial: {SERIAL_PORT} (Umgebungsvariable SERIAL_PORT)")
+    else:
+        logging.info(f"Serial: automatisch ({SERIAL_PORT_PATTERN}, Fallback {SERIAL_PORT_FALLBACK})")
     logging.info(f"HTTP:   http://{HTTP_HOST}:{HTTP_PORT}/")
     logging.info(f"ESP32 lokale LED: {'JA' if ESP32_SETS_LED_LOCALLY else 'NEIN'}")
     logging.info("=" * 50)
