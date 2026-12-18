@@ -94,7 +94,7 @@ Ergänze optional eine **laufende Sequenznummer** (z. B. `event_seq += 1`) und s
 | Richtung | Nachricht | Bedeutung |
 |----------|-----------|-----------|
 | ESP32 → Pi | `READY` | ESP32 bereit |
-| ESP32 → Pi | `FW SelectionPanel v2.5.2` | Firmware-Version |
+| ESP32 → Pi | `FW selection-panel v2.5.1` | Firmware-Version |
 | ESP32 → Pi | `PRESS 001` | Taster 1 gedrückt |
 | ESP32 → Pi | `RELEASE 001` | Taster 1 losgelassen |
 | ESP32 → Pi | `PONG` | Antwort auf PING |

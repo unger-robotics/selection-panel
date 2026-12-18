@@ -52,7 +52,7 @@ Nach dem Start sendet der ESP32 automatisch:
 
 \begin{lstlisting}[style=shell,numbers=none]
 READY
-FW SelectionPanel v2.5.2
+FW selection-panel v2.5.1
 \end{lstlisting}
 
 Der Server wartet auf \texttt{READY}, bevor er Befehle sendet. Empfohlener Timeout: \SI{5}{\second}.
@@ -78,7 +78,7 @@ IDs sind 1-basiert und 3-stellig formatiert (001–100). Physikalisch: USB-CDC @
     \textbf{Nachricht} & \textbf{Beispiel} & \textbf{Beschreibung} \\
     \midrule
     \texttt{READY} & \texttt{READY} & ESP32 betriebsbereit \\
-    \texttt{FW} & \texttt{FW SelectionPanel v2.5.2} & Firmware-Version \\
+    \texttt{FW} & \texttt{FW selection-panel v2.5.1} & Firmware-Version \\
     \texttt{PRESS} & \texttt{PRESS 001} & Taster gedrückt (nach Entprellung) \\
     \texttt{RELEASE} & \texttt{RELEASE 001} & Taster losgelassen \\
     \texttt{PONG} & \texttt{PONG} & Antwort auf \texttt{PING} \\
@@ -214,7 +214,7 @@ Eine vollständige Kommunikation zwischen Pi und ESP32:
 \begin{lstlisting}[style=shell,numbers=none,caption={Beispiel-Session (← = Pi → ESP32, → = ESP32 → Pi)}]
 # ESP32 startet
 -> READY
--> FW SelectionPanel v2.5.2
+-> FW selection-panel v2.5.1
 
 # Pi prueft Verbindung
 <- PING
@@ -222,7 +222,12 @@ Eine vollständige Kommunikation zwischen Pi und ESP32:
 
 # Pi fragt Status ab
 <- STATUS
--> STATUS active=0 leds=0x00
+-> CURLED 0
+-> BTNS 10
+-> LEDS 10
+-> HEAP 372756
+-> MODE PROTOTYPE
+-> OK
 
 # Benutzer drueckt Taster 3
 -> PRESS 003

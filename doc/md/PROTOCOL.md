@@ -29,7 +29,7 @@ Nach dem Start sendet der ESP32 automatisch:
 
 ```
 READY
-FW SelectionPanel v2.5.2
+FW selection-panel v2.5.1
 ```
 
 Der Server sollte auf `READY` warten, bevor er Befehle sendet. Empfohlener Timeout: 5 Sekunden.
@@ -59,7 +59,7 @@ READY
 Meldet die installierte Firmware-Version.
 
 ```
-FW SelectionPanel v2.5.2
+FW selection-panel v2.5.1
 ```
 
 ### PRESS / RELEASE
@@ -116,11 +116,16 @@ Prüft die Verbindung. Antwort: `PONG`.
 
 ### STATUS
 
-Fragt den aktuellen Zustand ab. Antwort: Aktuelle Auswahl und LED-Zustand.
+Fragt den aktuellen Zustand ab. Antwort: aktive Auswahl, Konfiguration und freier Heap, abgeschlossen mit `OK`.
 
 ```
 ← STATUS
-→ STATUS active=5 leds=0x10
+→ CURLED 5
+→ BTNS 10
+→ LEDS 10
+→ HEAP 372756
+→ MODE PROTOTYPE
+→ OK
 ```
 
 ### VERSION
@@ -129,7 +134,7 @@ Fragt die Firmware-Version ab.
 
 ```
 ← VERSION
-→ FW SelectionPanel v2.5.2
+→ FW selection-panel v2.5.1
 ```
 
 ### HELP
@@ -138,7 +143,8 @@ Listet verfügbare Befehle auf.
 
 ```
 ← HELP
-→ HELP: PING STATUS VERSION LEDSET LEDON LEDOFF LEDCLR LEDALL
+→ Commands: PING, STATUS, VERSION, HELP
+→           LEDSET n, LEDON n, LEDOFF n, LEDCLR, LEDALL
 ```
 
 ### LEDSET
@@ -299,7 +305,7 @@ Vollständige Beispiel-Kommunikation:
 ```
 # ESP32 startet
 → READY
-→ FW SelectionPanel v2.5.2
+→ FW selection-panel v2.5.1
 
 # Pi prüft Verbindung
 ← PING
@@ -307,7 +313,12 @@ Vollständige Beispiel-Kommunikation:
 
 # Pi fragt Status ab
 ← STATUS
-→ STATUS active=0 leds=0x00
+→ CURLED 0
+→ BTNS 10
+→ LEDS 10
+→ HEAP 372756
+→ MODE PROTOTYPE
+→ OK
 
 # Benutzer drückt Taster 3
 → PRESS 003

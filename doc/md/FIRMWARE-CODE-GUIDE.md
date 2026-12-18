@@ -403,7 +403,7 @@ pio device monitor
 
 # Serial-Ausgabe
 # READY
-# FW SelectionPanel v2.5.2
+# FW selection-panel v2.5.1
 # PRESS 001
 # RELEASE 001
 ```
@@ -422,11 +422,17 @@ constexpr bool SERIAL_PROTOCOL_ONLY = false; // Debug-Ausgabe erlauben
 
 ### Bit-Mapping verifizieren
 
-```bash
-# STATUS-Befehl zeigt Bit-Arrays:
-echo "STATUS" > /dev/serial/by-id/usb-Espressif*
+Im Debug-Modus (`SERIAL_PROTOCOL_ONLY = false`) gibt die Firmware bei jeder Änderung die Bit-Arrays aus. Taster 1 liegt auf IC0 Bit 7 (MSB, active-low), LED 1 auf IC0 Bit 0:
 
-# Ausgabe:
-# LEDS 0000000001    ← LED 1 an (Bit 0)
-# BTNS 1111111110    ← BTN 1 gedrückt (Active-Low: Bit 0 = 0)
+```bash
+pio device monitor
+
+# Ausgabe beim Drücken von Taster 1:
+# >>> PRESS 001
+# ---
+# BTN RAW:    IC0: 01111111 (0x7F) | IC1: ...
+# BTN DEB:    IC0: 01111111 (0x7F) | IC1: ...
+# Active LED (One-Hot): 1
+# LED STATE:  IC0: 00000001 (0x01) | IC1: 00000000 (0x00)
+# Pressed: 1
 ```

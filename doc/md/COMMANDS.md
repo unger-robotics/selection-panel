@@ -26,7 +26,8 @@
 
 ## 2 Server starten
 
-> **URL-Hinweis:** `raspberrypi` funktioniert auf allen Geräten (Mac, iPhone, iPad).
+> **URL-Hinweis:** `raspberrypi` ist der Standard-Hostname von Raspberry Pi OS, bei anderem Hostnamen ersetzen.
+> `raspberrypi.local` funktioniert per mDNS auf allen Geräten (Mac, iPhone, iPad).
 > Alternative: IP-Adresse direkt verwenden (`http://192.168.x.x:8080/`)
 
 ```bash
@@ -82,7 +83,6 @@ cat $SERIAL_PORT
 # Verbindungstest
 echo "PING" > $SERIAL_PORT
 echo "STATUS" > $SERIAL_PORT
-echo "HELLO" > $SERIAL_PORT
 echo "VERSION" > $SERIAL_PORT
 echo "HELP" > $SERIAL_PORT
 ```
@@ -103,28 +103,22 @@ echo "LEDOFF 001" > $SERIAL_PORT   # LED 1 aus
 # Alle LEDs
 echo "LEDALL" > $SERIAL_PORT       # Alle ein
 echo "LEDCLR" > $SERIAL_PORT       # Alle aus
-
-# LED-Test (Lauflicht)
-echo "TEST" > $SERIAL_PORT
-echo "STOP" > $SERIAL_PORT         # Test stoppen
 ```
 
 ### 3.5 Diagnose-Befehle
 
 ```bash
-# Queue-Statistik zurücksetzen
-echo "QRESET" > $SERIAL_PORT
-
-# Status zeigt CURLED (aktuelle LED)
+# Status abfragen
 echo "STATUS" > $SERIAL_PORT
 # Ausgabe:
-# LEDS 0000100000
-# CURLED 5          ← Aktuelle LED (1-basiert)
-# BTNS 0000000000
-# HEAP 372756
-# QOVFL 0
-# MODE PROTOTYPE
-# MAPPING 15,12,13,11,10,9,8,14,7,4
+# CURLED 5          ← Aktive Auswahl (1-basiert, 0 = keine)
+# BTNS 10           ← Anzahl Taster (BTN_COUNT)
+# LEDS 10           ← Anzahl LEDs (LED_COUNT)
+# HEAP 372756       ← Freier Heap
+# MODE PROTOTYPE    ← PROTOTYPE (≤10 Taster) oder PRODUCTION
+# OK
+
+# Unbekannte Befehle beantwortet die Firmware mit: ERROR UNKNOWN_CMD
 ```
 
 ### 3.6 Screen (interaktiv)

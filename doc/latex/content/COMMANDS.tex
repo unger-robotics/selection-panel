@@ -39,7 +39,7 @@ Diese Referenz fasst alle wichtigen Befehle für Deployment, Build, Test und Dia
 \label{subsec:cmd-server}
 
 \begin{infobox}[URL-Hinweis]
-  \texttt{raspberrypi} funktioniert auf allen Geräten (Mac, iPhone, iPad) dank mDNS. Alternative: IP-Adresse direkt verwenden (\texttt{http://192.168.x.x:8080/}).
+  \texttt{raspberrypi} ist der Standard-Hostname von Raspberry Pi OS, bei anderem Hostnamen ersetzen. \texttt{raspberrypi.local} funktioniert dank mDNS auf allen Geräten (Mac, iPhone, iPad). Alternative: IP-Adresse direkt verwenden (\texttt{http://192.168.x.x:8080/}).
 \end{infobox}
 
 \begin{lstlisting}[style=shell]
@@ -115,24 +115,22 @@ echo "LEDOFF 001" > $SERIAL_PORT   # LED 1 aus
 # Alle LEDs
 echo "LEDALL" > $SERIAL_PORT       # Alle ein
 echo "LEDCLR" > $SERIAL_PORT       # Alle aus
-
-# LED-Test (Lauflicht)
-echo "TEST" > $SERIAL_PORT
-echo "STOP" > $SERIAL_PORT         # Test stoppen
 \end{lstlisting}
 
 \subsubsection{Diagnose-Befehle}
 
 \begin{lstlisting}[style=shell]
-# Status zeigt CURLED (aktuelle LED)
+# Status abfragen
 echo "STATUS" > $SERIAL_PORT
 # Ausgabe:
-# LEDS 0000100000
-# CURLED 5          <-- Aktuelle LED (1-basiert)
-# BTNS 0000000000
-# HEAP 372756
-# QOVFL 0
-# MODE PROTOTYPE
+# CURLED 5          <-- Aktive Auswahl (1-basiert, 0 = keine)
+# BTNS 10           <-- Anzahl Taster (BTN_COUNT)
+# LEDS 10           <-- Anzahl LEDs (LED_COUNT)
+# HEAP 372756       <-- Freier Heap
+# MODE PROTOTYPE    <-- PROTOTYPE (<=10 Taster) oder PRODUCTION
+# OK
+
+# Unbekannte Befehle beantwortet die Firmware mit: ERROR UNKNOWN_CMD
 \end{lstlisting}
 
 \subsubsection{Screen (interaktiv)}

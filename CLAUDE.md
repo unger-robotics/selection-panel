@@ -16,6 +16,17 @@ Browser Dashboard                           CD4021B (Taster)
                                             74HC595 (LEDs)
 ```
 
+## Öffentliches Repository
+
+Das Repository ist öffentlich auf GitHub (`unger-robotics/selection-panel`). Für alle committeten Dateien gilt:
+
+- **Keine privaten Infrastruktur-Daten**: keine echten Hostnamen, IP-Adressen, SSH-Konfigurationen oder Gerätekennungen (z. B. MAC-Adressen im by-id-Pfad).
+- **Beispielwerte verwenden** (Raspberry-Pi-OS-Standards): Hostname `raspberrypi` / `raspberrypi.local`, Benutzer `pi`, IP `192.168.x.x`, Gerät `/dev/serial/by-id/usb-Espressif_..._XX:XX:XX:XX:XX:XX-if00`. In Befehlen für Claude: `$PI_HOST`.
+- **Gerätespezifisches gehört in Umgebungsvariablen**, nicht in den Code (z. B. `SERIAL_PORT`).
+- **Keine Secrets**: keine Passwörter, Tokens, Schlüssel, E-Mail-Adressen; `.env`, `*.local.*` und `.claude/settings.local.json` nie committen.
+- **Bilder und Screenshots** vor dem Hinzufügen prüfen (Browser-Leisten, Lesezeichen, Adresszeilen, Netzwerknamen).
+- **Persönliche Werte** (Hostname, Pfade, Gerätepfad) stehen in `CLAUDE.local.md` (per `.gitignore` ausgeschlossen) und werden von dort gelesen, nicht in Repo-Dateien übernommen.
+
 ## Projektstruktur
 
 ```
@@ -23,16 +34,20 @@ selection-panel/
 ├── firmware/           # ESP32-S3 Firmware (PlatformIO) → siehe firmware/CLAUDE.md
 ├── server/             # Python Backend
 │   ├── server.py
+│   ├── requirements.txt
 │   └── media/          # Medien-Dateien (001.jpg, 001.mp3, ...)
 ├── dashboard/          # Web Frontend
 │   ├── index.html
-│   └── static/         # app.js, styles.css
-├── doc/                # Dokumentation
+│   └── static/         # app.js, styles.css, favicon.ico
+├── doc/
+│   ├── md/             # Markdown-Doku (Hauptquelle)
+│   ├── latex/          # LaTeX-Quellen der PDFs → siehe doc/latex/CLAUDE.md
+│   └── html/           # Pandoc-HTML aus doc/md (_site/ generiert, nicht im Repo)
 ├── scripts/            # Hilfsskripte
-└── hardwaretest/       # Hardware-Testphasen
+├── hardwaretest/       # Hardware-Testphasen 1-7 → siehe hardwaretest/CLAUDE.md
+├── CHANGELOG.md        # Keep a Changelog, SemVer
+└── README.md
 ```
-
-Für detaillierte Firmware-Entwicklung siehe `firmware/CLAUDE.md` (Timing-Budget, Coding-Standards, Doxygen).
 
 ## Build-Befehle
 
@@ -58,31 +73,45 @@ pio run -t clean              # Clean Build
 cd ~/selection-panel/server
 source ../venv/bin/activate
 python server.py           # Server starten auf Port 8080
-# Dashboard: http://raspberrypi.local:8080/ (raspberrypi = Pi Hostname)
+SERIAL_PORT=/dev/serial/by-id/usb-Espressif_... python server.py  # mit festem Port
+# Dashboard: http://$PI_HOST:8080/
 
 # Erstmaliges Setup (auf Pi)
 python3 -m venv ~/selection-panel/venv
-source ../venv/bin/activate
-pip install aiohttp pyserial
+source ~/selection-panel/venv/bin/activate
+pip install -r ~/selection-panel/server/requirements.txt
+sudo usermod -aG dialout $USER   # Serial-Zugriff, danach neu einloggen
 ```
+
+Der Server braucht nur `aiohttp`. Serial läuft ohne pyserial über `stty` + `os.open()`.
 
 ### Hilfsskripte
 
 ```bash
-./scripts/generate_test_media.sh      # Erzeugt server/media/001-010.jpg und .mp3
+./scripts/generate_test_media.sh      # Erzeugt server/media/001-010.jpg und .mp3 (ImageMagick, ffmpeg, bc)
 ./scripts/optimize-project-images.sh  # Bilder für Web optimieren
 ./scripts/rename_images.sh            # Bilder umbenennen (001.jpg, ...)
 ./scripts/rename_sounds.sh            # Audio umbenennen (001.mp3, ...)
 ./scripts/convert_mov_to_mp4.sh       # MOV → MP4 konvertieren
+python3 scripts/md_to_html_converter.py  # doc/md → doc/html/_site (benötigt pandoc, nicht committen)
+```
+
+### Dokumentation (LaTeX)
+
+```bash
+cd doc/latex
+make            # Alle PDFs bauen (XeLaTeX + latexmk), Ausgabe in build/
+make clean      # Temp-Dateien löschen
 ```
 
 ### HTTP-Endpoints testen
 
 ```bash
-curl http://raspberrypi.local:8080/status | jq   # Server-Status
-curl http://raspberrypi.local:8080/health        # Health-Check (200/503)
-curl http://raspberrypi.local:8080/test/play/5   # Tastendruck simulieren (1-basiert!)
-curl http://raspberrypi.local:8080/test/stop     # Wiedergabe stoppen
+PI_HOST=<pi-host>                         # Wert aus CLAUDE.local.md
+curl http://$PI_HOST:8080/status | jq     # Server-Status
+curl http://$PI_HOST:8080/health          # Health-Check (200/503)
+curl http://$PI_HOST:8080/test/play/5     # Tastendruck simulieren (1-basiert!)
+curl http://$PI_HOST:8080/test/stop       # Wiedergabe stoppen
 ```
 
 ### Serial-Tests (auf Pi ausführen)
@@ -102,18 +131,20 @@ echo "LEDCLR" > $SERIAL_PORT     # Alle LEDs aus
 screen $SERIAL_PORT 115200   # Beenden: Ctrl+A, K, Y
 ```
 
-### Deployment (Mac → Pi)
+Läuft der systemd-Service, belegt er den Port. Vor manuellen Serial-Tests stoppen: `sudo systemctl stop selection-panel`.
+
+### Deployment (Entwicklungsrechner → Pi)
 
 ```bash
 # Mit Git (empfohlen)
 git add -A && git commit -m "..." && git push
-ssh raspberrypi "cd ~/selection-panel && git pull && sudo systemctl restart selection-panel"
+ssh $PI_HOST "cd ~/selection-panel && git pull && sudo systemctl restart selection-panel"
 
 # Alternativ mit rsync (ohne Commit)
 rsync -avz --delete \
     --exclude='firmware' --exclude='hardwaretest' --exclude='venv' \
     --exclude='.git' --exclude='__pycache__' \
-    . pi@raspberrypi.local:~/selection-panel/
+    . $PI_HOST:~/selection-panel/
 ```
 
 ### systemd-Service
@@ -123,6 +154,8 @@ sudo systemctl restart selection-panel  # Neu starten
 sudo systemctl status selection-panel   # Status
 journalctl -u selection-panel -f        # Live-Logs
 ```
+
+Die Unit startet den Server über `flock -n /var/lock/esp32-serial.lock`, damit andere Programme auf dem Pi nicht gleichzeitig auf den ESP32-Port zugreifen. Den Port setzt `Environment=SERIAL_PORT=...` in der Unit. Vorlage: `doc/md/PI-INTEGRATION.md`.
 
 ## Architektur
 
@@ -155,8 +188,9 @@ journalctl -u selection-panel -f        # Live-Logs
 ### Server-Architektur
 
 - **aiohttp + asyncio**: Non-blocking I/O für WebSocket und Serial
-- **Thread-basierter Serial-Reader**: Behandelt USB-CDC-Fragmentierung mit 50ms Timeout
-- **Preempt-Policy**: Neuer Tastendruck stoppt sofort die aktuelle Wiedergabe
+- **Thread-basierter Serial-Reader**: Behandelt USB-CDC-Fragmentierung mit 50ms Timeout (`FRAGMENT_TIMEOUT_MS`), Reconnect bei Verbindungsverlust
+- **Preempt-Policy**: Neuer Tastendruck stoppt sofort die aktuelle Wiedergabe (`stop` + `play` parallel per `asyncio.gather`)
+- **Wiedergabe-Ende**: `ended` vom Browser schaltet per `LEDCLR` ab, aber nur wenn die ID noch aktuell ist (Race-Schutz)
 
 ## Konfiguration
 
@@ -175,7 +209,14 @@ constexpr bool SERIAL_PROTOCOL_ONLY = true; // Debug-Logs für Pi deaktivieren
 
 - `PROTOTYPE_MODE = True` für 10 Medien, `False` für 100
 - `ESP32_SETS_LED_LOCALLY = True` - ESP32 setzt LED bei Tastendruck selbst
-- `SERIAL_PORT` - Stabiler by-id Pfad zum ESP32
+- `HTTP_PORT = 8080`
+- Serial-Port über Umgebungsvariable `SERIAL_PORT` (by-id Pfad). Ohne Angabe sucht `resolve_serial_port()` bei jedem Verbindungsversuch nach `SERIAL_PORT_PATTERN` (`/dev/serial/by-id/usb-Espressif*`), sonst `SERIAL_PORT_FALLBACK` (`/dev/ttyACM0`). Bei mehreren ESP32 nimmt sie den ersten Treffer und warnt; dann `SERIAL_PORT` setzen. `/status` liefert den genutzten Port.
+
+### Versionen
+
+- Projektversion (aktuell 2.5.3): `VERSION` in `server/server.py`, `CHANGELOG.md`, `README.md`
+- Firmware-Versionsstring separat in `firmware/src/app/serial_task.cpp` (`FW selection-panel v2.5.1`, an zwei Stellen) - bei Versionssprung mit anpassen
+- Änderungen in `CHANGELOG.md` eintragen (Keep a Changelog, deutsch)
 
 ## Protokoll-Referenz
 
@@ -190,19 +231,24 @@ constexpr bool SERIAL_PROTOCOL_ONLY = true; // Debug-Logs für Pi deaktivieren
 - `RELEASE 001` - Taster losgelassen
 - `PONG` - Antwort auf PING
 - `OK` - Befehl ausgeführt
-- `ERROR <msg>` - Fehler
+- `ERROR <msg>` - Fehler (`INVALID_ID`, `UNKNOWN_CMD`)
 
 ### Serial (Pi → ESP32)
 - `LEDSET 001` - One-Hot: nur diese LED an
 - `LEDON/LEDOFF 001` - Additiv ein/aus
 - `LEDCLR` / `LEDALL` - Alle aus/an
 - `PING` / `STATUS` / `VERSION` / `HELP`
-- `TEST` / `STOP` - LED-Lauflicht Test starten/stoppen
-- `QRESET` - Queue-Statistik zurücksetzen
 
-### WebSocket (Server ↔ Browser)
+Andere Befehle beantwortet die Firmware mit `ERROR UNKNOWN_CMD`.
+
+### WebSocket (Server ↔ Browser, `/ws`)
 - Server → Browser: `{"type":"play","id":3}`, `{"type":"stop"}`
-- Browser → Server: `{"type":"ended","id":3}`
+- Browser → Server: `{"type":"ended","id":3}`, `{"type":"ping"}` (wird ignoriert)
+
+### HTTP
+- `/` Dashboard, `/static/`, `/media/`, `/favicon.ico`
+- `/status` (JSON), `/health` (200/503)
+- `/test/play/{id}` (1-basiert), `/test/stop`
 
 ## Coding-Standards
 
@@ -231,15 +277,16 @@ constexpr bool LOG_ON_RAW_CHANGE = true;
 constexpr bool SERIAL_PROTOCOL_ONLY = false;
 ```
 
+Achtung: Mit `SERIAL_PROTOCOL_ONLY = false` kann der Pi-Server Debug-Zeilen fehlinterpretieren. Nur ohne laufenden Server verwenden.
+
 STATUS-Ausgabe verstehen:
 ```
-LEDS 0000100000      ← Bit-Vektor (MSB links), LED 5 an
-BTNS 1111111111      ← Active-Low: 1 = losgelassen
-CURLED 5             ← Aktuelle LED (1-basiert)
+CURLED 5             ← Aktive Auswahl (Tastendruck oder LEDSET, 1-basiert, 0 = keine)
+BTNS 10              ← Anzahl Taster (BTN_COUNT)
+LEDS 10              ← Anzahl LEDs (LED_COUNT)
 HEAP 372756          ← Freier Heap-Speicher
-QOVFL 0              ← Queue-Überläufe
-MODE PROTOTYPE       ← Betriebsmodus
-MAPPING 15,12,...    ← Pin-Mapping (falls konfiguriert)
+MODE PROTOTYPE       ← PROTOTYPE (≤10 Taster) oder PRODUCTION
+OK
 ```
 
 ## Skalierung auf 100 Taster

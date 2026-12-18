@@ -213,5 +213,5 @@ ls -lh *.jpg 2>/dev/null | head -15
 if [ $success -gt 0 ]; then
     echo ""
     echo -e "${CYAN}Nächster Schritt - auf Raspberry Pi kopieren:${NC}"
-    echo "  scp 0*.jpg pi@raspberrypi.local:~/selection-panel/media/"
+    echo "  scp 0*.jpg pi@raspberrypi.local:~/selection-panel/server/media/"
 fi

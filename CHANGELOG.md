@@ -30,6 +30,26 @@ PATCH - Bugfixes (rueckwaertskompatibel)
 
 ---
 
+## [Unreleased]
+
+### Geändert
+
+- **Server**: Serial-Port kommt aus der Umgebungsvariable `SERIAL_PORT` statt aus dem Code. Ohne Angabe sucht der Server bei jedem Verbindungsversuch nach `/dev/serial/by-id/usb-Espressif*` (Fallback `/dev/ttyACM0`) und warnt bei mehreren Treffern. `/status` zeigt den genutzten Port. Fehlt das Gerät, steht „Serial-Port nicht gefunden“ im Log statt eines stty-Fehlers.
+- **Dokumentation**: README und CLAUDE.md überarbeitet und mit Firmware und Server abgeglichen. systemd-Vorlage in PI-INTEGRATION mit `Environment=SERIAL_PORT=…`.
+
+### Entfernt
+
+- Defekter Build-Stub `doc/latex/main/out/praesentation.pdf` aus der Versionsverwaltung. `doc/latex/build/` und `doc/latex/main/out/` werden ignoriert.
+
+### Behoben
+
+- **Dokumentation**: Nicht existierende Serial-Befehle (`TEST`, `STOP`, `QRESET`, `HELLO`) entfernt. STATUS-Ausgabe (`CURLED`, `BTNS`, `LEDS`, `HEAP`, `MODE`, `OK`), HELP-Ausgabe und Firmware-Versionsstring (`FW selection-panel v2.5.1`) an die Firmware angepasst. Bit-Mapping-Beispiel korrigiert (Taster 1 = IC0 Bit 7).
+
+### Sicherheit
+
+- Private Angaben aus Doku und Bildern entfernt: Hostname, IP-Adresse und MAC-Adressen durch Beispielwerte ersetzt. In den Screenshots Browser-Leisten und Lesezeichen abgeschnitten oder verpixelt.
+- `.gitignore` um `CLAUDE.local.md`, `.claude/settings.local.json` und `.env` ergänzt.
+
 ## [2.5.3] - 2026-01-31
 
 ### Geaendert

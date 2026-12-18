@@ -147,7 +147,7 @@ Jeder neue Tastendruck unterbricht sofort die aktuelle Wiedergabe.
 | Nachricht | Bedeutung |
 |-----------|-----------|
 | `READY` | Controller bereit |
-| `FW SelectionPanel v2.5.2` | Firmware-Version |
+| `FW selection-panel v2.5.1` | Firmware-Version |
 | `PRESS 001` | Taster 1 gedrückt (001-100) |
 | `RELEASE 001` | Taster 1 losgelassen |
 | `OK` | Befehl erfolgreich |
@@ -168,12 +168,15 @@ Jeder neue Tastendruck unterbricht sofort die aktuelle Wiedergabe.
 | `VERSION` | Firmware-Version |
 | `HELP` | Befehlsliste |
 
-### 7.3 STATUS-Ausgabe (v2.5.2)
+### 7.3 STATUS-Ausgabe
 
 ```
-STATUS active=5 leds=0x10
-LEDS 0000100000      # Bit-Vektor (MSB links)
-BTNS 1111111111      # Bit-Vektor (Active-Low: 1 = losgelassen)
+CURLED 5             # Aktive Auswahl (1-basiert, 0 = keine)
+BTNS 10              # Anzahl Taster (BTN_COUNT)
+LEDS 10              # Anzahl LEDs (LED_COUNT)
+HEAP 372756          # Freier Heap
+MODE PROTOTYPE       # PROTOTYPE (≤10 Taster) oder PRODUCTION
+OK
 ```
 
 ### 7.4 USB-CDC Besonderheit

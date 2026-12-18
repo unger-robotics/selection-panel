@@ -113,16 +113,22 @@ ssh raspberrypi 'cd ~/selection-panel && git pull && sudo systemctl restart sele
 ## .gitignore
 
 ```gitignore
-firmware/.pio/
-firmware/.vscode/
-hardwaretest_firmware/*/.pio/
-hardwaretest_firmware/*/.vscode/
+.pio/
+.vscode/
 __pycache__/
 *.pyc
 venv/
 .DS_Store
-docs/_site/
+doc/html/_site/
+*.synctex.gz
+doc/latex/build/
+doc/latex/main/out/
+CLAUDE.local.md
+.claude/settings.local.json
+.env
 ```
+
+`CLAUDE.local.md` enthält persönliche Werte für Claude Code (Hostname, Gerätepfade) und wird nie committet.
 
 ---
 

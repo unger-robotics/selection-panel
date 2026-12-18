@@ -57,7 +57,7 @@ pio run -t upload -t monitor  # Alles in einem
 
 ```
 READY
-FW selection-panel v2.5.3
+FW selection-panel v2.5.1
 ```
 
 ### Entwicklung

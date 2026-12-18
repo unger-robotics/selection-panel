@@ -55,6 +55,13 @@ ls -la /dev/serial/by-id/
 SERIAL_PORT="/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_XX:XX:XX:XX:XX:XX-if00"
 ```
 
+Der Server liest den Port aus der Umgebungsvariable `SERIAL_PORT`. Ist sie nicht gesetzt, sucht er automatisch nach `/dev/serial/by-id/usb-Espressif*` und nutzt sonst `/dev/ttyACM0`. Sind mehrere ESP32 angeschlossen, `SERIAL_PORT` unbedingt setzen (siehe systemd-Service), sonst wird der erste Treffer verwendet.
+
+```bash
+# Manueller Start mit festem Port
+SERIAL_PORT="/dev/serial/by-id/usb-Espressif_..." python server.py
+```
+
 ### Berechtigungen
 
 ```bash
@@ -65,7 +72,7 @@ sudo usermod -aG dialout $USER
 # Verbindung testen
 screen $SERIAL_PORT 115200
 # → READY
-# → FW SelectionPanel v2.5.2
+# → FW selection-panel v2.5.1
 ```
 
 ## Server-Architektur
@@ -105,8 +112,10 @@ VERSION = "2.5.3"
 PROTOTYPE_MODE = True   # True = 10 Medien, False = 100 Medien
 NUM_MEDIA = 10 if PROTOTYPE_MODE else 100
 
-# Serial-Port (stabiler by-id Pfad!)
-SERIAL_PORT = "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_XX:XX:XX:XX:XX:XX-if00"
+# Serial-Port: Umgebungsvariable SERIAL_PORT, sonst automatische by-id-Suche
+SERIAL_PORT = os.environ.get("SERIAL_PORT", "").strip() or None
+SERIAL_PORT_PATTERN = "/dev/serial/by-id/usb-Espressif*"
+SERIAL_PORT_FALLBACK = "/dev/ttyACM0"
 SERIAL_BAUD = 115200
 
 # HTTP-Server
@@ -148,7 +157,7 @@ Die Kommunikation zwischen Server und Browser erfolgt über WebSocket:
 | Nachricht | Bedeutung | Beispiel |
 |-----------|-----------|----------|
 | `READY` | ESP32 bereit | `READY` |
-| `FW <version>` | Firmware-Version | `FW SelectionPanel v2.5.2` |
+| `FW <version>` | Firmware-Version | `FW selection-panel v2.5.1` |
 | `PRESS <id>` | Taster gedrückt | `PRESS 001` |
 | `RELEASE <id>` | Taster losgelassen | `RELEASE 001` |
 | `PONG` | Antwort auf PING | `PONG` |
@@ -316,6 +325,9 @@ After=network.target
 Type=simple
 User=pi
 WorkingDirectory=/home/pi/selection-panel/server
+Environment=PYTHONUNBUFFERED=1
+# Gerätespezifisch: eigenen by-id Pfad eintragen (ls /dev/serial/by-id/)
+Environment=SERIAL_PORT=/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_XX:XX:XX:XX:XX:XX-if00
 # flock -n: Startet nur wenn Lock frei
 ExecStart=/usr/bin/flock -n /var/lock/esp32-serial.lock /home/pi/selection-panel/venv/bin/python /home/pi/selection-panel/server/server.py
 Restart=on-failure

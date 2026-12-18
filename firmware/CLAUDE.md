@@ -99,9 +99,12 @@ constexpr bool SERIAL_PROTOCOL_ONLY = false;
 
 STATUS-Ausgabe verstehen:
 ```
-LEDS 0000100000      <- Bit-Vektor (MSB links), LED 5 an
-BTNS 1111111111      <- Active-Low: 1 = losgelassen
-CURLED 5             <- Aktuelle LED (1-basiert)
+CURLED 5             <- Aktive Auswahl (Tastendruck oder LEDSET, 1-basiert, 0 = keine)
+BTNS 10              <- Anzahl Taster (BTN_COUNT)
+LEDS 10              <- Anzahl LEDs (LED_COUNT)
+HEAP 372756          <- Freier Heap-Speicher
+MODE PROTOTYPE       <- PROTOTYPE (<=10 Taster) oder PRODUCTION
+OK
 ```
 
 ## Coding-Standards

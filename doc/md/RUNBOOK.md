@@ -75,18 +75,21 @@ cat $SERIAL_PORT
 
 ```bash
 echo "PING" > $SERIAL_PORT      # → PONG
-echo "STATUS" > $SERIAL_PORT    # → active=N leds=0xNN
-echo "VERSION" > $SERIAL_PORT   # → FW SelectionPanel v2.5.3
+echo "STATUS" > $SERIAL_PORT    # → CURLED/BTNS/LEDS/HEAP/MODE, OK
+echo "VERSION" > $SERIAL_PORT   # → FW selection-panel v2.5.1
 echo "LEDSET 001" > $SERIAL_PORT  # LED 1 ein
 echo "LEDCLR" > $SERIAL_PORT    # Alle LEDs aus
 ```
 
-### STATUS-Ausgabe (v2.5.3)
+### STATUS-Ausgabe
 
 ```
-STATUS active=5 leds=0x10
-LEDS 0000100000      ← Bit-Vektor (MSB links)
-BTNS 1111111111      ← Active-Low: 1 = losgelassen
+CURLED 5             ← Aktive Auswahl (1-basiert, 0 = keine)
+BTNS 10              ← Anzahl Taster (BTN_COUNT)
+LEDS 10              ← Anzahl LEDs (LED_COUNT)
+HEAP 372756          ← Freier Heap
+MODE PROTOTYPE       ← PROTOTYPE (≤10 Taster) oder PRODUCTION
+OK
 ```
 
 ### Häufige Serial-Probleme
