@@ -385,10 +385,13 @@ Der Server prüft beim Start ob alle erwarteten Medien vorhanden sind:
 ### Test-Medien generieren
 
 ```bash
-# Dummy-Medien für Tests erstellen
+# Dummy-Medien für Tests erstellen (benötigt: sudo apt install imagemagick bc)
 cd /home/pi/selection-panel
-./scripts/generate_test_media.sh
+./scripts/generate_test_media.sh 100 server/media --ersetzen
+sudo systemctl restart selection-panel   # Medien werden beim Start geprüft
 ```
+
+Bisherige Medien landen in `server/media.vorher-<Zeitstempel>/`. Schlägt die Erzeugung fehl, bleibt `server/media/` unverändert.
 
 ## Troubleshooting
 

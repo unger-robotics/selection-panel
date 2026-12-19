@@ -6,19 +6,55 @@
 # Verwendet Farben aus dem Projekt-Farbschema (farbschema.pdf)
 #
 # Verwendung:
-#   ./generate_test_media.sh        # 10 Medien (001-010)
-#   ./generate_test_media.sh 100    # 100 Medien (001-100)
+#   ./generate_test_media.sh                            # 10 Medien nach server/media-test/
+#   ./generate_test_media.sh 100                        # 100 Medien nach server/media-test/
+#   ./generate_test_media.sh 100 /pfad/zum/ziel         # eigener, leerer Zielordner
+#   ./generate_test_media.sh 100 server/media --ersetzen
 #
-# Benötigt: ImageMagick (convert), ffmpeg, bc
+# Sicherheit:
+#   - Alle Dateien entstehen zuerst in einem Zwischenordner neben dem Ziel und
+#     werden geprüft (Bild lesbar, Audio mit Laufzeit). Erst danach werden sie
+#     übernommen. Bei einem Fehler bleibt das Ziel unverändert.
+#   - Ohne --ersetzen muss das Ziel fehlen oder leer sein.
+#   - Mit --ersetzen werden vorhandene *.jpg und *.mp3 des Ziels nicht gelöscht,
+#     sondern nach <Ziel>.vorher-<Zeitstempel>/ verschoben.
+#
+# Der Server liest server/media/. Neue Medien dort einsetzen:
+#   ./generate_test_media.sh 100 server/media --ersetzen
+#
+# Benötigt: ImageMagick (magick oder convert, identify), ffmpeg, ffprobe, bc
+# Schrift:   TESTMEDIEN_FONT=/pfad/zur/schrift.ttf, sonst automatisch
 #
 
-set -e
+set -euo pipefail
 
 # Parameter
-COUNT="${1:-10}"
+ERSETZEN=0
+POSITIONAL=()
+for arg in "$@"; do
+    case "$arg" in
+        --ersetzen) ERSETZEN=1 ;;
+        -h|--help)  sed -n '2,28p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+        -*)         echo "Fehler: unbekannte Option $arg" >&2; exit 2 ;;
+        *)          POSITIONAL+=("$arg") ;;
+    esac
+done
+if (( ${#POSITIONAL[@]} > 2 )); then
+    echo "Fehler: zu viele Argumente. Aufruf: $0 [ANZAHL] [ZIEL] [--ersetzen]" >&2
+    exit 2
+fi
+
+COUNT="${POSITIONAL[0]:-10}"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 REPO_ROOT="$(dirname "$SCRIPT_DIR")"
-MEDIA_DIR="${2:-$REPO_ROOT/server/media}"
+MEDIA_DIR="${POSITIONAL[1]:-$REPO_ROOT/server/media-test}"
+MEDIA_DIR="${MEDIA_DIR%/}"
+
+if ! [[ "$COUNT" =~ ^[0-9]+$ ]] || (( 10#$COUNT < 1 || 10#$COUNT > 999 )); then
+    echo "Fehler: ANZAHL muss eine Zahl von 1 bis 999 sein (war: $COUNT)." >&2
+    exit 2
+fi
+COUNT=$((10#$COUNT))
 
 # 4K Auflösung
 WIDTH=3840
@@ -62,25 +98,76 @@ echo "=============================================="
 echo "Anzahl:      $COUNT"
 echo "Auflösung:   ${WIDTH}x${HEIGHT} (4K)"
 echo "Verzeichnis: $MEDIA_DIR"
+echo "Ersetzen:    $([[ $ERSETZEN == 1 ]] && echo "ja (bisherige Medien werden gesichert)" || echo "nein (Ziel muss leer sein)")"
 echo "Farbschema:  farbschema.pdf"
 echo "=============================================="
 echo ""
 
 # Abhängigkeiten prüfen
-for cmd in convert ffmpeg bc; do
+if command -v magick &> /dev/null; then
+    IM_CONVERT=(magick)
+    IM_IDENTIFY=(magick identify)
+elif command -v convert &> /dev/null && command -v identify &> /dev/null; then
+    IM_CONVERT=(convert)
+    IM_IDENTIFY=(identify)
+else
+    echo "Fehler: ImageMagick nicht installiert." >&2
+    echo "Installation: sudo apt install imagemagick ffmpeg bc" >&2
+    exit 1
+fi
+for cmd in ffmpeg ffprobe bc; do
     if ! command -v $cmd &> /dev/null; then
-        echo "Fehler: $cmd nicht installiert."
-        echo "Installation: sudo apt install imagemagick ffmpeg bc"
+        echo "Fehler: $cmd nicht installiert." >&2
+        echo "Installation: sudo apt install imagemagick ffmpeg bc" >&2
         exit 1
     fi
 done
 
-# Verzeichnis erstellen
-mkdir -p "$MEDIA_DIR"
+# Schrift für die ID: TESTMEDIEN_FONT, sonst eine fette Systemschrift.
+# Ohne ausdrückliche Schrift scheitert ImageMagick 7 (Homebrew) an -annotate.
+FONT="${TESTMEDIEN_FONT:-}"
+if [[ -z "$FONT" ]]; then
+    for kandidat in \
+        "/System/Library/Fonts/Supplemental/Arial Bold.ttf" \
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"; do
+        if [[ -f "$kandidat" ]]; then FONT="$kandidat"; break; fi
+    done
+fi
+if [[ -z "$FONT" ]] && command -v fc-match &> /dev/null; then
+    FONT="$(fc-match -f '%{file}' 'sans:bold' 2>/dev/null || true)"
+fi
+FONT_ARGS=()
+if [[ -n "$FONT" ]]; then
+    FONT_ARGS=(-font "$FONT")
+fi
+echo "Schrift:     ${FONT:-ImageMagick-Standard}"
+echo ""
 
-# Alte Medien löschen
-echo "Lösche alte Medien..."
-rm -f "$MEDIA_DIR"/*.jpg "$MEDIA_DIR"/*.mp3
+# Ziel prüfen, bevor etwas erzeugt wird
+ziel_hat_medien() {
+    compgen -G "$MEDIA_DIR/*.jpg" > /dev/null || compgen -G "$MEDIA_DIR/*.mp3" > /dev/null
+}
+if [[ -e "$MEDIA_DIR" && ! -d "$MEDIA_DIR" ]]; then
+    echo "Fehler: $MEDIA_DIR ist kein Verzeichnis." >&2
+    exit 1
+fi
+if [[ -d "$MEDIA_DIR" && -n "$(ls -A "$MEDIA_DIR")" && $ERSETZEN == 0 ]]; then
+    echo "Fehler: $MEDIA_DIR ist nicht leer. Nichts wurde verändert." >&2
+    echo "  Anderes Ziel angeben oder --ersetzen setzen (bisherige Medien werden gesichert)." >&2
+    exit 1
+fi
+
+# Zwischenordner neben dem Ziel (gleiches Dateisystem, damit mv nur umbenennt)
+ZIEL_ELTERN="$(dirname "$MEDIA_DIR")"
+mkdir -p "$ZIEL_ELTERN"
+STAGING="$(mktemp -d "$ZIEL_ELTERN/.testmedien.XXXXXX")"
+aufraeumen() {
+    if [[ -n "${STAGING:-}" && -d "$STAGING" ]]; then
+        rm -rf "$STAGING"
+    fi
+}
+trap aufraeumen EXIT
+trap 'echo "" >&2; echo "Fehler beim Erzeugen. $MEDIA_DIR wurde nicht verändert." >&2' ERR
 
 echo ""
 echo "Generiere $COUNT Medien-Paare..."
@@ -98,17 +185,18 @@ for i in $(seq 1 $COUNT); do
     note_name=${NOTE_NAMES[$idx]}
     
     # ===== BILD: 4K mit farbigem Hintergrund und großer ID =====
-    convert -size ${WIDTH}x${HEIGHT} xc:"$color" \
+    "${IM_CONVERT[@]}" -size ${WIDTH}x${HEIGHT} xc:"$color" \
         -gravity center \
+        "${FONT_ARGS[@]}" \
         -pointsize 600 \
         -fill white \
         -stroke "rgba(0,0,0,0.3)" -strokewidth 8 \
         -annotate 0 "$id" \
         -quality 90 \
-        "$MEDIA_DIR/${id}.jpg"
+        "$STAGING/${id}.jpg"
     
     # ===== AUDIO: Verschiedene Sounds je nach ID =====
-    output="$MEDIA_DIR/${id}.mp3"
+    output="$STAGING/${id}.mp3"
     
     case $idx in
         0)  # 001: Sanfter Einzelton
@@ -204,9 +292,49 @@ for i in $(seq 1 $COUNT); do
     printf "  ✓ %s: %-17s | %s\n" "$id" "$color_name" "$sound_desc"
 done
 
+# Vollständigkeit prüfen, bevor das Ziel angefasst wird
+echo ""
+echo "Prüfe $COUNT Medien-Paare..."
+for i in $(seq 1 "$COUNT"); do
+    id=$(printf "%03d" "$i")
+    jpg="$STAGING/${id}.jpg"
+    mp3="$STAGING/${id}.mp3"
+    if [[ ! -s "$jpg" ]] || ! "${IM_IDENTIFY[@]}" "$jpg" > /dev/null 2>&1; then
+        echo "Fehler: ${id}.jpg fehlt oder ist nicht lesbar." >&2
+        exit 1
+    fi
+    dauer=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$mp3" 2>/dev/null || true)
+    if [[ ! -s "$mp3" ]] || [[ -z "$dauer" ]] || [[ "$(echo "$dauer > 1" | bc)" != 1 ]]; then
+        echo "Fehler: ${id}.mp3 fehlt oder hat keine gültige Laufzeit." >&2
+        exit 1
+    fi
+done
+echo "  ✓ alle $COUNT Bilder und Tonspuren in Ordnung"
+
+# Übernehmen
+SICHERUNG=""
+if [[ ! -d "$MEDIA_DIR" ]]; then
+    mv "$STAGING" "$MEDIA_DIR"
+    STAGING=""
+else
+    if (( ERSETZEN )) && ziel_hat_medien; then
+        SICHERUNG="$MEDIA_DIR.vorher-$(date +%Y%m%d-%H%M%S)"
+        mkdir "$SICHERUNG"
+        shopt -s nullglob
+        mv "$MEDIA_DIR"/*.jpg "$MEDIA_DIR"/*.mp3 "$SICHERUNG/"
+        shopt -u nullglob
+    fi
+    mv "$STAGING"/* "$MEDIA_DIR/"
+fi
+trap - ERR
+
 echo ""
 echo "=============================================="
 echo "Fertig! $COUNT Medien-Paare erstellt."
+echo "Ziel: $MEDIA_DIR"
+if [[ -n "$SICHERUNG" ]]; then
+    echo "Bisherige Medien gesichert in: $SICHERUNG"
+fi
 echo ""
 echo "Auflösung: ${WIDTH}x${HEIGHT} (4K UHD)"
 echo ""
@@ -230,7 +358,7 @@ echo "=============================================="
 # Dateigröße anzeigen
 echo ""
 echo "Dateigrößen:"
-ls -lh "$MEDIA_DIR"/*.jpg 2>/dev/null | awk '{print "  " $NF ": " $5}' | head -5
+{ ls -lh "$MEDIA_DIR"/*.jpg 2>/dev/null | awk '{print "  " $NF ": " $5}' | head -5; } || true
 echo "  ..."
 echo ""
-du -sh "$MEDIA_DIR" 2>/dev/null | awk '{print "Gesamt: " $1}'
+{ du -sh "$MEDIA_DIR" 2>/dev/null | awk '{print "Gesamt: " $1}'; } || true

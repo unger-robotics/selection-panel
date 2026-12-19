@@ -293,10 +293,15 @@ ls server/media/*.mp3 2>/dev/null | wc -l
 ### 8.2 Generieren
 
 ```bash
-# Test-Medien generieren (auf Mac)
+# Test-Medien generieren (auf Mac) – schreibt nach server/media-test/
 ./scripts/generate_test_media.sh 10    # Prototyp
 ./scripts/generate_test_media.sh 100   # Produktion
+
+# Direkt in server/media einsetzen; bisherige Medien → server/media.vorher-<Zeitstempel>/
+./scripts/generate_test_media.sh 100 server/media --ersetzen
 ```
+
+Der Generator erzeugt und prüft alles in einem Zwischenordner; bei einem Fehler bleibt das Ziel unverändert.
 
 ---
 

@@ -88,7 +88,7 @@ Der Server braucht nur `aiohttp`. Serial läuft ohne pyserial über `stty` + `os
 ### Hilfsskripte
 
 ```bash
-./scripts/generate_test_media.sh      # Erzeugt server/media/001-010.jpg und .mp3 (ImageMagick, ffmpeg, bc)
+./scripts/generate_test_media.sh      # Erzeugt 001-010.jpg/.mp3 in server/media-test/ (ImageMagick, ffmpeg, bc); --ersetzen setzt sie mit Sicherung in ein bestehendes Ziel ein
 ./scripts/optimize-project-images.sh  # Bilder für Web optimieren
 ./scripts/rename_images.sh            # Bilder umbenennen (001.jpg, ...)
 ./scripts/rename_sounds.sh            # Audio umbenennen (001.mp3, ...)

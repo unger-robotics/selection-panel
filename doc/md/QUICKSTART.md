@@ -151,9 +151,10 @@ server/media/
 └── 010.jpg  010.mp3
 ```
 
-**Test-Medien generieren:**
+**Test-Medien generieren** (10 Paare liegen bereits im Repository):
 ```bash
-./scripts/generate_test_media.sh 10
+./scripts/generate_test_media.sh 10                          # nach server/media-test/
+./scripts/generate_test_media.sh 100 server/media --ersetzen  # in server/media, mit Sicherung
 ```
 
 ---

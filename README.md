@@ -120,11 +120,14 @@ export SERIAL_PORT=/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_XX
 
 Pro Taster ein Bild und eine Audiodatei in `server/media/`, 1-basiert und dreistellig benannt: `001.jpg` + `001.mp3`, `002.jpg` + `002.mp3`, …
 
-Testmedien erzeugen (benötigt ImageMagick, ffmpeg, bc):
+Für 10 Taster liegen Testmedien bereits im Repository. Weitere Testmedien erzeugen (benötigt ImageMagick, ffmpeg, bc):
 
 ```bash
-./scripts/generate_test_media.sh
+./scripts/generate_test_media.sh 100                         # neu nach server/media-test/, server/media bleibt unberührt
+./scripts/generate_test_media.sh 100 server/media --ersetzen # in server/media einsetzen
 ```
+
+Der Generator erzeugt und prüft alle Dateien zuerst in einem Zwischenordner. Bei einem Fehler bleibt das Ziel unverändert. Ohne `--ersetzen` muss das Ziel leer sein; mit `--ersetzen` wandern die bisherigen Medien nach `server/media.vorher-<Zeitstempel>/`, gelöscht wird nichts. Optionen: `./scripts/generate_test_media.sh --help`.
 
 ### 4. Server starten
 

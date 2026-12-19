@@ -12,6 +12,9 @@ venv/
 
 # Generiert
 doc/html/_site/
+server/media-test/
+server/media.vorher-*/
+server/.testmedien.*/
 start.html
 video.mp4
 *.synctex.gz
