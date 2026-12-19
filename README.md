@@ -27,6 +27,8 @@ Das Selection Panel ist ein modulares Eingabesystem mit physischen Tastern und L
                         └───────────┘                         └───────────┘
 ```
 
+> **Firmware und Server gehören zusammen.** `firmware/` und `server/` dieses Repositorys sprechen das Textprotokoll unten (`PRESS 001`, `LEDSET 001`, 115200 Baud) und werden nur gemeinsam aktualisiert; die Firmware meldet ihre Version mit `FW <version>`. Das 10-Kanal-Panel im Repository [embedded_projekt](https://github.com/unger-robotics/embedded_projekt) heißt ebenfalls Selection-Panel, nutzt aber ein binäres Protokoll (COBS, CRC16) mit Python-Bridge. Firmware und Gegenstelle der beiden Projekte passen nicht zueinander.
+
 ## Features
 
 - **10–100 Taster** mit zeitbasierter Entprellung (30 ms)
@@ -241,7 +243,13 @@ HTTP_PORT = 8080
 
 ### Skalierung auf 100 Taster
 
-In `config.h` `BTN_COUNT` und `LED_COUNT` auf `100` setzen, im Server `PROTOTYPE_MODE = False`. Die Byte-Anzahl der Schieberegister-Kette berechnet sich automatisch (13 Bytes); die SPI-Transferzeit bleibt mit ca. 320 µs deutlich im 5-ms-Zyklus.
+Drei Stellen gehören zusammen und werden gemeinsam umgestellt:
+
+1. Firmware: in `firmware/include/config.h` `BTN_COUNT` und `LED_COUNT` auf `100` setzen, neu flashen. Die Byte-Anzahl der Schieberegister-Kette berechnet sich automatisch (13 Bytes); die SPI-Transferzeit bleibt mit ca. 320 µs deutlich im 5-ms-Zyklus.
+2. Server: in `server/server.py` `PROTOTYPE_MODE = False` setzen (`NUM_MEDIA` = 100).
+3. Medien: `001.jpg` + `001.mp3` bis `100.jpg` + `100.mp3` in `server/media/` (Testmedien siehe „Medien bereitstellen“). Der Server prüft den Bestand beim Start und meldet fehlende Dateien im Log.
+
+Steht der Server noch auf 10 Medien, verwirft er die Taster 11 bis 100 mit der Warnung „Button-ID ausserhalb Bereich“. Fehlende Medien meldet er beim Start als „Fehlende Medien“.
 
 ## Dokumentation
 

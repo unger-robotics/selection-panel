@@ -34,6 +34,7 @@ PATCH - Bugfixes (rueckwaertskompatibel)
 
 ### Geändert
 
+- README: Hinweis, dass Firmware und Server zusammengehören und nicht zum gleichnamigen 10-Kanal-Panel in `embedded_projekt` (binäres Protokoll) passen; Skalierung auf 100 Taster als Liste der drei Stellen Firmware, Server und Medien
 - **Server**: Serial-Port kommt aus der Umgebungsvariable `SERIAL_PORT` statt aus dem Code. Ohne Angabe sucht der Server bei jedem Verbindungsversuch nach `/dev/serial/by-id/usb-Espressif*` (Fallback `/dev/ttyACM0`) und warnt bei mehreren Treffern. `/status` zeigt den genutzten Port. Fehlt das Gerät, steht „Serial-Port nicht gefunden“ im Log statt eines stty-Fehlers.
 - **Dokumentation**: README und CLAUDE.md überarbeitet und mit Firmware und Server abgeglichen. systemd-Vorlage in PI-INTEGRATION mit `Environment=SERIAL_PORT=…`.
 
