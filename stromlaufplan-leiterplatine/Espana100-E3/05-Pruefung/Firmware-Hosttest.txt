@@ -1,0 +1,4 @@
+Hostsimulation Arduino-ESP32 2.x
+100 Einzeltasten, 100 Gruppentests, Alle/Aus, 104 Bits, PWM und Befehle bestanden.
+Hostsimulation Arduino-ESP32 3.x
+100 Einzeltasten, 100 Gruppentests, Alle/Aus, 104 Bits, PWM und Befehle bestanden.

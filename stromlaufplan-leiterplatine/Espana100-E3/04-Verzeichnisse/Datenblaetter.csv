@@ -1,0 +1,15 @@
+﻿Hersteller;Typ oder Thema;Verwendung;Quelle
+Texas Instruments;SN74HC595N;U1–U13, Tabelle 5-1 und Funktion von OE;https://www.ti.com/lit/ds/symlink/sn74hc595.pdf
+Texas Instruments;CD4021BE;U14–U26, Pinbelegung und Zeitverhalten;https://www.ti.com/lit/ds/symlink/cd4021b.pdf
+Toshiba;TBD62783APG;U27–U39, DIP-18, Eingangsschwellen;https://toshiba.semicon-storage.com/info/datasheet_en_20160511.pdf?did=30523
+Seeed Studio;XIAO ESP32-S3;J1 und J2, Belegung des Moduls;https://wiki.seeedstudio.com/xiao_esp32s3_pin_multiplexing/
+Espressif;ESP32-S3;Kap. 3, GPIO3 beim Reset und JTAG-Auswahl;https://documentation.espressif.com/esp32-s3_datasheet_en.pdf
+Kingbright;L-7104MBDK;LED, Datenblatt beim Händler, Einzelwerte prüfen;https://cdn-reichelt.de/documents/datenblatt/A500/L-7104MBDK_ENG_TDS.pdf
+JST;XH-Serie;B10B-XH-A, XHP-10 und Kontaktwahl;https://www.jst.com/wp-content/uploads/2025/06/eXH.pdf
+Phoenix Contact;1715734;MKDS 1,5/3-5,08, Raster und Bohrungen;https://www.phoenixcontact.com/de-de/produkte/leiterplattenklemme-mkds-15-3-508-1715734
+Littelfuse;559 / 560;Serie 560, Halter und Montagebild auf Seite 2;https://www.littelfuse.com/assetdocs/littelfuse_fuse_holder_559_560_datasheet?assetguid=e5df74ca-cbc9-4ae3-a8e5-3d2504b27b6f
+Yageo;MF0-Serie;Serie MF0207, Abmessungen und Drahtformung;https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M
+Yageo;RC0805FR-0747RL;R204–R208, 47 Ω;https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-0747RL
+Yageo;RC0805FR-07330RL;R301–R400, 330 Ω;https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-07330RL
+JLCPCB;Bestückungsregeln;Gehäuseabstand zur Platinenkante;https://jlcpcb.com/help/article/terms-and-conditions-of-jlcpcb-assembly-service
+JLCPCB;Prozessränder;Nutzen, Passermarken und Werkzeugbohrungen;https://jlcpcb.com/help/article/how-to-add-edge-rails-fiducials-for-pcb-assembly-order

@@ -1,0 +1,193 @@
+﻿Aufdruck;Pin;Anschluss lokal;Funktion;Netz (KiCad);Status elektrisch;Blatt 1 / Feld;Anschluss M1;Position M1;Anschluss M2;Position M2;Gegenstellen im Modul (alle Optionen)
+C1;1;-C1:1;;GND;verbunden;E1;-K101-C1:1;bestückt;-K102-C1:1;bestückt;-C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+C1;2;-C1:2;;3V3;verbunden;E1;-K101-C1:2;bestückt;-K102-C1:2;bestückt;-C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+C2;1;-C2:1;;GND;verbunden;E2;-K101-C2:1;bestückt;-K102-C2:1;bestückt;-C1:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+C2;2;-C2:2;;3V3;verbunden;E2;-K101-C2:2;bestückt;-K102-C2:2;bestückt;-C1:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+C3;1;-C3:1;;GND;verbunden;E2;-K101-C3:1;bestückt;-K102-C3:1;bestückt;-C1:1, -C2:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+C3;2;-C3:2;;3V3;verbunden;E2;-K101-C3:2;bestückt;-K102-C3:2;bestückt;-C1:2, -C2:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+C4;1;-C4:1;;3V3;verbunden;E3;-K101-C4:1;bestückt;-K102-C4:1;bestückt;-C1:2, -C2:2, -C3:2, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+C4;2;-C4:2;;GND;verbunden;E3;-K101-C4:2;bestückt;-K102-C4:2;bestückt;-C1:1, -C2:1, -C3:1, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+D1;1;-P1:1;K;GND;verbunden;B5;-K101-P1:1;bestückt;-K102-P1:1;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+D1;2;-P1:2;A;Net-(D1-A);verbunden;B5;-K101-P1:2;bestückt;-K102-P1:2;bestückt;-R1:2
+D2;1;-P2:1;K;GND;verbunden;B5;-K101-P2:1;bestückt;-K102-P2:1;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+D2;2;-P2:2;A;Net-(D2-A);verbunden;B5;-K101-P2:2;bestückt;-K102-P2:2;bestückt;-R2:2
+D3;1;-P3:1;K;GND;verbunden;B5;-K101-P3:1;bestückt;-K102-P3:1;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+D3;2;-P3:2;A;Net-(D3-A);verbunden;B5;-K101-P3:2;bestückt;-K102-P3:2;bestückt;-R3:2
+D4;1;-P4:1;K;GND;verbunden;B5;-K101-P4:1;bestückt;-K102-P4:1;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+D4;2;-P4:2;A;Net-(D4-A);verbunden;B5;-K101-P4:2;bestückt;-K102-P4:2;bestückt;-R4:2
+D5;1;-P5:1;K;GND;verbunden;C5;-K101-P5:1;bestückt;-K102-P5:1;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+D5;2;-P5:2;A;Net-(D5-A);verbunden;C5;-K101-P5:2;bestückt;-K102-P5:2;bestückt;-R5:2
+D6;1;-P6:1;K;GND;verbunden;C5;-K101-P6:1;bestückt;-K102-P6:1;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+D6;2;-P6:2;A;Net-(D6-A);verbunden;C5;-K101-P6:2;bestückt;-K102-P6:2;bestückt;-R6:2
+D7;1;-P7:1;K;GND;verbunden;C5;-K101-P7:1;bestückt;-K102-P7:1;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+D7;2;-P7:2;A;Net-(D7-A);verbunden;C5;-K101-P7:2;bestückt;-K102-P7:2;bestückt;-R7:2
+D8;1;-P8:1;K;GND;verbunden;C5;-K101-P8:1;bestückt;-K102-P8:1;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+D8;2;-P8:2;A;Net-(D8-A);verbunden;C5;-K101-P8:2;bestückt;-K102-P8:2;bestückt;-R8:2
+D9;1;-P9:1;K;GND;verbunden;D5;-K101-P9:1;bestückt;-K102-P9:1;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+D9;2;-P9:2;A;Net-(D9-A);verbunden;D5;-K101-P9:2;bestückt;-K102-P9:2;bestückt;-R9:2
+D10;1;-P10:1;K;GND;verbunden;D5;-K101-P10:1;bestückt;-K102-P10:1;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+D10;2;-P10:2;A;Net-(D10-A);verbunden;D5;-K101-P10:2;bestückt;-K102-P10:2;bestückt;-R10:2
+J1;1;-X1:1;D0;/LED_RCK;verbunden;B1;-K101-X1:1;bestückt;-K102-X1:1;frei lassen;-X3:3, -X4:3, -R22:1, -K11:12, -K12:12
+J1;2;-X1:2;D1;/BTN_PS;verbunden;B1;-K101-X1:2;bestückt;-K102-X1:2;frei lassen;-X3:6, -X4:6, -K13:9, -K14:9
+J1;3;-X1:3;D2;/LED_OE;verbunden;B1;-K101-X1:3;bestückt;-K102-X1:3;frei lassen;-X3:5, -X4:5, -R21:2, -K11:13, -K12:13
+J1;4;-X1:4;D3;unconnected-(J1-D3-Pad4);bewusst frei;B1;-K101-X1:4;bestückt;-K102-X1:4;frei lassen;
+J1;5;-X1:5;D4;unconnected-(J1-D4-Pad5);bewusst frei;B1;-K101-X1:5;bestückt;-K102-X1:5;frei lassen;
+J1;6;-X1:6;D5;unconnected-(J1-D5-Pad6);bewusst frei;B1;-K101-X1:6;bestückt;-K102-X1:6;frei lassen;
+J1;7;-X1:7;D6;unconnected-(J1-D6-Pad7);bewusst frei;B1;-K101-X1:7;bestückt;-K102-X1:7;frei lassen;
+J2;1;-X2:1;5V;+5V;VBUS lokal / ohne Abgang;B2;-K101-X2:1;bestückt;-K102-X2:1;frei lassen;
+J2;2;-X2:2;GND;GND;verbunden;B2;-K101-X2:2;bestückt;-K102-X2:2;frei lassen;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+J2;3;-X2:3;3V3;3V3;verbunden;B2;-K101-X2:3;bestückt;-K102-X2:3;frei lassen;-C1:2, -C2:2, -C3:2, -C4:1, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+J2;4;-X2:4;D10;/LED_MOSI;verbunden;B2;-K101-X2:4;bestückt;-K102-X2:4;frei lassen;-X3:4, -K11:14
+J2;5;-X2:5;D9;/BTN_MISO;verbunden;B2;-K101-X2:5;bestückt;-K102-X2:5;frei lassen;-X3:7, -K13:3
+J2;6;-X2:6;D8;/SCK;verbunden;B2;-K101-X2:6;bestückt;-K102-X2:6;frei lassen;-X3:9, -X4:9, -K11:11, -K12:11, -K13:10, -K14:10
+J2;7;-X2:7;D7;unconnected-(J2-D7-Pad7);bewusst frei;B2;-K101-X2:7;bestückt;-K102-X2:7;frei lassen;
+J3;1;-X3:1;Pin_1;3V3;verbunden;C1;-K101-X3:1;frei lassen;-K102-X3:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+J3;2;-X3:2;Pin_2;GND;verbunden;C1;-K101-X3:2;frei lassen;-K102-X3:2;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+J3;3;-X3:3;Pin_3;/LED_RCK;verbunden;C1;-K101-X3:3;frei lassen;-K102-X3:3;bestückt;-X1:1, -X4:3, -R22:1, -K11:12, -K12:12
+J3;4;-X3:4;Pin_4;/LED_MOSI;verbunden;C1;-K101-X3:4;frei lassen;-K102-X3:4;bestückt;-X2:4, -K11:14
+J3;5;-X3:5;Pin_5;/LED_OE;verbunden;C1;-K101-X3:5;frei lassen;-K102-X3:5;bestückt;-X1:3, -X4:5, -R21:2, -K11:13, -K12:13
+J3;6;-X3:6;Pin_6;/BTN_PS;verbunden;C1;-K101-X3:6;frei lassen;-K102-X3:6;bestückt;-X1:2, -X4:6, -K13:9, -K14:9
+J3;7;-X3:7;Pin_7;/BTN_MISO;verbunden;C1;-K101-X3:7;frei lassen;-K102-X3:7;bestückt;-X2:5, -K13:3
+J3;8;-X3:8;Pin_8;GND;verbunden;C1;-K101-X3:8;frei lassen;-K102-X3:8;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+J3;9;-X3:9;Pin_9;/SCK;verbunden;C1;-K101-X3:9;frei lassen;-K102-X3:9;bestückt;-X2:6, -X4:9, -K11:11, -K12:11, -K13:10, -K14:10
+J3;10;-X3:10;Pin_10;GND;verbunden;C1;-K101-X3:10;frei lassen;-K102-X3:10;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+J4;1;-X4:1;Pin_1;3V3;verbunden;C2;-K101-X4:1;bestückt;-K102-X4:1;frei lassen;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+J4;2;-X4:2;Pin_2;GND;verbunden;C2;-K101-X4:2;bestückt;-K102-X4:2;frei lassen;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+J4;3;-X4:3;Pin_3;/LED_RCK;verbunden;C2;-K101-X4:3;bestückt;-K102-X4:3;frei lassen;-X1:1, -X3:3, -R22:1, -K11:12, -K12:12
+J4;4;-X4:4;Pin_4;/LED_NEXT;verbunden;C2;-K101-X4:4;bestückt;-K102-X4:4;frei lassen;-K12:9
+J4;5;-X4:5;Pin_5;/LED_OE;verbunden;C2;-K101-X4:5;bestückt;-K102-X4:5;frei lassen;-X1:3, -X3:5, -R21:2, -K11:13, -K12:13
+J4;6;-X4:6;Pin_6;/BTN_PS;verbunden;C2;-K101-X4:6;bestückt;-K102-X4:6;frei lassen;-X1:2, -X3:6, -K13:9, -K14:9
+J4;7;-X4:7;Pin_7;/BTN_NEXT;verbunden;C2;-K101-X4:7;bestückt;-K102-X4:7;frei lassen;-R23:2, -K14:11
+J4;8;-X4:8;Pin_8;GND;verbunden;C2;-K101-X4:8;bestückt;-K102-X4:8;frei lassen;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+J4;9;-X4:9;Pin_9;/SCK;verbunden;C2;-K101-X4:9;bestückt;-K102-X4:9;frei lassen;-X2:6, -X3:9, -K11:11, -K12:11, -K13:10, -K14:10
+J4;10;-X4:10;Pin_10;GND;verbunden;C2;-K101-X4:10;bestückt;-K102-X4:10;frei lassen;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+R1;1;-R1:1;;Net-(U1-QA);verbunden;B5;-K101-R1:1;bestückt;-K102-R1:1;bestückt;-K11:15
+R1;2;-R1:2;;Net-(D1-A);verbunden;B5;-K101-R1:2;bestückt;-K102-R1:2;bestückt;-P1:2
+R2;1;-R2:1;;Net-(U1-QB);verbunden;B5;-K101-R2:1;bestückt;-K102-R2:1;bestückt;-K11:1
+R2;2;-R2:2;;Net-(D2-A);verbunden;B5;-K101-R2:2;bestückt;-K102-R2:2;bestückt;-P2:2
+R3;1;-R3:1;;Net-(U1-QC);verbunden;B5;-K101-R3:1;bestückt;-K102-R3:1;bestückt;-K11:2
+R3;2;-R3:2;;Net-(D3-A);verbunden;B5;-K101-R3:2;bestückt;-K102-R3:2;bestückt;-P3:2
+R4;1;-R4:1;;Net-(U1-QD);verbunden;B5;-K101-R4:1;bestückt;-K102-R4:1;bestückt;-K11:3
+R4;2;-R4:2;;Net-(D4-A);verbunden;B5;-K101-R4:2;bestückt;-K102-R4:2;bestückt;-P4:2
+R5;1;-R5:1;;Net-(U1-QE);verbunden;C5;-K101-R5:1;bestückt;-K102-R5:1;bestückt;-K11:4
+R5;2;-R5:2;;Net-(D5-A);verbunden;C5;-K101-R5:2;bestückt;-K102-R5:2;bestückt;-P5:2
+R6;1;-R6:1;;Net-(U1-QF);verbunden;C5;-K101-R6:1;bestückt;-K102-R6:1;bestückt;-K11:5
+R6;2;-R6:2;;Net-(D6-A);verbunden;C5;-K101-R6:2;bestückt;-K102-R6:2;bestückt;-P6:2
+R7;1;-R7:1;;Net-(U1-QG);verbunden;C5;-K101-R7:1;bestückt;-K102-R7:1;bestückt;-K11:6
+R7;2;-R7:2;;Net-(D7-A);verbunden;C5;-K101-R7:2;bestückt;-K102-R7:2;bestückt;-P7:2
+R8;1;-R8:1;;Net-(U1-QH);verbunden;C5;-K101-R8:1;bestückt;-K102-R8:1;bestückt;-K11:7
+R8;2;-R8:2;;Net-(D8-A);verbunden;C5;-K101-R8:2;bestückt;-K102-R8:2;bestückt;-P8:2
+R9;1;-R9:1;;Net-(U2-QA);verbunden;D5;-K101-R9:1;bestückt;-K102-R9:1;bestückt;-K12:15
+R9;2;-R9:2;;Net-(D9-A);verbunden;D5;-K101-R9:2;bestückt;-K102-R9:2;bestückt;-P9:2
+R10;1;-R10:1;;Net-(U2-QB);verbunden;D5;-K101-R10:1;bestückt;-K102-R10:1;bestückt;-K12:1
+R10;2;-R10:2;;Net-(D10-A);verbunden;D5;-K101-R10:2;bestückt;-K102-R10:2;bestückt;-P10:2
+R11;1;-R11:1;;3V3;verbunden;B6;-K101-R11:1;bestückt;-K102-R11:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R11;2;-R11:2;;Net-(U3-PI-8);verbunden;B6;-K101-R11:2;bestückt;-K102-R11:2;bestückt;-S1:1, -K13:1
+R12;1;-R12:1;;3V3;verbunden;B6;-K101-R12:1;bestückt;-K102-R12:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R12;2;-R12:2;;Net-(U3-PI-7);verbunden;B6;-K101-R12:2;bestückt;-K102-R12:2;bestückt;-S2:1, -K13:15
+R13;1;-R13:1;;3V3;verbunden;B6;-K101-R13:1;bestückt;-K102-R13:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R13;2;-R13:2;;Net-(U3-PI-6);verbunden;B6;-K101-R13:2;bestückt;-K102-R13:2;bestückt;-S3:1, -K13:14
+R14;1;-R14:1;;3V3;verbunden;B6;-K101-R14:1;bestückt;-K102-R14:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R14;2;-R14:2;;Net-(U3-PI-5);verbunden;B6;-K101-R14:2;bestückt;-K102-R14:2;bestückt;-S4:1, -K13:13
+R15;1;-R15:1;;3V3;verbunden;C6;-K101-R15:1;bestückt;-K102-R15:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R15;2;-R15:2;;Net-(U3-PI-4);verbunden;C6;-K101-R15:2;bestückt;-K102-R15:2;bestückt;-S5:1, -K13:4
+R16;1;-R16:1;;3V3;verbunden;C6;-K101-R16:1;bestückt;-K102-R16:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R16;2;-R16:2;;Net-(U3-PI-3);verbunden;C6;-K101-R16:2;bestückt;-K102-R16:2;bestückt;-S6:1, -K13:5
+R17;1;-R17:1;;3V3;verbunden;C6;-K101-R17:1;bestückt;-K102-R17:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R17;2;-R17:2;;Net-(U3-PI-2);verbunden;C6;-K101-R17:2;bestückt;-K102-R17:2;bestückt;-S7:1, -K13:6
+R18;1;-R18:1;;3V3;verbunden;C6;-K101-R18:1;bestückt;-K102-R18:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R18;2;-R18:2;;Net-(U3-PI-1);verbunden;C6;-K101-R18:2;bestückt;-K102-R18:2;bestückt;-S8:1, -K13:7
+R19;1;-R19:1;;3V3;verbunden;D6;-K101-R19:1;bestückt;-K102-R19:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R19;2;-R19:2;;Net-(U4-PI-8);verbunden;D6;-K101-R19:2;bestückt;-K102-R19:2;bestückt;-S9:1, -K14:1
+R20;1;-R20:1;;3V3;verbunden;D6;-K101-R20:1;bestückt;-K102-R20:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R20;2;-R20:2;;Net-(U4-PI-7);verbunden;D6;-K101-R20:2;bestückt;-K102-R20:2;bestückt;-S10:1, -K14:15
+R21;1;-R21:1;;3V3;verbunden;D1;-K101-R21:1;bestückt;-K102-R21:1;frei lassen;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R21;2;-R21:2;;/LED_OE;verbunden;D1;-K101-R21:2;bestückt;-K102-R21:2;frei lassen;-X1:3, -X3:5, -X4:5, -K11:13, -K12:13
+R22;1;-R22:1;;/LED_RCK;verbunden;D2;-K101-R22:1;bestückt;-K102-R22:1;frei lassen;-X1:1, -X3:3, -X4:3, -K11:12, -K12:12
+R22;2;-R22:2;;GND;verbunden;D2;-K101-R22:2;bestückt;-K102-R22:2;frei lassen;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+R23;1;-R23:1;;3V3;verbunden;D2;-K101-R23:1;frei lassen;-K102-R23:1;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+R23;2;-R23:2;;/BTN_NEXT;verbunden;D2;-K101-R23:2;frei lassen;-K102-R23:2;bestückt;-X4:7, -K14:11
+SW1;1;-S1:1;1;Net-(U3-PI-8);verbunden;B6;-K101-S1:1;bestückt;-K102-S1:1;bestückt;-R11:2, -K13:1
+SW1;2;-S1:2;2;GND;verbunden;B6;-K101-S1:2;bestückt;-K102-S1:2;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+SW2;1;-S2:1;1;Net-(U3-PI-7);verbunden;B6;-K101-S2:1;bestückt;-K102-S2:1;bestückt;-R12:2, -K13:15
+SW2;2;-S2:2;2;GND;verbunden;B6;-K101-S2:2;bestückt;-K102-S2:2;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+SW3;1;-S3:1;1;Net-(U3-PI-6);verbunden;B6;-K101-S3:1;bestückt;-K102-S3:1;bestückt;-R13:2, -K13:14
+SW3;2;-S3:2;2;GND;verbunden;B6;-K101-S3:2;bestückt;-K102-S3:2;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+SW4;1;-S4:1;1;Net-(U3-PI-5);verbunden;B6;-K101-S4:1;bestückt;-K102-S4:1;bestückt;-R14:2, -K13:13
+SW4;2;-S4:2;2;GND;verbunden;B6;-K101-S4:2;bestückt;-K102-S4:2;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+SW5;1;-S5:1;1;Net-(U3-PI-4);verbunden;C6;-K101-S5:1;bestückt;-K102-S5:1;bestückt;-R15:2, -K13:4
+SW5;2;-S5:2;2;GND;verbunden;C6;-K101-S5:2;bestückt;-K102-S5:2;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+SW6;1;-S6:1;1;Net-(U3-PI-3);verbunden;C6;-K101-S6:1;bestückt;-K102-S6:1;bestückt;-R16:2, -K13:5
+SW6;2;-S6:2;2;GND;verbunden;C6;-K101-S6:2;bestückt;-K102-S6:2;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+SW7;1;-S7:1;1;Net-(U3-PI-2);verbunden;C6;-K101-S7:1;bestückt;-K102-S7:1;bestückt;-R17:2, -K13:6
+SW7;2;-S7:2;2;GND;verbunden;C6;-K101-S7:2;bestückt;-K102-S7:2;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+SW8;1;-S8:1;1;Net-(U3-PI-1);verbunden;C6;-K101-S8:1;bestückt;-K102-S8:1;bestückt;-R18:2, -K13:7
+SW8;2;-S8:2;2;GND;verbunden;C6;-K101-S8:2;bestückt;-K102-S8:2;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+SW9;1;-S9:1;1;Net-(U4-PI-8);verbunden;D6;-K101-S9:1;bestückt;-K102-S9:1;bestückt;-R19:2, -K14:1
+SW9;2;-S9:2;2;GND;verbunden;D6;-K101-S9:2;bestückt;-K102-S9:2;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S10:2, -K11:8, -K12:8, -K13:8, -K14:8
+SW10;1;-S10:1;1;Net-(U4-PI-7);verbunden;D6;-K101-S10:1;bestückt;-K102-S10:1;bestückt;-R20:2, -K14:15
+SW10;2;-S10:2;2;GND;verbunden;D6;-K101-S10:2;bestückt;-K102-S10:2;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -K11:8, -K12:8, -K13:8, -K14:8
+U1;1;-K11:1;QB;Net-(U1-QB);verbunden;C4;-K101-K11:1;bestückt;-K102-K11:1;bestückt;-R2:1
+U1;2;-K11:2;QC;Net-(U1-QC);verbunden;C4;-K101-K11:2;bestückt;-K102-K11:2;bestückt;-R3:1
+U1;3;-K11:3;QD;Net-(U1-QD);verbunden;C4;-K101-K11:3;bestückt;-K102-K11:3;bestückt;-R4:1
+U1;4;-K11:4;QE;Net-(U1-QE);verbunden;C4;-K101-K11:4;bestückt;-K102-K11:4;bestückt;-R5:1
+U1;5;-K11:5;QF;Net-(U1-QF);verbunden;C4;-K101-K11:5;bestückt;-K102-K11:5;bestückt;-R6:1
+U1;6;-K11:6;QG;Net-(U1-QG);verbunden;C4;-K101-K11:6;bestückt;-K102-K11:6;bestückt;-R7:1
+U1;7;-K11:7;QH;Net-(U1-QH);verbunden;C4;-K101-K11:7;bestückt;-K102-K11:7;bestückt;-R8:1
+U1;8;-K11:8;GND;GND;verbunden;C4;-K101-K11:8;bestückt;-K102-K11:8;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K12:8, -K13:8, -K14:8
+U1;9;-K11:9;QH';Net-(U1-QH');verbunden;C4;-K101-K11:9;bestückt;-K102-K11:9;bestückt;-K12:14
+U1;10;-K11:10;~{SRCLR};3V3;verbunden;C4;-K101-K11:10;bestückt;-K102-K11:10;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+U1;11;-K11:11;SCK;/SCK;verbunden;C4;-K101-K11:11;bestückt;-K102-K11:11;bestückt;-X2:6, -X3:9, -X4:9, -K12:11, -K13:10, -K14:10
+U1;12;-K11:12;RCK;/LED_RCK;verbunden;C4;-K101-K11:12;bestückt;-K102-K11:12;bestückt;-X1:1, -X3:3, -X4:3, -R22:1, -K12:12
+U1;13;-K11:13;~{OE};/LED_OE;verbunden;C4;-K101-K11:13;bestückt;-K102-K11:13;bestückt;-X1:3, -X3:5, -X4:5, -R21:2, -K12:13
+U1;14;-K11:14;SER;/LED_MOSI;verbunden;C4;-K101-K11:14;bestückt;-K102-K11:14;bestückt;-X2:4, -X3:4
+U1;15;-K11:15;QA;Net-(U1-QA);verbunden;C4;-K101-K11:15;bestückt;-K102-K11:15;bestückt;-R1:1
+U1;16;-K11:16;VCC;3V3;verbunden;C4;-K101-K11:16;bestückt;-K102-K11:16;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+U2;1;-K12:1;QB;Net-(U2-QB);verbunden;E4;-K101-K12:1;bestückt;-K102-K12:1;bestückt;-R10:1
+U2;2;-K12:2;QC;unconnected-(U2-QC-Pad2);bewusst frei;E4;-K101-K12:2;bestückt;-K102-K12:2;bestückt;
+U2;3;-K12:3;QD;unconnected-(U2-QD-Pad3);bewusst frei;E4;-K101-K12:3;bestückt;-K102-K12:3;bestückt;
+U2;4;-K12:4;QE;unconnected-(U2-QE-Pad4);bewusst frei;E4;-K101-K12:4;bestückt;-K102-K12:4;bestückt;
+U2;5;-K12:5;QF;unconnected-(U2-QF-Pad5);bewusst frei;E4;-K101-K12:5;bestückt;-K102-K12:5;bestückt;
+U2;6;-K12:6;QG;unconnected-(U2-QG-Pad6);bewusst frei;E4;-K101-K12:6;bestückt;-K102-K12:6;bestückt;
+U2;7;-K12:7;QH;unconnected-(U2-QH-Pad7);bewusst frei;E4;-K101-K12:7;bestückt;-K102-K12:7;bestückt;
+U2;8;-K12:8;GND;GND;verbunden;E4;-K101-K12:8;bestückt;-K102-K12:8;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K13:8, -K14:8
+U2;9;-K12:9;QH';/LED_NEXT;verbunden;E4;-K101-K12:9;bestückt;-K102-K12:9;bestückt;-X4:4
+U2;10;-K12:10;~{SRCLR};3V3;verbunden;E4;-K101-K12:10;bestückt;-K102-K12:10;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+U2;11;-K12:11;SCK;/SCK;verbunden;E4;-K101-K12:11;bestückt;-K102-K12:11;bestückt;-X2:6, -X3:9, -X4:9, -K11:11, -K13:10, -K14:10
+U2;12;-K12:12;RCK;/LED_RCK;verbunden;E4;-K101-K12:12;bestückt;-K102-K12:12;bestückt;-X1:1, -X3:3, -X4:3, -R22:1, -K11:12
+U2;13;-K12:13;~{OE};/LED_OE;verbunden;E4;-K101-K12:13;bestückt;-K102-K12:13;bestückt;-X1:3, -X3:5, -X4:5, -R21:2, -K11:13
+U2;14;-K12:14;SER;Net-(U1-QH');verbunden;E4;-K101-K12:14;bestückt;-K102-K12:14;bestückt;-K11:9
+U2;15;-K12:15;QA;Net-(U2-QA);verbunden;E4;-K101-K12:15;bestückt;-K102-K12:15;bestückt;-R9:1
+U2;16;-K12:16;VCC;3V3;verbunden;E4;-K101-K12:16;bestückt;-K102-K12:16;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+U3;1;-K13:1;PI-8;Net-(U3-PI-8);verbunden;C7;-K101-K13:1;bestückt;-K102-K13:1;bestückt;-R11:2, -S1:1
+U3;2;-K13:2;Q6;unconnected-(U3-Q6-Pad2);bewusst frei;C7;-K101-K13:2;bestückt;-K102-K13:2;bestückt;
+U3;3;-K13:3;Q8;/BTN_MISO;verbunden;C7;-K101-K13:3;bestückt;-K102-K13:3;bestückt;-X2:5, -X3:7
+U3;4;-K13:4;PI-4;Net-(U3-PI-4);verbunden;C7;-K101-K13:4;bestückt;-K102-K13:4;bestückt;-R15:2, -S5:1
+U3;5;-K13:5;PI-3;Net-(U3-PI-3);verbunden;C7;-K101-K13:5;bestückt;-K102-K13:5;bestückt;-R16:2, -S6:1
+U3;6;-K13:6;PI-2;Net-(U3-PI-2);verbunden;C7;-K101-K13:6;bestückt;-K102-K13:6;bestückt;-R17:2, -S7:1
+U3;7;-K13:7;PI-1;Net-(U3-PI-1);verbunden;C7;-K101-K13:7;bestückt;-K102-K13:7;bestückt;-R18:2, -S8:1
+U3;8;-K13:8;VSS;GND;verbunden;C7;-K101-K13:8;bestückt;-K102-K13:8;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K14:8
+U3;9;-K13:9;P/S;/BTN_PS;verbunden;C7;-K101-K13:9;bestückt;-K102-K13:9;bestückt;-X1:2, -X3:6, -X4:6, -K14:9
+U3;10;-K13:10;CLOCK;/SCK;verbunden;C7;-K101-K13:10;bestückt;-K102-K13:10;bestückt;-X2:6, -X3:9, -X4:9, -K11:11, -K12:11, -K14:10
+U3;11;-K13:11;SERIN;Net-(U3-SERIN);verbunden;C7;-K101-K13:11;bestückt;-K102-K13:11;bestückt;-K14:3
+U3;12;-K13:12;Q7;unconnected-(U3-Q7-Pad12);bewusst frei;C7;-K101-K13:12;bestückt;-K102-K13:12;bestückt;
+U3;13;-K13:13;PI-5;Net-(U3-PI-5);verbunden;C7;-K101-K13:13;bestückt;-K102-K13:13;bestückt;-R14:2, -S4:1
+U3;14;-K13:14;PI-6;Net-(U3-PI-6);verbunden;C7;-K101-K13:14;bestückt;-K102-K13:14;bestückt;-R13:2, -S3:1
+U3;15;-K13:15;PI-7;Net-(U3-PI-7);verbunden;C7;-K101-K13:15;bestückt;-K102-K13:15;bestückt;-R12:2, -S2:1
+U3;16;-K13:16;VDD;3V3;verbunden;C7;-K101-K13:16;bestückt;-K102-K13:16;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+U4;1;-K14:1;PI-8;Net-(U4-PI-8);verbunden;E7;-K101-K14:1;bestückt;-K102-K14:1;bestückt;-R19:2, -S9:1
+U4;2;-K14:2;Q6;unconnected-(U4-Q6-Pad2);bewusst frei;E7;-K101-K14:2;bestückt;-K102-K14:2;bestückt;
+U4;3;-K14:3;Q8;Net-(U3-SERIN);verbunden;E7;-K101-K14:3;bestückt;-K102-K14:3;bestückt;-K13:11
+U4;4;-K14:4;PI-4;3V3;verbunden;E7;-K101-K14:4;bestückt;-K102-K14:4;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+U4;5;-K14:5;PI-3;3V3;verbunden;E7;-K101-K14:5;bestückt;-K102-K14:5;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:6, -K14:7, -K14:13, -K14:14, -K14:16
+U4;6;-K14:6;PI-2;3V3;verbunden;E7;-K101-K14:6;bestückt;-K102-K14:6;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:7, -K14:13, -K14:14, -K14:16
+U4;7;-K14:7;PI-1;3V3;verbunden;E7;-K101-K14:7;bestückt;-K102-K14:7;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:13, -K14:14, -K14:16
+U4;8;-K14:8;VSS;GND;verbunden;E7;-K101-K14:8;bestückt;-K102-K14:8;bestückt;-C1:1, -C2:1, -C3:1, -C4:2, -P1:1, -P2:1, -P3:1, -P4:1, -P5:1, -P6:1, -P7:1, -P8:1, -P9:1, -P10:1, -X2:2, -X3:2, -X3:8, -X3:10, -X4:2, -X4:8, -X4:10, -R22:2, -S1:2, -S2:2, -S3:2, -S4:2, -S5:2, -S6:2, -S7:2, -S8:2, -S9:2, -S10:2, -K11:8, -K12:8, -K13:8
+U4;9;-K14:9;P/S;/BTN_PS;verbunden;E7;-K101-K14:9;bestückt;-K102-K14:9;bestückt;-X1:2, -X3:6, -X4:6, -K13:9
+U4;10;-K14:10;CLOCK;/SCK;verbunden;E7;-K101-K14:10;bestückt;-K102-K14:10;bestückt;-X2:6, -X3:9, -X4:9, -K11:11, -K12:11, -K13:10
+U4;11;-K14:11;SERIN;/BTN_NEXT;verbunden;E7;-K101-K14:11;bestückt;-K102-K14:11;bestückt;-X4:7, -R23:2
+U4;12;-K14:12;Q7;unconnected-(U4-Q7-Pad12);bewusst frei;E7;-K101-K14:12;bestückt;-K102-K14:12;bestückt;
+U4;13;-K14:13;PI-5;3V3;verbunden;E7;-K101-K14:13;bestückt;-K102-K14:13;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:14, -K14:16
+U4;14;-K14:14;PI-6;3V3;verbunden;E7;-K101-K14:14;bestückt;-K102-K14:14;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:16
+U4;15;-K14:15;PI-7;Net-(U4-PI-7);verbunden;E7;-K101-K14:15;bestückt;-K102-K14:15;bestückt;-R20:2, -S10:1
+U4;16;-K14:16;VDD;3V3;verbunden;E7;-K101-K14:16;bestückt;-K102-K14:16;bestückt;-C1:2, -C2:2, -C3:2, -C4:1, -X2:3, -X3:1, -X4:1, -R11:1, -R12:1, -R13:1, -R14:1, -R15:1, -R16:1, -R17:1, -R18:1, -R19:1, -R20:1, -R21:1, -R23:1, -K11:10, -K11:16, -K12:10, -K12:16, -K13:16, -K14:4, -K14:5, -K14:6, -K14:7, -K14:13, -K14:14

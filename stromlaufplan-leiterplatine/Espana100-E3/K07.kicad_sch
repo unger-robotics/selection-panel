@@ -1,0 +1,10081 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ce1097a6-2134-5454-884f-f512806ad9ea")
+	(paper "A3")
+	(title_block
+		(title "Kanäle 049 bis 056")
+		(date "2026-12-20")
+		(rev "E3")
+		(company "España 100")
+		(comment 1 "ES100-E-08")
+		(comment 2 "Stromlaufplan")
+		(comment 3 "Entwurf D1")
+		(comment 4 "DE")
+	)
+	(lib_symbols
+		(symbol "Espana:74HC595"
+			(pin_names
+				(offset 0.6)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "74HC595"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74HC595_0_1"
+				(rectangle
+					(start -7.62 12.7)
+					(end 7.62 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "74HC595_1_1"
+				(pin tri_state line
+					(at 11.43 7.62 180)
+					(length 3.81)
+					(name "QB"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 11.43 5.08 180)
+					(length 3.81)
+					(name "QC"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 11.43 2.54 180)
+					(length 3.81)
+					(name "QD"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 11.43 0 180)
+					(length 3.81)
+					(name "QE"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 11.43 -2.54 180)
+					(length 3.81)
+					(name "QF"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 11.43 -5.08 180)
+					(length 3.81)
+					(name "QG"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 11.43 -7.62 180)
+					(length 3.81)
+					(name "QH"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -11.43 -5.08 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 -10.16 180)
+					(length 3.81)
+					(name "QH’"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 0 0)
+					(length 3.81)
+					(name "/MR"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 7.62 0)
+					(length 3.81)
+					(name "SCK"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 5.08 0)
+					(length 3.81)
+					(name "RCK"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 2.54 0)
+					(length 3.81)
+					(name "/OE"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 10.16 0)
+					(length 3.81)
+					(name "SER"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 11.43 10.16 180)
+					(length 3.81)
+					(name "QA"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -11.43 -2.54 0)
+					(length 3.81)
+					(name "VCC"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Espana:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.6)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.4826 0)
+					)
+					(stroke
+						(width 0.23)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.4826 1.5875) (xy -0.4826 -1.5875)
+					)
+					(stroke
+						(width 0.35)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.4826 1.5875) (xy 0.4826 -1.5875)
+					)
+					(stroke
+						(width 0.35)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.4826 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.23)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Espana:CD4021BE"
+			(pin_names
+				(offset 0.6)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "CD4021BE"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CD4021BE_0_1"
+				(rectangle
+					(start -7.62 11.43)
+					(end 7.62 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "CD4021BE_1_1"
+				(pin input line
+					(at -11.43 8.89 0)
+					(length 3.81)
+					(name "PI8"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 6.35 180)
+					(length 3.81)
+					(name "Q6"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 8.89 180)
+					(length 3.81)
+					(name "Q8"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -1.27 0)
+					(length 3.81)
+					(name "PI4"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -3.81 0)
+					(length 3.81)
+					(name "PI3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -6.35 0)
+					(length 3.81)
+					(name "PI2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -8.89 0)
+					(length 3.81)
+					(name "PI1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -8.89 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 11.43 1.27 180)
+					(length 3.81)
+					(name "P/S"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 11.43 -1.27 180)
+					(length 3.81)
+					(name "CLK"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 11.43 -3.81 180)
+					(length 3.81)
+					(name "SER"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 3.81 180)
+					(length 3.81)
+					(name "Q7"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 1.27 0)
+					(length 3.81)
+					(name "PI5"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 3.81 0)
+					(length 3.81)
+					(name "PI6"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 6.35 0)
+					(length 3.81)
+					(name "PI7"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -6.35 180)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Espana:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.6)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 4.3815 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -4.3815 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0.23)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.397) (xy 1.27 0) (xy -1.27 -1.397) (xy -1.27 1.397)
+					)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 1.5875) (xy 0.635 2.8575) (xy 0.127 2.794) (xy 0.635 2.8575) (xy 0.5715 2.3495)
+					)
+					(stroke
+						(width 0.14)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.5875) (xy 1.905 2.8575) (xy 1.397 2.794) (xy 1.905 2.8575) (xy 1.8415 2.3495)
+					)
+					(stroke
+						(width 0.14)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.4605) (xy 1.27 -1.4605)
+					)
+					(stroke
+						(width 0.23)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.23)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Espana:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.6)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -2.54 -0.9779)
+					(end 2.54 0.9779)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Espana:SW"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.6)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "SW"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.0955 0)
+					)
+					(stroke
+						(width 0.23)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.54 0.508) (xy 2.032 1.651)
+					)
+					(stroke
+						(width 0.23)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.0955 0)
+					)
+					(stroke
+						(width 0.23)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.54 0.508)
+					)
+					(stroke
+						(width 0.23)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Espana:TBD62783APG"
+			(pin_names
+				(offset 0.6)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "TBD62783APG"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TBD62783APG_0_1"
+				(rectangle
+					(start -7.62 12.7)
+					(end 7.62 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TBD62783APG_1_1"
+				(pin input line
+					(at -11.43 10.16 0)
+					(length 3.81)
+					(name "I1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 7.62 0)
+					(length 3.81)
+					(name "I2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 5.08 0)
+					(length 3.81)
+					(name "I3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 2.54 0)
+					(length 3.81)
+					(name "I4"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 0 0)
+					(length 3.81)
+					(name "I5"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -2.54 0)
+					(length 3.81)
+					(name "I6"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -5.08 0)
+					(length 3.81)
+					(name "I7"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -7.62 0)
+					(length 3.81)
+					(name "I8"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -11.43 -10.16 0)
+					(length 3.81)
+					(name "VCC"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -10.16 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 -7.62 180)
+					(length 3.81)
+					(name "O8"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 -5.08 180)
+					(length 3.81)
+					(name "O7"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 -2.54 180)
+					(length 3.81)
+					(name "O6"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 0 180)
+					(length 3.81)
+					(name "O5"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 2.54 180)
+					(length 3.81)
+					(name "O4"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 5.08 180)
+					(length 3.81)
+					(name "O3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 7.62 180)
+					(length 3.81)
+					(name "O2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 10.16 180)
+					(length 3.81)
+					(name "O1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 0.88 0.88)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "U33.18"
+		(exclude_from_sim no)
+		(at 350 111.76 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+			)
+			(justify left)
+		)
+		(uuid "00032408-29dc-54b1-af53-f8caab5fa52b")
+	)
+	(text "Datenweg   /   Verweise"
+		(exclude_from_sim no)
+		(at 264 36 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0e82dae1-4c4f-547a-b08a-24febfcde20c")
+	)
+	(text "J16.4"
+		(exclude_from_sim no)
+		(at 314 200.66 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "1d03868d-56b5-5a8b-8efa-3f7873f39106")
+	)
+	(text "Alle Widerstandswerte in Ω. 10k entspricht 10 kΩ, 100n entspricht 100 nF."
+		(exclude_from_sim no)
+		(at 28 278 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+			)
+			(justify left)
+		)
+		(uuid "1ee82b81-7739-5fbf-a548-5aeb48fe9fc2")
+	)
+	(text "Treiberpin"
+		(exclude_from_sim no)
+		(at 350 99 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "1f53aa0e-10fd-5fba-a235-04fe06244fab")
+	)
+	(text "Kanäle 049 bis 056"
+		(exclude_from_sim no)
+		(at 28 21 0)
+		(effects
+			(font
+				(size 3.8 3.8)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "25680a85-9db9-5805-b3c4-81dfe6d13a1e")
+	)
+	(text "U33.12"
+		(exclude_from_sim no)
+		(at 350 218.44 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+			)
+			(justify left)
+		)
+		(uuid "28241acd-4c02-599d-8724-f6f0ea5f4550")
+	)
+	(text "052"
+		(exclude_from_sim no)
+		(at 28 165.1 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3f38d632-353e-56b7-a41b-e218a4c36dfa")
+	)
+	(text "U20.11 erhält Daten von U21.3 auf Blatt 09."
+		(exclude_from_sim no)
+		(at 264 58.7 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+			)
+			(justify left)
+		)
+		(uuid "47462066-afc1-56ae-beaa-14b7e0aa2d37")
+	)
+	(text "051"
+		(exclude_from_sim no)
+		(at 28 147.32 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "64c26751-2dd9-54b7-88a3-12b21b82dce7")
+	)
+	(text "055"
+		(exclude_from_sim no)
+		(at 28 218.44 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "68b18a16-ab93-5425-8cf2-5f9b623c6518")
+	)
+	(text "J16.5"
+		(exclude_from_sim no)
+		(at 314 218.44 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6b7b3060-e492-5689-a9ec-3fd06c05c207")
+	)
+	(text "U7.14 empfängt von U6.9 auf Blatt 07."
+		(exclude_from_sim no)
+		(at 264 44 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+			)
+			(justify left)
+		)
+		(uuid "6ba22547-24c8-5aae-8f08-c77954846dd6")
+	)
+	(text "U33.16"
+		(exclude_from_sim no)
+		(at 350 147.32 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+			)
+			(justify left)
+		)
+		(uuid "7373a622-2763-59d0-9320-bf0441f1110b")
+	)
+	(text "J16.2"
+		(exclude_from_sim no)
+		(at 314 165.1 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "7584d738-61b7-592b-9134-2907a14b4469")
+	)
+	(text "056"
+		(exclude_from_sim no)
+		(at 28 236.22 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "76488592-e2fc-542c-b6ed-ee403526052a")
+	)
+	(text "ID"
+		(exclude_from_sim no)
+		(at 28 99 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "82e7630a-b1eb-5669-a786-80f5a4e3f832")
+	)
+	(text "Anoden der Karten-LEDs an MAP. Gemeinsame Kathoden an J3.3."
+		(exclude_from_sim no)
+		(at 28 254 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "88a484aa-e6ed-587b-be9e-d38cd87ae667")
+	)
+	(text "J16.3"
+		(exclude_from_sim no)
+		(at 314 182.88 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "9238493a-2693-50ee-b6f4-68968199e8b2")
+	)
+	(text "RCK, PS, OE_N, CLK_L und CLK_R siehe Blatt 01."
+		(exclude_from_sim no)
+		(at 264 73.4 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+			)
+			(justify left)
+		)
+		(uuid "96696900-a4ce-597f-b928-3989f11a91d5")
+	)
+	(text "053"
+		(exclude_from_sim no)
+		(at 28 182.88 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "97e2763d-020b-51db-b33b-3d53e8e7ca15")
+	)
+	(text "049"
+		(exclude_from_sim no)
+		(at 28 111.76 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "9e502fd0-dffe-5e94-bfcf-c85bf867fa45")
+	)
+	(text "J15.9"
+		(exclude_from_sim no)
+		(at 314 111.76 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "9f66f1f6-14b9-5588-8c69-9d346b55a541")
+	)
+	(text "Stadt-LED extern"
+		(exclude_from_sim no)
+		(at 244 99 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a2cce346-afb6-5df0-90ab-5be7055b4068")
+	)
+	(text "U7.9 führt zu U8.14 auf Blatt 09."
+		(exclude_from_sim no)
+		(at 264 51.35 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+			)
+			(justify left)
+		)
+		(uuid "a303201c-70c5-5dfd-88ab-1af581d54d59")
+	)
+	(text "Die Kartenstecker sind auf Blatt 15 dargestellt."
+		(exclude_from_sim no)
+		(at 264 80.75 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+			)
+			(justify left)
+		)
+		(uuid "a8755786-cdfa-541b-86da-95c5ff511552")
+	)
+	(text "Plustreiber"
+		(exclude_from_sim no)
+		(at 115 36 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ab516a38-7b33-56be-9473-11dfaaa268e3")
+	)
+	(text "U33.13"
+		(exclude_from_sim no)
+		(at 350 200.66 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+			)
+			(justify left)
+		)
+		(uuid "beaa7773-78a0-564a-99f7-8f4ac2b0eaf2")
+	)
+	(text "J16.1"
+		(exclude_from_sim no)
+		(at 314 147.32 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "c3de7d98-ba9c-5420-a4ce-22d70a236574")
+	)
+	(text "Taster offen = HIGH. Beim Drücken verbindet der Taster KEY mit GND."
+		(exclude_from_sim no)
+		(at 28 271 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+			)
+			(justify left)
+		)
+		(uuid "c71df740-9854-5bad-9c53-108de0d550d7")
+	)
+	(text "U33.11"
+		(exclude_from_sim no)
+		(at 350 236.22 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+			)
+			(justify left)
+		)
+		(uuid "c97992ef-356b-520a-a771-925c3e9c49aa")
+	)
+	(text "LED am Bedienfeld   /   Pin 2 = Anode, Pin 1 = Kathode an GND."
+		(exclude_from_sim no)
+		(at 28 264 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+			)
+			(justify left)
+		)
+		(uuid "cb0fd3b8-0000-5662-a96a-045232f8e8ce")
+	)
+	(text "Ziel"
+		(exclude_from_sim no)
+		(at 314 99 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "cd4c7235-f64b-5342-8b1d-8b734db31a7d")
+	)
+	(text "ESPAÑA 100    /    E3     •     E-08"
+		(exclude_from_sim no)
+		(at 313 21 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "cea59eb7-8146-5142-a9f0-00d69f9ca81e")
+	)
+	(text "054"
+		(exclude_from_sim no)
+		(at 28 200.66 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "cf4f6239-c44b-5324-a41f-8278ed6c15e2")
+	)
+	(text "U33.14"
+		(exclude_from_sim no)
+		(at 350 182.88 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+			)
+			(justify left)
+		)
+		(uuid "d84eb055-1403-5403-b944-8ff192f5400c")
+	)
+	(text "J15.10"
+		(exclude_from_sim no)
+		(at 314 129.54 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "db90f931-8b20-54a9-8bcf-950e5f8f5171")
+	)
+	(text "Kontroll-LED"
+		(exclude_from_sim no)
+		(at 149 99 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "e393f891-cf42-5933-b2b9-3060ae3bdc7d")
+	)
+	(text "U33.17"
+		(exclude_from_sim no)
+		(at 350 129.54 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+			)
+			(justify left)
+		)
+		(uuid "e3f790c8-f70b-571e-a481-e42f23cdd633")
+	)
+	(text "U20.3 führt zu U19.11 auf Blatt 07."
+		(exclude_from_sim no)
+		(at 264 66.05 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+			)
+			(justify left)
+		)
+		(uuid "e44ffa62-73dc-5119-8913-e2a95700f2e3")
+	)
+	(text "Taster   /   aktiv LOW"
+		(exclude_from_sim no)
+		(at 47 99 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "e635c00c-f1dc-52f9-8dc3-621ce1bf834d")
+	)
+	(text "Eingaberegister"
+		(exclude_from_sim no)
+		(at 197 36 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "e79b3b8d-f951-5644-9cae-145573c801ff")
+	)
+	(text "U33.15"
+		(exclude_from_sim no)
+		(at 350 165.1 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+			)
+			(justify left)
+		)
+		(uuid "e7baae40-08b0-5fb7-bb52-54fdc662fd97")
+	)
+	(text "050"
+		(exclude_from_sim no)
+		(at 28 129.54 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ed5d9b2f-b3ae-5c2b-a963-ae3dbd9a46a7")
+	)
+	(text "J16.6"
+		(exclude_from_sim no)
+		(at 314 236.22 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f4e52004-d760-533c-9eff-08c74fb709e6")
+	)
+	(text "Ausgaberegister"
+		(exclude_from_sim no)
+		(at 33 36 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ff7d41f2-4ffc-52e1-9d9f-b46f637f22db")
+	)
+	(junction
+		(at 82.55 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2bc3a84b-d293-5005-9346-bef308c07720")
+	)
+	(junction
+		(at 82.55 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6389a228-108a-5b5b-aed5-d3e1ac9fefe5")
+	)
+	(junction
+		(at 82.55 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "acebeaa3-20f8-5b7a-9ff0-cf68be08f2ed")
+	)
+	(junction
+		(at 82.55 200.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af76bb46-c1e7-5013-b00f-e4f46f948ab8")
+	)
+	(junction
+		(at 82.55 236.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba7b8d99-675b-5055-a676-b35b534c5ccd")
+	)
+	(junction
+		(at 82.55 218.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bda7497a-248c-5583-827d-8e536187539a")
+	)
+	(junction
+		(at 82.55 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c636e6bb-bffd-5c48-8675-3a27ce459141")
+	)
+	(junction
+		(at 82.55 182.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c9723e53-da81-5f35-b7e0-520ce68d0b46")
+	)
+	(no_connect
+		(at 234.95 54.61)
+		(uuid "291da829-b96d-51bb-b1ee-fde19ff0001c")
+	)
+	(no_connect
+		(at 234.95 52.07)
+		(uuid "3a76549e-2d52-5188-9cc7-453dfc463bc7")
+	)
+	(wire
+		(pts
+			(xy 218.44 82.55) (xy 214.63 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00435e64-a8fa-554d-8569-1b591a00852c")
+	)
+	(wire
+		(pts
+			(xy 59.69 182.88) (xy 55.88 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "010d399d-ecbe-5bd0-820d-551bec640ff1")
+	)
+	(wire
+		(pts
+			(xy 234.95 49.53) (xy 238.76 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0517957d-fcc8-5097-b5ca-2a18c47278b1")
+	)
+	(wire
+		(pts
+			(xy 210.82 200.66) (xy 214.63 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0653c65f-e36c-5920-b051-acdc8f811cf6")
+	)
+	(wire
+		(pts
+			(xy 46.99 53.34) (xy 43.18 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07beda9b-2b64-5546-89a5-938fccbcfa9b")
+	)
+	(wire
+		(pts
+			(xy 46.99 60.96) (xy 43.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "080d48fc-3127-5f52-a19d-3c16047be467")
+	)
+	(polyline
+		(pts
+			(xy 28 174.2) (xy 402 174.2)
+		)
+		(stroke
+			(width 0.115)
+			(type solid)
+			(color 89 116 136 1)
+		)
+		(uuid "08b46443-af8d-5d64-8785-e1770b80a865")
+	)
+	(wire
+		(pts
+			(xy 264.16 129.54) (xy 260.35 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09c3670e-a397-5e57-8aa1-206bccefeeec")
+	)
+	(wire
+		(pts
+			(xy 210.82 147.32) (xy 214.63 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b507116-2b6a-5823-b805-6109de098a39")
+	)
+	(wire
+		(pts
+			(xy 59.69 111.76) (xy 55.88 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b940899-5312-599b-b774-8dd71f13146b")
+	)
+	(wire
+		(pts
+			(xy 59.69 218.44) (xy 55.88 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ecc2d94-59b0-54fd-83cd-efad3f0da2cc")
+	)
+	(wire
+		(pts
+			(xy 264.16 200.66) (xy 260.35 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f087409-5e8c-58af-a164-cfef33b2a53e")
+	)
+	(wire
+		(pts
+			(xy 82.55 165.1) (xy 100.33 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fb0455f-3b26-533d-9c07-621fe179862b")
+	)
+	(wire
+		(pts
+			(xy 129.54 53.34) (xy 125.73 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11d02148-07b8-51f5-b46e-e5f95deb2235")
+	)
+	(wire
+		(pts
+			(xy 69.85 50.8) (xy 73.66 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11ff79c5-bcab-5aa1-a85c-046d4869af41")
+	)
+	(wire
+		(pts
+			(xy 129.54 60.96) (xy 125.73 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14445c17-3cfe-5077-b021-cbdb58bd6929")
+	)
+	(wire
+		(pts
+			(xy 129.54 66.04) (xy 125.73 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1962cf15-7b27-5e2b-9121-9809ba9e4a9f")
+	)
+	(wire
+		(pts
+			(xy 212.09 52.07) (xy 208.28 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b08ff4a-d4fe-5185-a36f-351182a2629c")
+	)
+	(wire
+		(pts
+			(xy 110.49 200.66) (xy 114.3 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b8abd32-7f8d-5ba6-b233-e017d7544e92")
+	)
+	(wire
+		(pts
+			(xy 234.95 64.77) (xy 238.76 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21fa7ce1-533d-5f8a-bb7f-7f6d80e2d940")
+	)
+	(wire
+		(pts
+			(xy 129.54 63.5) (xy 125.73 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "241b1b39-75a3-586b-82e6-ed6bc62d56f6")
+	)
+	(wire
+		(pts
+			(xy 46.99 58.42) (xy 43.18 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24650085-c8b7-524c-8902-e45a31987ab6")
+	)
+	(wire
+		(pts
+			(xy 69.85 200.66) (xy 82.55 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "250af8a7-cc8f-53cc-b307-8ddb6dc3efce")
+	)
+	(wire
+		(pts
+			(xy 69.85 111.76) (xy 82.55 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26d791f2-3bf1-5041-b75b-8c3ed166300b")
+	)
+	(wire
+		(pts
+			(xy 69.85 236.22) (xy 82.55 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26dec0ad-8804-56b0-8b84-cd3a0f58de88")
+	)
+	(wire
+		(pts
+			(xy 82.55 111.76) (xy 100.33 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28bf1ae4-472c-5e00-9360-f84b66adf117")
+	)
+	(wire
+		(pts
+			(xy 69.85 129.54) (xy 82.55 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fe22742-6fc8-56bd-bebc-f83fa9624cba")
+	)
+	(wire
+		(pts
+			(xy 210.82 165.1) (xy 214.63 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3003f214-afca-534d-baca-353630d06e54")
+	)
+	(wire
+		(pts
+			(xy 152.4 68.58) (xy 156.21 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3047d8f9-18e5-5ca5-b123-3c3e4ed82078")
+	)
+	(wire
+		(pts
+			(xy 274.32 200.66) (xy 278.13 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37061ebd-90f5-5d00-8097-c7d646fad47a")
+	)
+	(polyline
+		(pts
+			(xy 28 191.98) (xy 402 191.98)
+		)
+		(stroke
+			(width 0.115)
+			(type solid)
+			(color 89 116 136 1)
+		)
+		(uuid "375b1836-3455-56ac-a516-9b171d700d9a")
+	)
+	(wire
+		(pts
+			(xy 59.69 200.66) (xy 55.88 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "399806a5-ba74-5abd-ad3b-26f3a6924073")
+	)
+	(wire
+		(pts
+			(xy 53.34 82.55) (xy 49.53 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a93e274-1392-56b3-8493-66cbf44618ba")
+	)
+	(wire
+		(pts
+			(xy 166.37 236.22) (xy 162.56 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bf136f3-1d51-5005-968a-fce7306c1231")
+	)
+	(wire
+		(pts
+			(xy 152.4 55.88) (xy 156.21 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d2e54c0-35a7-58e3-a2bf-95ad1e188d62")
+	)
+	(wire
+		(pts
+			(xy 210.82 182.88) (xy 214.63 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d7a3b82-5bda-50e9-886a-e83143aa72a5")
+	)
+	(wire
+		(pts
+			(xy 274.32 236.22) (xy 278.13 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e856d20-8997-5532-bc19-97e800c0a754")
+	)
+	(wire
+		(pts
+			(xy 69.85 53.34) (xy 73.66 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ea63667-f501-5612-9948-c806a346655a")
+	)
+	(wire
+		(pts
+			(xy 69.85 218.44) (xy 82.55 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ebf5e89-a5da-54bd-aa5f-7d7ae59b7e8c")
+	)
+	(wire
+		(pts
+			(xy 274.32 147.32) (xy 278.13 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40eae8d5-51c7-5175-af5c-9d83417f98e3")
+	)
+	(wire
+		(pts
+			(xy 110.49 165.1) (xy 114.3 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4701684d-c017-5d38-8027-7e01b95e9a4b")
+	)
+	(wire
+		(pts
+			(xy 46.99 63.5) (xy 43.18 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49543cfc-67e8-56f0-8e18-fa4e19d2bfb3")
+	)
+	(wire
+		(pts
+			(xy 212.09 54.61) (xy 208.28 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a11ec9c-9bdc-5ab5-af84-0ff675fb7b64")
+	)
+	(wire
+		(pts
+			(xy 69.85 182.88) (xy 82.55 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ccd572f-d4ae-53c3-90c6-6d28b964de16")
+	)
+	(wire
+		(pts
+			(xy 274.32 182.88) (xy 278.13 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e3fda9b-165e-572a-857f-0c774e880b98")
+	)
+	(wire
+		(pts
+			(xy 274.32 165.1) (xy 278.13 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50f5b369-5129-5743-8f2c-28ed6a82d6f8")
+	)
+	(polyline
+		(pts
+			(xy 28 156.42) (xy 402 156.42)
+		)
+		(stroke
+			(width 0.115)
+			(type solid)
+			(color 89 116 136 1)
+		)
+		(uuid "53730e10-469d-51ac-b738-5475b76463c7")
+	)
+	(wire
+		(pts
+			(xy 264.16 147.32) (xy 260.35 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54c52c76-983b-50df-8793-9f95012d1330")
+	)
+	(wire
+		(pts
+			(xy 69.85 66.04) (xy 73.66 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "575be73c-6d02-5d5f-9351-23764d517127")
+	)
+	(wire
+		(pts
+			(xy 212.09 57.15) (xy 208.28 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57f99c6c-deaa-50b1-bdb1-9bcbce8fa61e")
+	)
+	(wire
+		(pts
+			(xy 129.54 58.42) (xy 125.73 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5820f4bb-004a-5ce1-bf6f-776c40447686")
+	)
+	(wire
+		(pts
+			(xy 135.89 82.55) (xy 132.08 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58690a80-65c7-5b50-b616-9970b6b6c82f")
+	)
+	(wire
+		(pts
+			(xy 82.55 182.88) (xy 100.33 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "590f0dd0-a85a-5fad-9541-3315aadf0a87")
+	)
+	(wire
+		(pts
+			(xy 166.37 218.44) (xy 162.56 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a068dff-66a4-5fad-a19b-1eba89cdffeb")
+	)
+	(wire
+		(pts
+			(xy 152.4 63.5) (xy 156.21 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a5a34b5-5bd9-5f88-ae72-82bc7abda1ad")
+	)
+	(wire
+		(pts
+			(xy 129.54 48.26) (xy 125.73 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f74cbd9-a889-56d2-81f0-92b7f23bbac6")
+	)
+	(wire
+		(pts
+			(xy 69.85 68.58) (xy 73.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61bcdd4d-f73c-5f6f-9deb-feb4a8b2fb40")
+	)
+	(wire
+		(pts
+			(xy 82.55 236.22) (xy 100.33 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "649d9a72-61b0-5070-9f5f-72b224ddbc53")
+	)
+	(wire
+		(pts
+			(xy 234.95 67.31) (xy 238.76 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "660734b0-6354-50d5-9e1f-66aab89d5047")
+	)
+	(wire
+		(pts
+			(xy 210.82 111.76) (xy 214.63 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67089d78-7a54-51e3-91ef-a6c174f85895")
+	)
+	(polyline
+		(pts
+			(xy 28 138.64) (xy 402 138.64)
+		)
+		(stroke
+			(width 0.115)
+			(type solid)
+			(color 89 116 136 1)
+		)
+		(uuid "69af1199-e082-5dc5-8b02-7c73e753cd2f")
+	)
+	(wire
+		(pts
+			(xy 59.69 165.1) (xy 55.88 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c53541a-537d-5455-9787-30533594abaf")
+	)
+	(wire
+		(pts
+			(xy 82.55 200.66) (xy 100.33 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d29f405-badc-5fea-821d-4ed80d25fdc2")
+	)
+	(wire
+		(pts
+			(xy 46.99 50.8) (xy 43.18 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d7263ca-3261-53f2-85c6-44f0f8e0f449")
+	)
+	(wire
+		(pts
+			(xy 176.53 111.76) (xy 200.66 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e60083e-278c-55fa-89ff-dd323b55d2d2")
+	)
+	(wire
+		(pts
+			(xy 274.32 218.44) (xy 278.13 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "701b0b3c-a3a5-5c34-b805-15debd016818")
+	)
+	(polyline
+		(pts
+			(xy 28 209.76) (xy 402 209.76)
+		)
+		(stroke
+			(width 0.115)
+			(type solid)
+			(color 89 116 136 1)
+		)
+		(uuid "707606f7-97ce-563f-99ca-dc103e17401e")
+	)
+	(wire
+		(pts
+			(xy 146.05 82.55) (xy 149.86 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73f7b582-10aa-5d2c-9375-a2e94f42f33d")
+	)
+	(wire
+		(pts
+			(xy 166.37 111.76) (xy 162.56 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74cd95e0-02b9-5cea-90ab-378c72856ab4")
+	)
+	(wire
+		(pts
+			(xy 69.85 165.1) (xy 82.55 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74d11c40-6244-5ff3-b4ba-c0351edb3296")
+	)
+	(wire
+		(pts
+			(xy 176.53 129.54) (xy 200.66 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75514acf-4110-5109-8a80-fa02811714b2")
+	)
+	(wire
+		(pts
+			(xy 166.37 200.66) (xy 162.56 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78c313d2-6103-5913-a759-b6ab38e76e04")
+	)
+	(wire
+		(pts
+			(xy 110.49 218.44) (xy 114.3 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78d4c0e6-e735-526c-85e3-051a39fafc47")
+	)
+	(wire
+		(pts
+			(xy 110.49 236.22) (xy 114.3 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b0051bb-6f31-562a-9f50-64ab5ab60ffc")
+	)
+	(wire
+		(pts
+			(xy 152.4 58.42) (xy 156.21 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c22e8c8-337c-54fa-9e35-23ed6ffe0d7d")
+	)
+	(wire
+		(pts
+			(xy 129.54 50.8) (xy 125.73 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cf579f2-6df8-5aff-a093-0e30b4e03181")
+	)
+	(wire
+		(pts
+			(xy 46.99 48.26) (xy 43.18 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7de16798-8ea6-5a76-9baa-895e47cb4e0b")
+	)
+	(wire
+		(pts
+			(xy 234.95 57.15) (xy 238.76 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e88261e-7517-5d1b-b5a8-491f94cd1988")
+	)
+	(polyline
+		(pts
+			(xy 28 29) (xy 402 29)
+		)
+		(stroke
+			(width 0.42)
+			(type solid)
+			(color 89 116 136 1)
+		)
+		(uuid "85194a75-5234-57c3-aca2-9cf6a8830dd5")
+	)
+	(wire
+		(pts
+			(xy 82.55 218.44) (xy 82.55 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86b76622-fc70-51b6-a6c0-40f22cf50142")
+	)
+	(wire
+		(pts
+			(xy 82.55 111.76) (xy 82.55 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d429aa7-2efc-5c32-8e65-5ed6381775aa")
+	)
+	(wire
+		(pts
+			(xy 152.4 66.04) (xy 156.21 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f82e60a-25dc-5057-bbe3-0bfc1e5e7fe9")
+	)
+	(wire
+		(pts
+			(xy 228.6 82.55) (xy 232.41 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fee185a-c79f-53d7-8d0a-ae620deadb79")
+	)
+	(wire
+		(pts
+			(xy 166.37 147.32) (xy 162.56 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91289548-7be1-5301-97d8-7c16c679e66d")
+	)
+	(wire
+		(pts
+			(xy 59.69 147.32) (xy 55.88 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "913f1e8b-22b3-5482-8222-e1f93819a110")
+	)
+	(wire
+		(pts
+			(xy 152.4 53.34) (xy 156.21 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9349ded9-9ffd-52ae-bb2c-ebee9cf661d4")
+	)
+	(wire
+		(pts
+			(xy 69.85 60.96) (xy 73.66 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "943ff45e-5844-582a-861d-5d86e655b6a2")
+	)
+	(wire
+		(pts
+			(xy 69.85 48.26) (xy 73.66 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "949680ca-eb2f-5951-8791-1fe35044a532")
+	)
+	(wire
+		(pts
+			(xy 210.82 218.44) (xy 214.63 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95d5467b-95f6-5eff-8c96-8f499065fab2")
+	)
+	(wire
+		(pts
+			(xy 176.53 165.1) (xy 200.66 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95f3352a-c4c5-5d9f-8201-25f779a25978")
+	)
+	(wire
+		(pts
+			(xy 176.53 182.88) (xy 200.66 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9887b15b-2038-52cc-9c34-03aeaee30050")
+	)
+	(wire
+		(pts
+			(xy 210.82 129.54) (xy 214.63 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9aaf20f6-d9aa-5b81-ad81-9f63fe144e5c")
+	)
+	(polyline
+		(pts
+			(xy 28 245.32) (xy 402 245.32)
+		)
+		(stroke
+			(width 0.115)
+			(type solid)
+			(color 89 116 136 1)
+		)
+		(uuid "9b6c4f15-effa-5319-8504-d25b26102414")
+	)
+	(wire
+		(pts
+			(xy 110.49 147.32) (xy 114.3 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a325b2ea-f492-55de-bba2-9428a85c18ad")
+	)
+	(wire
+		(pts
+			(xy 82.55 218.44) (xy 100.33 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3daf775-0660-58d5-a630-2fac69268642")
+	)
+	(wire
+		(pts
+			(xy 69.85 147.32) (xy 82.55 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5091d37-98f6-56d8-b864-6cf28c200e55")
+	)
+	(wire
+		(pts
+			(xy 129.54 55.88) (xy 125.73 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5f804c4-e08e-5d10-b870-fc425b845b44")
+	)
+	(wire
+		(pts
+			(xy 82.55 147.32) (xy 82.55 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abea5477-1e56-53fe-b7b5-91dc8f5050af")
+	)
+	(wire
+		(pts
+			(xy 212.09 64.77) (xy 208.28 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adc709b0-6e5b-547c-bd8b-030d7691fbeb")
+	)
+	(wire
+		(pts
+			(xy 82.55 129.54) (xy 100.33 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0ac5665-1828-5ac0-875c-ceb54bb7c2e7")
+	)
+	(wire
+		(pts
+			(xy 69.85 55.88) (xy 73.66 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b344f088-4dc4-5cf3-924e-22a9a7809ff7")
+	)
+	(wire
+		(pts
+			(xy 264.16 236.22) (xy 260.35 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6568883-8341-5d99-b8aa-2a72380653f7")
+	)
+	(wire
+		(pts
+			(xy 176.53 147.32) (xy 200.66 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7b34dae-adf7-55ab-aa43-e7fedaef7633")
+	)
+	(wire
+		(pts
+			(xy 264.16 111.76) (xy 260.35 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b82471c9-d97c-5a29-ab0c-5f4853a01f60")
+	)
+	(wire
+		(pts
+			(xy 176.53 200.66) (xy 200.66 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b94308d3-7b94-59e2-b318-5ae8bf0b3a21")
+	)
+	(wire
+		(pts
+			(xy 176.53 236.22) (xy 200.66 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9813b4f-53de-5852-a162-62a0006b6113")
+	)
+	(wire
+		(pts
+			(xy 69.85 63.5) (xy 73.66 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba331783-3b31-5e26-a386-9e5b8b3ee1f8")
+	)
+	(polyline
+		(pts
+			(xy 28 92) (xy 402 92)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 89 116 136 1)
+		)
+		(uuid "bb8eb583-0b3f-582c-b79d-33071446d3f9")
+	)
+	(wire
+		(pts
+			(xy 110.49 129.54) (xy 114.3 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfdb3b2e-44d1-549e-a6af-ac66316db01c")
+	)
+	(wire
+		(pts
+			(xy 212.09 59.69) (xy 208.28 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfded7e2-957f-5f14-a49b-606cce869c7f")
+	)
+	(wire
+		(pts
+			(xy 264.16 165.1) (xy 260.35 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1037db6-7985-555d-a3fa-53984ee4182a")
+	)
+	(wire
+		(pts
+			(xy 82.55 147.32) (xy 100.33 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c51ddb8b-b80b-5916-a91f-a28c7a8534ef")
+	)
+	(wire
+		(pts
+			(xy 69.85 58.42) (xy 73.66 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c61eb87e-18d4-582d-89d1-1cfb5f51d0b2")
+	)
+	(wire
+		(pts
+			(xy 166.37 165.1) (xy 162.56 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c674b9d3-57de-5e7d-a3ec-188c388a027c")
+	)
+	(wire
+		(pts
+			(xy 264.16 182.88) (xy 260.35 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8194eaf-e66c-56a8-822b-8143e493ed30")
+	)
+	(wire
+		(pts
+			(xy 152.4 60.96) (xy 156.21 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c98f6240-0564-5175-8eb8-f09a5710ed3a")
+	)
+	(wire
+		(pts
+			(xy 152.4 48.26) (xy 156.21 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9ef43fb-68ba-531f-81c8-dad9f0b3886c")
+	)
+	(wire
+		(pts
+			(xy 110.49 111.76) (xy 114.3 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf156574-ddec-5efb-b4cf-ed5478de1f0f")
+	)
+	(wire
+		(pts
+			(xy 152.4 50.8) (xy 156.21 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfef0acc-ca09-5904-9cf8-8868c0cb4100")
+	)
+	(wire
+		(pts
+			(xy 46.99 55.88) (xy 43.18 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d077aa87-efd8-5a36-be5d-c99e7f2a5b92")
+	)
+	(wire
+		(pts
+			(xy 59.69 236.22) (xy 55.88 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1a02ef9-09e7-582b-a443-0d4e85415089")
+	)
+	(wire
+		(pts
+			(xy 212.09 67.31) (xy 208.28 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2751107-9f4c-5715-b615-67b208366050")
+	)
+	(wire
+		(pts
+			(xy 234.95 59.69) (xy 238.76 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7ba1f58-ccd5-591c-b8db-6b5ca07d1656")
+	)
+	(wire
+		(pts
+			(xy 82.55 182.88) (xy 82.55 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da37452b-c765-51c5-a02a-e70658f99f8d")
+	)
+	(polyline
+		(pts
+			(xy 28 120.86) (xy 402 120.86)
+		)
+		(stroke
+			(width 0.115)
+			(type solid)
+			(color 89 116 136 1)
+		)
+		(uuid "db04f21b-a05f-55df-bda5-351b6af3fb15")
+	)
+	(wire
+		(pts
+			(xy 274.32 129.54) (xy 278.13 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de3debdf-ac01-58e3-8f66-80f0d1f8a122")
+	)
+	(wire
+		(pts
+			(xy 129.54 68.58) (xy 125.73 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de431849-c6ed-568a-994f-0d80e1a2c3c4")
+	)
+	(wire
+		(pts
+			(xy 212.09 62.23) (xy 208.28 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de50b7c0-89ca-5db2-b119-580db71c3b97")
+	)
+	(wire
+		(pts
+			(xy 63.5 82.55) (xy 67.31 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e09b26a9-4285-5364-aa16-a3499cb6ba7a")
+	)
+	(wire
+		(pts
+			(xy 264.16 218.44) (xy 260.35 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0b355d6-7028-5690-9c61-9c2768eb0ad8")
+	)
+	(wire
+		(pts
+			(xy 176.53 218.44) (xy 200.66 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2dca1bd-75f4-57d7-ae41-12176da6f09a")
+	)
+	(polyline
+		(pts
+			(xy 256 33) (xy 256 89)
+		)
+		(stroke
+			(width 0.16)
+			(type solid)
+			(color 89 116 136 1)
+		)
+		(uuid "e31ae53b-a542-508a-acf4-172106474aab")
+	)
+	(wire
+		(pts
+			(xy 82.55 165.1) (xy 82.55 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6860417-3b80-5ac4-9467-f5eff1eac8b1")
+	)
+	(wire
+		(pts
+			(xy 82.55 200.66) (xy 82.55 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed976231-6082-54db-b7fb-35bff1b60133")
+	)
+	(wire
+		(pts
+			(xy 212.09 49.53) (xy 208.28 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee6a1f1d-636f-5ddc-8238-1e364a43e7e6")
+	)
+	(wire
+		(pts
+			(xy 166.37 129.54) (xy 162.56 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eeaa8634-6f0d-5765-8a5d-4d6ba37f631b")
+	)
+	(polyline
+		(pts
+			(xy 28 227.54) (xy 402 227.54)
+		)
+		(stroke
+			(width 0.115)
+			(type solid)
+			(color 89 116 136 1)
+		)
+		(uuid "ef70009b-e2e8-5f37-942c-64d6a90123eb")
+	)
+	(wire
+		(pts
+			(xy 166.37 182.88) (xy 162.56 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0c7fc73-1e4c-5908-8b10-f8dc5294f4da")
+	)
+	(wire
+		(pts
+			(xy 274.32 111.76) (xy 278.13 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2956b75-1e1b-5da3-bc85-5db9c7426b0d")
+	)
+	(wire
+		(pts
+			(xy 59.69 129.54) (xy 55.88 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2d5867d-b81b-53b8-9b23-33afe3e40e13")
+	)
+	(wire
+		(pts
+			(xy 110.49 182.88) (xy 114.3 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f66b06b8-963f-53e7-b428-83a715ebb4ad")
+	)
+	(wire
+		(pts
+			(xy 82.55 129.54) (xy 82.55 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f785950e-ba79-5035-8886-a7d72b466e35")
+	)
+	(wire
+		(pts
+			(xy 210.82 236.22) (xy 214.63 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe5db474-8f29-521d-8980-afe9ce475c46")
+	)
+	(wire
+		(pts
+			(xy 82.55 236.22) (xy 82.55 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe692198-d078-52c2-a053-52261d66cdcc")
+	)
+	(wire
+		(pts
+			(xy 234.95 62.23) (xy 238.76 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff87303c-27b0-5d65-bb13-26d963dea98d")
+	)
+	(label "AN056"
+		(at 181.61 236.22 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left bottom)
+		)
+		(uuid "04a384bb-dbde-57e5-8bfe-6f27e9c84a6b")
+	)
+	(label "AN052"
+		(at 181.61 165.1 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left bottom)
+		)
+		(uuid "3320e9c6-73fb-5047-9011-2631c557a5d6")
+	)
+	(label "AN050"
+		(at 181.61 129.54 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left bottom)
+		)
+		(uuid "360d9d8c-374a-52c9-8000-85832221d9fe")
+	)
+	(label "AN051"
+		(at 181.61 147.32 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b604f03-6777-5edc-8fa4-ec1730205c44")
+	)
+	(label "AN055"
+		(at 181.61 218.44 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left bottom)
+		)
+		(uuid "40573bba-3509-5cc0-9843-1b1ba562e571")
+	)
+	(label "AN049"
+		(at 181.61 111.76 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4f3e5a2-868c-5eb0-9cb6-bf15f1facb14")
+	)
+	(label "AN053"
+		(at 181.61 182.88 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left bottom)
+		)
+		(uuid "e902cf5f-cf3e-533d-8b82-44dadc7957aa")
+	)
+	(label "AN054"
+		(at 181.61 200.66 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2d72b9a-e74c-5918-84c1-75914681bbc5")
+	)
+	(global_label "DRV056"
+		(shape bidirectional)
+		(at 125.73 66.04 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "04d4cacc-f762-5172-8146-e57fc62b8567")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.73 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "5V_LED"
+		(shape bidirectional)
+		(at 125.73 68.58 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "05ecca7f-2136-55ae-9487-6b46a2cf7ba8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.73 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT051"
+		(shape bidirectional)
+		(at 162.56 147.32 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "07ca438d-b566-5806-a06b-0d3635e7ba13")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.56 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT054"
+		(shape bidirectional)
+		(at 156.21 60.96 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "07f8d2d5-268d-58c6-93c5-9958644d3d7a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY056"
+		(shape bidirectional)
+		(at 82.55 241.3 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+			)
+			(justify left)
+		)
+		(uuid "0a5bba40-1965-5349-b343-44a63f209389")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.55 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 238.76 67.31 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "0a9ed098-b65c-5e0a-bd05-b7419219d84b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.76 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV051"
+		(shape bidirectional)
+		(at 125.73 53.34 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "0baabe01-f907-569c-a85e-44586f28f373")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.73 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "5V_LED"
+		(shape bidirectional)
+		(at 149.86 82.55 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "1134601b-cc10-5934-b048-1ec729f40592")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LS7"
+		(shape bidirectional)
+		(at 73.66 68.58 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "122fe2dd-8dcf-5135-998d-269404160b8a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT052"
+		(shape bidirectional)
+		(at 162.56 165.1 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "12ec9baf-24b5-5cc7-aa98-301ab028f036")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.56 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 214.63 200.66 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "16897883-c15c-5389-8eac-fc0af8d861ab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 114.3 129.54 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "1c31a49b-57d3-5d29-82f2-4e2c900723d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.3 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 55.88 129.54 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "1c69dccc-c583-53a5-b945-2604b7822835")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 114.3 111.76 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "1d6561ea-a231-5425-a80d-c025330fd2d2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.3 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KS6"
+		(shape bidirectional)
+		(at 238.76 49.53 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "1f202f42-fa1c-5b5d-9d9d-3cae41b52bb5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.76 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 55.88 182.88 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "214d1ab1-eddc-5df4-974d-d8f2c7d88dbf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV049"
+		(shape bidirectional)
+		(at 73.66 48.26 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "21a16cc4-1754-536d-8549-190379205f56")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY049"
+		(shape bidirectional)
+		(at 82.55 116.84 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+			)
+			(justify left)
+		)
+		(uuid "22d764ef-85ea-51b5-8570-5c7677c62cd4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.55 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MAP049"
+		(shape bidirectional)
+		(at 278.13 111.76 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "27db8792-a4b1-50f9-a57d-1383d60abed4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 278.13 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY052"
+		(shape bidirectional)
+		(at 208.28 57.15 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "2852edf7-025b-5e51-bb0b-e6fc8b0396df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV055"
+		(shape bidirectional)
+		(at 73.66 63.5 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "289fef27-299e-5f10-b59f-78dc7b660c42")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY055"
+		(shape bidirectional)
+		(at 208.28 64.77 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "28c71d13-3328-5f00-8bae-7cb241a159cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.28 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT049"
+		(shape bidirectional)
+		(at 156.21 48.26 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "2a9ba00a-7670-55af-b67c-bb4696e2e4d2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT055"
+		(shape bidirectional)
+		(at 260.35 218.44 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "2dd2367e-2b3e-5e40-a6cb-359cd731f830")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 260.35 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 132.08 82.55 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "2eadeaac-8fbf-5c37-883d-ae45325b03ab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 214.63 165.1 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "302dc780-f819-57e0-8949-895565c7c59a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MAP051"
+		(shape bidirectional)
+		(at 278.13 147.32 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "31a4b44b-0160-5958-b13e-f0ea6013ff43")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 278.13 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KS7"
+		(shape bidirectional)
+		(at 238.76 62.23 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "3277233f-9f2d-530e-8e0d-513532bc8bc7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.76 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT053"
+		(shape bidirectional)
+		(at 162.56 182.88 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "33cb6334-244a-55f2-8cb5-a261312e91f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.56 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV055"
+		(shape bidirectional)
+		(at 125.73 63.5 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "34286d46-219b-52a3-ae3b-c65e8e822730")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.73 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MAP050"
+		(shape bidirectional)
+		(at 278.13 129.54 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "3e638822-a207-5c1f-95a6-ff1eea442b76")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 278.13 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 232.41 82.55 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "40710e99-ee60-51bc-9fd7-97daee943586")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 232.41 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 214.63 218.44 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "42b12a2c-be2f-5041-aed0-9039571ebad0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY049"
+		(shape bidirectional)
+		(at 208.28 49.53 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "4366f920-2933-5308-b1ff-118077b8fff1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.28 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 67.31 82.55 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "4450635d-8cde-57a5-bcdd-75284e0a57cb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.31 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 55.88 111.76 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "4694f3e7-3127-5256-9b10-50937fe169fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT054"
+		(shape bidirectional)
+		(at 162.56 200.66 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "48b20dd5-683c-5714-9111-44989c88a276")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.56 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OE_N"
+		(shape bidirectional)
+		(at 43.18 55.88 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "4c73638d-c34f-5977-9c71-26cde4a22dd8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CLK_L"
+		(shape bidirectional)
+		(at 43.18 50.8 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "4d7f8832-cc14-5ca3-abe6-efea4bc479c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY056"
+		(shape bidirectional)
+		(at 208.28 67.31 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "505ff4f4-2e96-533e-9109-bc13a44c9b1e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.28 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MAP055"
+		(shape bidirectional)
+		(at 278.13 218.44 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "52fbaa92-8d28-5d00-b1b8-9498b2aa46cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 278.13 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 43.18 58.42 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "55d12c4c-e50e-514d-b9a9-7a395d0cee43")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY054"
+		(shape bidirectional)
+		(at 82.55 205.74 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+			)
+			(justify left)
+		)
+		(uuid "64b68879-f3aa-565d-871e-b15c234c6cbc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.55 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PS"
+		(shape bidirectional)
+		(at 238.76 57.15 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "65a1926d-fb7b-5fa1-8441-8f10baa9fb27")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.76 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LS6"
+		(shape bidirectional)
+		(at 43.18 48.26 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "67a7998f-dcb3-5ff4-8a84-f3ab8fcadc91")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT053"
+		(shape bidirectional)
+		(at 156.21 58.42 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "691054f2-be18-503b-b078-5fa3dab8ecec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MAP053"
+		(shape bidirectional)
+		(at 278.13 182.88 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "6eaf5c12-64be-57c4-92f2-caa5ed39ae4d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 278.13 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT052"
+		(shape bidirectional)
+		(at 156.21 55.88 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "702f304b-0f8d-56c5-abd4-71cccdc78fc8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY053"
+		(shape bidirectional)
+		(at 82.55 187.96 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+			)
+			(justify left)
+		)
+		(uuid "73dff967-6a83-5c7e-b8e3-cd5642668c0f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.55 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 114.3 200.66 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "7ae839f2-652f-57e0-9dd4-9fc882453c57")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.3 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 43.18 60.96 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "7c11c13c-d239-5599-a3ac-c8fdd3c271b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MAP052"
+		(shape bidirectional)
+		(at 278.13 165.1 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "7dae3804-03bf-5d99-ba26-a68958b2c1a2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 278.13 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 114.3 236.22 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "7de115af-c6df-5e39-98ab-72b613d942d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.3 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV051"
+		(shape bidirectional)
+		(at 73.66 53.34 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "7fa8cb52-72ba-50c1-b96e-4fee36f56448")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV053"
+		(shape bidirectional)
+		(at 125.73 58.42 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "8134385d-d2a9-5c19-b55d-c59a63e0ed48")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.73 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 114.3 147.32 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "88960cf4-066c-571a-9f94-222a6bb95386")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.3 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT049"
+		(shape bidirectional)
+		(at 162.56 111.76 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "88c6ecd8-5230-5c32-968c-0bdf2b7f50b3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.56 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT051"
+		(shape bidirectional)
+		(at 260.35 147.32 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "89335a5f-5e29-5b1a-aa7b-5d8bcda2b056")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 260.35 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT050"
+		(shape bidirectional)
+		(at 260.35 129.54 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "8c672ef6-19e2-51f1-aac7-28b4b3caa3a2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 260.35 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 214.63 82.55 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "8cad00e1-5a96-5c6a-a3bc-1229cf2147b9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 55.88 200.66 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "8d2f2732-e953-56c1-b65a-e2e92c4dbb79")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY051"
+		(shape bidirectional)
+		(at 82.55 152.4 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+			)
+			(justify left)
+		)
+		(uuid "8e244800-4be6-5e06-9679-0db90a5611f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.55 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT050"
+		(shape bidirectional)
+		(at 162.56 129.54 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "90cad8af-7e43-5a77-8736-8e022695903d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.56 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 43.18 63.5 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "925898d8-bfd6-550e-8c44-1d51a3c2aa07")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY053"
+		(shape bidirectional)
+		(at 208.28 59.69 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "942b0bbd-1f5e-5464-99e6-1acdf927543d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.28 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY054"
+		(shape bidirectional)
+		(at 208.28 62.23 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "94a57ee9-7470-5dc0-9ec3-0f92f38005dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.28 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT056"
+		(shape bidirectional)
+		(at 162.56 236.22 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "97078cfb-aec5-5c50-ba9d-8ffacf8e585c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.56 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV054"
+		(shape bidirectional)
+		(at 125.73 60.96 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "978d6fe3-e1bd-58a2-aa6e-ca3cc3ed98fb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.73 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CLK_R"
+		(shape bidirectional)
+		(at 238.76 59.69 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "97e75704-ab72-5cce-b01a-45846565a683")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.76 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV052"
+		(shape bidirectional)
+		(at 73.66 55.88 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "9854be84-001d-5eac-802d-0ca662a62586")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 114.3 182.88 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "9a4c99df-f48a-557f-9b04-833b982fbf00")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.3 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT054"
+		(shape bidirectional)
+		(at 260.35 200.66 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "9bd7855d-a774-5111-bd50-daa655216a33")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 260.35 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 214.63 147.32 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "9d76d6f6-1077-5242-bf6a-56350b2868e4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT049"
+		(shape bidirectional)
+		(at 260.35 111.76 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "a4da8941-13d4-5ecf-af30-d27d8cdb4a62")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 260.35 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY050"
+		(shape bidirectional)
+		(at 208.28 52.07 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "a95cf069-d983-54d4-bb60-b21a849fd20b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.28 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY055"
+		(shape bidirectional)
+		(at 82.55 223.52 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+			)
+			(justify left)
+		)
+		(uuid "ad0a070e-b043-58c6-aede-df74a638fcd1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.55 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT053"
+		(shape bidirectional)
+		(at 260.35 182.88 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "afe74190-ebd0-5751-a071-332b47fd9f0c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 260.35 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 55.88 236.22 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "b0168cff-386e-5c4b-87a1-03f6581ebdda")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV054"
+		(shape bidirectional)
+		(at 73.66 60.96 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "b02b2d5a-f97e-53e7-9dc6-f8b6d8975657")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT055"
+		(shape bidirectional)
+		(at 162.56 218.44 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "b1441bb8-bf91-5e0e-a128-d824e29d967f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.56 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV050"
+		(shape bidirectional)
+		(at 125.73 50.8 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "b34e23a2-0f32-5790-95ce-15896a9752d9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.73 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV056"
+		(shape bidirectional)
+		(at 73.66 66.04 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "b379746a-76bd-5ccf-9765-c689a36ec9dd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RCK"
+		(shape bidirectional)
+		(at 43.18 53.34 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "b5d73a60-5f5f-576b-9b7b-811dfcfbc316")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 55.88 147.32 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "b84c2337-c602-5b9a-ae59-fed00b9e30b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY052"
+		(shape bidirectional)
+		(at 82.55 170.18 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+			)
+			(justify left)
+		)
+		(uuid "b953e64d-328f-531f-a234-9657f260dc5a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.55 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY051"
+		(shape bidirectional)
+		(at 208.28 54.61 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "be94f04d-8da9-5057-86c8-6bf1b2b0d394")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.28 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 55.88 165.1 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "c1014cdb-5b06-5ad9-8e7b-be6f2503218b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV052"
+		(shape bidirectional)
+		(at 125.73 55.88 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "c7a2bd9a-a8b9-5054-8c77-dec5cfb85108")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.73 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 114.3 218.44 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "cbf55c76-da50-542c-a1d2-1618dc117fd6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.3 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT051"
+		(shape bidirectional)
+		(at 156.21 53.34 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "cc2ff465-2716-5866-a487-8fa8808de0a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 214.63 111.76 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "d43f2274-f1cc-501f-8e4d-ae5675e23c0c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 214.63 129.54 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "d8eaae73-fe5a-5ce3-8096-bac9afc7b041")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 114.3 165.1 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "d98b3186-52d9-5923-bdb6-233b48c8d1a9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.3 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 55.88 218.44 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "d9a0e942-663f-548b-b96c-cd78e69e3895")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT056"
+		(shape bidirectional)
+		(at 260.35 236.22 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "dc8a34ff-9d5b-5bab-b1c1-bec0e7c34f2c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 260.35 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT056"
+		(shape bidirectional)
+		(at 156.21 66.04 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "e01bff6f-6713-5cf6-ba59-04e8e805bbbc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 214.63 236.22 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "e1754403-ff27-5f17-8ed6-bd6ed71033e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "KEY050"
+		(shape bidirectional)
+		(at 82.55 134.62 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+			)
+			(justify left)
+		)
+		(uuid "e8bf5ca1-aace-5d72-86f0-2f67fbadaf14")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.55 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 156.21 68.58 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "ead593e8-93d8-5b4c-95f9-e994a9f6c608")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 214.63 182.88 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "ed062262-d262-5895-9d16-521428e154c4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV053"
+		(shape bidirectional)
+		(at 73.66 58.42 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "ee143048-be21-5871-aa02-a29de5675de4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 49.53 82.55 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "f1ffc414-5c19-5533-9756-32b2c6e06a7c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.53 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MAP056"
+		(shape bidirectional)
+		(at 278.13 236.22 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "f242353f-7f6b-54e5-a6a0-2b7942444d9f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 278.13 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 238.76 64.77 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "f4f71375-94f9-5e96-96dc-a683d2ccf0bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.76 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV049"
+		(shape bidirectional)
+		(at 125.73 48.26 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "f5c7fc51-3b34-5639-ae43-778aa9bd632f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.73 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT055"
+		(shape bidirectional)
+		(at 156.21 63.5 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "f5cdd0bf-11b3-55c7-97fd-d09345c25a49")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT050"
+		(shape bidirectional)
+		(at 156.21 50.8 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "f77bd778-c5d3-5c68-9dff-f81ab8db293d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT052"
+		(shape bidirectional)
+		(at 260.35 165.1 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "f92b2720-c3c5-5484-8989-144f1352bfb3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 260.35 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MAP054"
+		(shape bidirectional)
+		(at 278.13 200.66 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "fd079122-a888-5130-8083-631501c3471f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 278.13 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV050"
+		(shape bidirectional)
+		(at 73.66 50.8 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "fe1f777e-f9ba-5f72-9a32-012feecac43d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 171.45 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "019babe2-554c-5b68-96e9-a03c8ac681c9")
+		(property "Reference" "R53"
+			(at 171.45 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 171.45 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 171.45 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 171.45 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "390c874a-9ee9-54a6-84d7-f604306dd0b0")
+		)
+		(pin "2"
+			(uuid "6e796803-f9c6-5121-a861-c45b20a9e4d6")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:CD4021BE")
+		(at 223.52 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01dd632f-0fcb-5f19-b606-8aa781a8d1b6")
+		(property "Reference" "U20"
+			(at 223.52 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "CD4021BE"
+			(at 223.52 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:DIP-16_W7.62mm_Socket"
+			(at 223.52 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd4021b.pdf"
+			(at 223.52 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 223.52 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65420e71-134e-52da-aedd-17f82fb84167")
+		)
+		(pin "15"
+			(uuid "1d4cab30-3502-5ca8-b7bf-589fe5e455f8")
+		)
+		(pin "14"
+			(uuid "6a7a581a-77da-505e-a9bc-c03b35035929")
+		)
+		(pin "13"
+			(uuid "f9883a1d-73a7-554a-8a7b-584f27f78999")
+		)
+		(pin "4"
+			(uuid "a26ef132-7ace-5d0a-8b80-afc1eab77a40")
+		)
+		(pin "5"
+			(uuid "0f278e88-7aeb-5b44-8786-b77a9cdd3de8")
+		)
+		(pin "6"
+			(uuid "052b4ad4-ac40-5de3-9763-8765224daedd")
+		)
+		(pin "7"
+			(uuid "e8fb1aa6-96d2-5f19-b0ec-131fb507597e")
+		)
+		(pin "3"
+			(uuid "7ea2e6cb-821c-5b42-9961-d86a06e7cd6c")
+		)
+		(pin "2"
+			(uuid "aaddf691-469f-5aec-8870-24b703df690f")
+		)
+		(pin "12"
+			(uuid "ddb93057-d2e0-5f1c-9c0b-55a3ceb05860")
+		)
+		(pin "9"
+			(uuid "01abec59-29dc-538d-a626-89ae1692c20c")
+		)
+		(pin "10"
+			(uuid "42e0a868-eb2c-5663-a213-23ccaa87dbf4")
+		)
+		(pin "11"
+			(uuid "e1eb80e7-82e5-5e05-b280-6437ca0d40cd")
+		)
+		(pin "16"
+			(uuid "cbe9bdd2-0f98-5f24-a22d-5764227454a2")
+		)
+		(pin "8"
+			(uuid "6bb3621c-24bf-53ed-a52c-d619ec5c94b2")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "U20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:SW")
+		(at 105.41 218.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b3c7807-3173-5ab2-ae1a-a65dc328b8fd")
+		(property "Reference" "SW55"
+			(at 105.41 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "TASTER 3301"
+			(at 105.41 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:SW_PUSH_6mm_H4.3mm"
+			(at 105.41 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc0cff39-1de0-5bf7-8882-621df2bc18da")
+		)
+		(pin "2"
+			(uuid "3a493e35-f72d-5eb9-b061-46ff0f78c64e")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "SW55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 269.24 218.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "137c7a27-8d63-571c-b743-3578aa6816b2")
+		(property "Reference" "R355"
+			(at 269.24 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 269.24 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_0805_2012Metric"
+			(at 269.24 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-07330RL"
+			(at 269.24 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0120a395-1de6-5945-9e91-c9862e93162b")
+		)
+		(pin "2"
+			(uuid "a08ddc7d-d0cd-54f0-bd06-4b510552cb7b")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R355")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:LED")
+		(at 205.74 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1707bb54-d37f-5ab0-a37a-1a1d83638fba")
+		(property "Reference" "D51"
+			(at 205.74 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "L-7104MBDK"
+			(at 205.74 151.7015 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:LED_D3.0mm"
+			(at 205.74 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn-reichelt.de/documents/datenblatt/A500/L-7104MBDK_ENG_TDS.pdf"
+			(at 205.74 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9e326df3-6769-5a07-9279-08026e987264")
+		)
+		(pin "1"
+			(uuid "7aa18c2b-e9a6-592f-ac4b-60960bd65c4d")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "D51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 64.77 218.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fef5c9a-1f0d-5c2e-8aff-73d9b3466fd1")
+		(property "Reference" "R155"
+			(at 64.77 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 64.77 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 64.77 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 64.77 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cfc52f41-6f83-53da-9b68-57907b6e454e")
+		)
+		(pin "2"
+			(uuid "388219dd-19c7-543a-8477-95689b818455")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R155")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:LED")
+		(at 205.74 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fef9e4f-7a4f-5191-bbb8-667d376e2d63")
+		(property "Reference" "D49"
+			(at 205.74 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "L-7104MBDK"
+			(at 205.74 116.1415 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:LED_D3.0mm"
+			(at 205.74 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn-reichelt.de/documents/datenblatt/A500/L-7104MBDK_ENG_TDS.pdf"
+			(at 205.74 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2a699e6a-cfc7-5323-adfa-035967acea01")
+		)
+		(pin "1"
+			(uuid "5c9c00a1-8f55-502a-9417-5aef3d55a2a1")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "D49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:LED")
+		(at 205.74 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f50dcd3-ca96-5b64-998d-bebb9440aaf9")
+		(property "Reference" "D52"
+			(at 205.74 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "L-7104MBDK"
+			(at 205.74 169.4815 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:LED_D3.0mm"
+			(at 205.74 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn-reichelt.de/documents/datenblatt/A500/L-7104MBDK_ENG_TDS.pdf"
+			(at 205.74 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "79a6795c-abfb-5c17-87f1-5822eaa16172")
+		)
+		(pin "1"
+			(uuid "312646b8-e25e-5437-a43f-84678d8cb3a0")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "D52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 269.24 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f5ab508-7e8f-5671-98b9-b38723e1f96a")
+		(property "Reference" "R352"
+			(at 269.24 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 269.24 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_0805_2012Metric"
+			(at 269.24 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-07330RL"
+			(at 269.24 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "acac1471-e947-5c0a-b6df-7cbc91eba2bf")
+		)
+		(pin "2"
+			(uuid "61f786c2-b687-5c4a-a458-0f633a0a2754")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R352")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 171.45 218.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3fc6a5e7-3749-54ae-ba50-acd4d17121d2")
+		(property "Reference" "R55"
+			(at 171.45 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 171.45 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 171.45 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 171.45 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "876e827c-53f0-519e-a009-ddc12f9a43be")
+		)
+		(pin "2"
+			(uuid "b09f30ff-8079-5d58-82c7-41eafc8706d4")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 269.24 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46964a5b-41fb-5957-90dc-4bfad7624c05")
+		(property "Reference" "R356"
+			(at 269.24 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 269.24 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_0805_2012Metric"
+			(at 269.24 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-07330RL"
+			(at 269.24 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "73baf6f6-4fb5-5b76-83d0-65b6d09c8322")
+		)
+		(pin "2"
+			(uuid "28af0cb3-8de9-547a-ad1a-4825c56ee4e1")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R356")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:SW")
+		(at 105.41 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47d7865f-72c3-584b-8357-12476cd12eed")
+		(property "Reference" "SW56"
+			(at 105.41 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "TASTER 3301"
+			(at 105.41 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:SW_PUSH_6mm_H4.3mm"
+			(at 105.41 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28880c48-0360-565b-8b82-e6d026e7bfb0")
+		)
+		(pin "2"
+			(uuid "94da2263-d0d4-5c4c-9d10-7d18518c7575")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "SW56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:SW")
+		(at 105.41 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4bbd8ef7-6628-5904-8515-f403893be6ba")
+		(property "Reference" "SW54"
+			(at 105.41 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "TASTER 3301"
+			(at 105.41 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:SW_PUSH_6mm_H4.3mm"
+			(at 105.41 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9cb2fa58-86bb-5a5a-8315-d7a6833db787")
+		)
+		(pin "2"
+			(uuid "1ad4c41e-49de-5480-aab0-034ef6b409b1")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "SW54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 269.24 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51c3d735-f52a-51b8-bcc4-d37c4f975d2f")
+		(property "Reference" "R349"
+			(at 269.24 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 269.24 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_0805_2012Metric"
+			(at 269.24 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-07330RL"
+			(at 269.24 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e8b2843-6e5c-5a08-be1d-690be4d1474b")
+		)
+		(pin "2"
+			(uuid "ade92a50-a669-53d4-96c0-bd4888e42632")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R349")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 171.45 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "584d08d5-542b-5291-8e27-93eb677dec06")
+		(property "Reference" "R56"
+			(at 171.45 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 171.45 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 171.45 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 171.45 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d708c4d1-204e-5af3-9385-1e11273f4d34")
+		)
+		(pin "2"
+			(uuid "d0f945ab-0d50-54f7-8acd-56db3865aadd")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 269.24 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "595b7b8f-a23c-5e0f-9697-b2d7c378ff2b")
+		(property "Reference" "R354"
+			(at 269.24 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 269.24 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_0805_2012Metric"
+			(at 269.24 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-07330RL"
+			(at 269.24 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b174ffcd-90d8-5c56-8b0c-7c0b19c6e364")
+		)
+		(pin "2"
+			(uuid "189d6859-5c29-5a30-acd3-a0c7f7afdb16")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R354")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:C")
+		(at 223.52 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59cb07e6-3f4b-585d-ba6b-4fbdebb9d914")
+		(property "Reference" "C20"
+			(at 223.52 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 223.52 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 223.52 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 223.52 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c58f2603-d440-5492-8736-d939dd8fd675")
+		)
+		(pin "2"
+			(uuid "1b961460-002f-5b99-9ca7-0c8fe9878292")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:SW")
+		(at 105.41 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63b22a94-af90-5221-a20e-a44a22f8a02d")
+		(property "Reference" "SW52"
+			(at 105.41 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "TASTER 3301"
+			(at 105.41 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:SW_PUSH_6mm_H4.3mm"
+			(at 105.41 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08e8499b-895d-54c5-9bbf-39d525639232")
+		)
+		(pin "2"
+			(uuid "99db7002-e909-5bc6-83de-834910e05ad5")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "SW52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:SW")
+		(at 105.41 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64f56102-bccf-5faa-a564-dc5232782955")
+		(property "Reference" "SW49"
+			(at 105.41 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "TASTER 3301"
+			(at 105.41 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:SW_PUSH_6mm_H4.3mm"
+			(at 105.41 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "687f7df3-8e69-5165-964e-2447c8084fb0")
+		)
+		(pin "2"
+			(uuid "bac7f8b3-0756-5784-b5be-ae7e1b7d698b")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "SW49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:LED")
+		(at 205.74 218.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "65b774f9-777d-5f92-beb9-6e0cc4c84b23")
+		(property "Reference" "D55"
+			(at 205.74 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "L-7104MBDK"
+			(at 205.74 222.8215 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:LED_D3.0mm"
+			(at 205.74 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn-reichelt.de/documents/datenblatt/A500/L-7104MBDK_ENG_TDS.pdf"
+			(at 205.74 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7ab52df1-f5ab-51ee-8d31-90576cd5c036")
+		)
+		(pin "1"
+			(uuid "1eb88bc9-a592-5601-acf9-6df137812fc4")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "D55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 171.45 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68bd7614-2fd8-525e-ba06-503e1169bfa5")
+		(property "Reference" "R50"
+			(at 171.45 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 171.45 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 171.45 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 171.45 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dff683bd-2dda-570b-a4c0-ddc6b74d78f4")
+		)
+		(pin "2"
+			(uuid "c7b51143-94a5-54c1-9582-bfaa3c42c23f")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 171.45 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68c36721-d5de-549a-915a-13dc9e17e51a")
+		(property "Reference" "R54"
+			(at 171.45 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 171.45 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 171.45 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 171.45 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4134247a-13a6-5b3e-afdc-99cbd9516576")
+		)
+		(pin "2"
+			(uuid "430b10e9-a6c8-52a7-a107-3a86117b1bab")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:C")
+		(at 58.42 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f27ab56-545e-5d8d-a966-ae30156c2e7f")
+		(property "Reference" "C7"
+			(at 58.42 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 58.42 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 58.42 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d538cbbd-fecf-5031-8247-f70defd72ef5")
+		)
+		(pin "2"
+			(uuid "f117282f-fb41-5519-bbb7-78c8289d39c6")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 171.45 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7418e267-0dde-5e23-a156-7ecc2729d22f")
+		(property "Reference" "R52"
+			(at 171.45 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 171.45 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 171.45 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 171.45 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b1a407c-0a89-55e3-b77d-3a004ead2b31")
+		)
+		(pin "2"
+			(uuid "b8d19872-61d4-59e8-be47-2106595e91f9")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:SW")
+		(at 105.41 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "769f0b69-c881-5b58-8ce3-03db781bccca")
+		(property "Reference" "SW53"
+			(at 105.41 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "TASTER 3301"
+			(at 105.41 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:SW_PUSH_6mm_H4.3mm"
+			(at 105.41 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3fcfeac-f677-5524-8f90-68820b68652a")
+		)
+		(pin "2"
+			(uuid "c7e2cc70-0177-562d-9605-8e03cdf96141")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "SW53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 269.24 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77f3b9d8-8c87-5f0b-ab2b-7dd0ba803694")
+		(property "Reference" "R351"
+			(at 269.24 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 269.24 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_0805_2012Metric"
+			(at 269.24 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-07330RL"
+			(at 269.24 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "660e7491-c4e5-5530-a414-41286bbfa489")
+		)
+		(pin "2"
+			(uuid "5e905887-859c-5e55-9684-0e31f487ae03")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R351")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 64.77 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7a00bda2-ba5c-5cd6-a920-3ed1452b2ace")
+		(property "Reference" "R156"
+			(at 64.77 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 64.77 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 64.77 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 64.77 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "96b58601-4d6c-5a97-82d9-0fd7b5b3760f")
+		)
+		(pin "2"
+			(uuid "ea43f508-7d1a-5dde-8fd7-d9ea19e9b414")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R156")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:74HC595")
+		(at 58.42 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e99a6e7-3cc4-5eb6-8096-ceb4e7309eea")
+		(property "Reference" "U7"
+			(at 58.42 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "74HC595"
+			(at 58.42 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:DIP-16_W7.62mm_Socket"
+			(at 58.42 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hc595.pdf"
+			(at 58.42 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "f2383d07-83ce-544d-846a-ef8989ce0e98")
+		)
+		(pin "11"
+			(uuid "d97116ea-02cb-596a-ab31-046786a2d722")
+		)
+		(pin "12"
+			(uuid "8e00beb7-30bb-5c2b-ba6f-aed9e39c3520")
+		)
+		(pin "13"
+			(uuid "a1a563b5-afb7-530b-a4c5-63a06a79e134")
+		)
+		(pin "10"
+			(uuid "6ead93da-802d-506a-b052-b5dfba91dc6d")
+		)
+		(pin "16"
+			(uuid "cc150b3f-8dc1-515a-b0d0-635e309b669e")
+		)
+		(pin "8"
+			(uuid "dbfb3b69-2feb-5c93-abde-a0448492437c")
+		)
+		(pin "15"
+			(uuid "cbc9d2a7-d6c1-54a1-9c4e-c4fdf1ab3af2")
+		)
+		(pin "1"
+			(uuid "6c741fca-1faf-54c6-9b66-72b5250c462d")
+		)
+		(pin "2"
+			(uuid "7d0d60ec-514a-565d-980c-b80dd7c0d934")
+		)
+		(pin "3"
+			(uuid "591e273e-e5d2-5404-994f-6cab81a0de26")
+		)
+		(pin "4"
+			(uuid "4e2999e5-12d9-5f8d-ae28-44bd9e8c592d")
+		)
+		(pin "5"
+			(uuid "d04f0dd3-a866-5322-b15d-01a7d12ee669")
+		)
+		(pin "6"
+			(uuid "bba72bd9-c569-56b8-a819-67a3f65e9eec")
+		)
+		(pin "7"
+			(uuid "3fb3a378-3cf3-5625-b166-663a63c41416")
+		)
+		(pin "9"
+			(uuid "2140d291-2eef-5a38-8b95-1a8727d6c2c1")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:C")
+		(at 140.97 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "809078c6-8d9a-575f-b04a-dafaed6e389d")
+		(property "Reference" "C33"
+			(at 140.97 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 140.97 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 140.97 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 140.97 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eda23e41-857a-5afc-9b2a-20f831ec36cc")
+		)
+		(pin "2"
+			(uuid "fc5e5275-a116-567c-b355-e6a87b98b32a")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:LED")
+		(at 205.74 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80adcffb-d76a-5542-b4a9-c4b66e5547c3")
+		(property "Reference" "D53"
+			(at 205.74 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "L-7104MBDK"
+			(at 205.74 187.2615 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:LED_D3.0mm"
+			(at 205.74 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn-reichelt.de/documents/datenblatt/A500/L-7104MBDK_ENG_TDS.pdf"
+			(at 205.74 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "24bc43fb-209f-502b-b41b-4e9caa435a51")
+		)
+		(pin "1"
+			(uuid "259cc997-5c71-593b-aad7-10a46541e0e1")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "D53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:SW")
+		(at 105.41 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e77f379-d4f3-5002-8871-fbf8b50e6ec2")
+		(property "Reference" "SW51"
+			(at 105.41 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "TASTER 3301"
+			(at 105.41 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:SW_PUSH_6mm_H4.3mm"
+			(at 105.41 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d097057-a402-512f-b572-6783094248a3")
+		)
+		(pin "2"
+			(uuid "32e7254d-1ad4-5fb6-ab15-68c53417e342")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "SW51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:LED")
+		(at 205.74 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96ae2649-1570-5a80-b66f-ac92ebdce920")
+		(property "Reference" "D50"
+			(at 205.74 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "L-7104MBDK"
+			(at 205.74 133.9215 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:LED_D3.0mm"
+			(at 205.74 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn-reichelt.de/documents/datenblatt/A500/L-7104MBDK_ENG_TDS.pdf"
+			(at 205.74 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3c7d73af-9db3-5124-84c6-f94e14839992")
+		)
+		(pin "1"
+			(uuid "bd88c69e-81be-570c-b5df-7c0488d554b9")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "D50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 64.77 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97dee321-3971-5454-8229-cec02d5b417a")
+		(property "Reference" "R151"
+			(at 64.77 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 64.77 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 64.77 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 64.77 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f0ce9a2-fdd7-51fc-afc9-52d6e7c3f5a5")
+		)
+		(pin "2"
+			(uuid "e57e74ee-760c-55b8-82fd-b32acea0e38d")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R151")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 64.77 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9c0ee131-331e-586c-a802-31684d76f07a")
+		(property "Reference" "R153"
+			(at 64.77 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 64.77 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 64.77 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 64.77 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97fd30f4-843d-5d28-a820-c835ea05c853")
+		)
+		(pin "2"
+			(uuid "b1c81af8-dec4-552f-9522-6d2398327b4e")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 64.77 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d300919-bd87-5e24-8aeb-3d584c7c916b")
+		(property "Reference" "R154"
+			(at 64.77 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 64.77 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 64.77 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 64.77 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9ddacdc-2b23-5c9b-8517-d4b79dab0ee9")
+		)
+		(pin "2"
+			(uuid "706d5b09-dc66-542e-8c92-12c28bf37e71")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R154")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 269.24 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a4f17af5-6530-5349-bec7-26c146861674")
+		(property "Reference" "R353"
+			(at 269.24 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 269.24 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_0805_2012Metric"
+			(at 269.24 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-07330RL"
+			(at 269.24 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eee50e8b-02c8-5f07-a1aa-8637d23b8530")
+		)
+		(pin "2"
+			(uuid "c63fb3b0-e042-54ad-9f6c-f5ff7f903868")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R353")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:TBD62783APG")
+		(at 140.97 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ab1012d5-d328-540d-a061-73923a84ec7a")
+		(property "Reference" "U33"
+			(at 140.97 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "TBD62783APG"
+			(at 140.97 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:DIP-18_W7.62mm_Socket"
+			(at 140.97 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://toshiba.semicon-storage.com/info/datasheet_en_20160511.pdf?did=30523"
+			(at 140.97 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 140.97 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa0e13ed-0474-5a5a-91e4-9792627699ef")
+		)
+		(pin "2"
+			(uuid "3483b9fd-960c-5298-977a-1a20f45b80d1")
+		)
+		(pin "3"
+			(uuid "49c65afb-8b21-53d2-ae1a-f588697af42c")
+		)
+		(pin "4"
+			(uuid "2c212c99-9026-50a5-bd15-b3cce9087401")
+		)
+		(pin "5"
+			(uuid "d539c946-f8fd-59d3-8206-17ec024a9267")
+		)
+		(pin "6"
+			(uuid "1fb9b8cf-b1a3-5fbd-b25b-000b2ce43395")
+		)
+		(pin "7"
+			(uuid "db526070-43a7-52c9-8e3a-35ae73a046b3")
+		)
+		(pin "8"
+			(uuid "888a8579-c76d-59a1-b642-473bb422cbee")
+		)
+		(pin "9"
+			(uuid "88726b26-f196-5807-b95b-e44d1ca85894")
+		)
+		(pin "18"
+			(uuid "7bb73303-4002-583e-9967-a6cf23de8dc3")
+		)
+		(pin "17"
+			(uuid "e13399fb-fdbd-57e0-af26-633af6fb7f2d")
+		)
+		(pin "16"
+			(uuid "5c5c8361-d5c9-50f6-9790-753ccf1037b2")
+		)
+		(pin "15"
+			(uuid "20ea802b-499b-5a6f-bba3-de65bcc6fa82")
+		)
+		(pin "14"
+			(uuid "c4bedd3d-4ac0-5561-b0f1-bd808b8aceb3")
+		)
+		(pin "13"
+			(uuid "0b799476-f0e0-5654-bf46-d8aae367866a")
+		)
+		(pin "12"
+			(uuid "5648bdec-5761-50f7-a20f-ab3f43e98021")
+		)
+		(pin "11"
+			(uuid "ff44b251-0d52-5c48-a7ba-6abff9cd104e")
+		)
+		(pin "10"
+			(uuid "36144281-13d4-5fb5-b776-9cd2ce247d71")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "U33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 171.45 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c731c874-c147-5b3d-9fbb-e421c839951d")
+		(property "Reference" "R49"
+			(at 171.45 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 171.45 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 171.45 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 171.45 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca32c02b-5f41-58b0-8121-9b6d951ba1d7")
+		)
+		(pin "2"
+			(uuid "8139bcd4-42a6-5550-b5de-2b3ff64f40c1")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:LED")
+		(at 205.74 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d28c904a-d2c6-583b-89cc-2bc8c1754a95")
+		(property "Reference" "D54"
+			(at 205.74 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "L-7104MBDK"
+			(at 205.74 205.0415 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:LED_D3.0mm"
+			(at 205.74 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn-reichelt.de/documents/datenblatt/A500/L-7104MBDK_ENG_TDS.pdf"
+			(at 205.74 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "32ab302c-b1f8-5ed7-bcf7-f765e11ace91")
+		)
+		(pin "1"
+			(uuid "44bfc856-92f9-57a9-806b-ff877ca7ff29")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "D54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 64.77 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3a1d7dd-9741-5819-ad42-60a8ccc5fffa")
+		(property "Reference" "R150"
+			(at 64.77 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 64.77 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 64.77 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 64.77 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf1c54d0-1ce9-54db-bb0b-70f5ce8f85d7")
+		)
+		(pin "2"
+			(uuid "eeb8e3ee-eeb6-58b5-9c0e-02061d440c63")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R150")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 64.77 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d66b8c8f-74f3-53fb-ad46-2c6b6452b419")
+		(property "Reference" "R152"
+			(at 64.77 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 64.77 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 64.77 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 64.77 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ade33f1b-5c98-5914-a181-cc1015203848")
+		)
+		(pin "2"
+			(uuid "c71dd76e-9b78-5b98-be29-baf8fc4d40aa")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R152")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 64.77 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da22e28d-b6f9-507b-9c93-f764c588f584")
+		(property "Reference" "R149"
+			(at 64.77 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 64.77 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 64.77 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 64.77 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9aa5caa7-ff84-5c65-9996-10ac8308ce84")
+		)
+		(pin "2"
+			(uuid "2e3603f2-b9af-5467-8b1a-bb766c100632")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R149")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:LED")
+		(at 205.74 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ea095565-274b-5099-8723-a568d4b44525")
+		(property "Reference" "D56"
+			(at 205.74 231.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "L-7104MBDK"
+			(at 205.74 240.6015 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:LED_D3.0mm"
+			(at 205.74 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn-reichelt.de/documents/datenblatt/A500/L-7104MBDK_ENG_TDS.pdf"
+			(at 205.74 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "96b54fa0-c1b1-5c01-b12b-a0eab354f045")
+		)
+		(pin "1"
+			(uuid "7803795c-8511-5a2e-aed9-217bfc1c0ced")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "D56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:SW")
+		(at 105.41 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb1b14e2-d3f7-512d-be8a-10ea0a891cb9")
+		(property "Reference" "SW50"
+			(at 105.41 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "TASTER 3301"
+			(at 105.41 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:SW_PUSH_6mm_H4.3mm"
+			(at 105.41 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66729a01-fd2a-5d9b-b7fe-0827d7c96e00")
+		)
+		(pin "2"
+			(uuid "2fb69adc-72a5-5394-9920-a5eb5e832c73")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "SW50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 171.45 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa31af9f-e1b0-5eba-9bc5-fcf118e3aab6")
+		(property "Reference" "R51"
+			(at 171.45 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 171.45 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 171.45 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/MF0207FTE52-1M"
+			(at 171.45 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0dbeb85-9873-5e3e-8693-60c4dae48015")
+		)
+		(pin "2"
+			(uuid "a7f348ea-1a35-5ece-9f18-d1c9990aeef5")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Espana:R")
+		(at 269.24 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff087db2-58f8-5f6e-895f-eddfa2f67e41")
+		(property "Reference" "R350"
+			(at 269.24 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 269.24 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.23 1.23)
+				)
+			)
+		)
+		(property "Footprint" "EspanaE3:R_0805_2012Metric"
+			(at 269.24 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-07330RL"
+			(at 269.24 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ee7e212-60c8-527e-97b5-b44d1e92acd2")
+		)
+		(pin "2"
+			(uuid "6e8b4564-1d62-511b-a91f-26de45eb4e67")
+		)
+		(instances
+			(project "Espana100"
+				(path "/22fcc28b-90e7-55a2-80fa-6bb6d0bb3d44/ce1097a6-2134-5454-884f-f512806ad9ea"
+					(reference "R350")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

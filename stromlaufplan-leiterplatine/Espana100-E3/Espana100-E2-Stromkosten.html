@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>España 100 E2 · Strom und Energiekosten</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f6;color:#122f43;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1060px;margin:auto;padding:28px 22px 40px}header{border-top:5px solid #00796b;padding-top:16px}header span,.flag{font-size:.77rem;letter-spacing:.11em;text-transform:uppercase;font-weight:720;color:#07695e}h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.13;margin:9px 0}h2{font-size:1.14rem;margin:0 0 10px}p{margin:6px 0 11px}button,input{font:inherit;color:inherit}button{cursor:pointer;background:white;border:1px solid #aebfc6;border-radius:7px;padding:7px 11px;font-size:.88rem}button:hover,button:focus{border-color:#00796b;background:#eef9f4}small,.hint,footer{font-size:.86rem;color:#425c6b}section{background:white;border:1px solid #d5e0e5;border-radius:13px;margin:17px 0 0;padding:20px}.flex,.options{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}.options{justify-content:flex-start}.options button{font-size:.82rem;padding:5px 10px}.inputs,.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.inputs label{font-size:.88rem;font-weight:600;display:flex;flex-direction:column;justify-content:end}input[type=number]{background:#f5fbff;color:#075790;border:1px solid #b2ccdb;border-radius:7px;width:100%;margin-top:5px;padding:8px;font-size:1.02rem}input[type=range]{width:100%;accent-color:#00796b;margin:14px 0 9px}input:invalid{outline:2px solid #b73004}.controls{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:20px}output{font-weight:700;color:#006458;font-size:1.15rem}.metrics{margin-top:17px;gap:1px;background:#416376;border-radius:12px;overflow:hidden}.metric{background:#12384b;color:white;padding:16px}.metric:last-child{background:#006c5f}.metric span{display:block;color:#dbebee;font-size:.82rem}.metric strong{display:block;font-size:clamp(1.1rem,3vw,1.58rem);margin-top:3px}.warn{color:#8e350b;background:#fff2df;padding:11px 15px;border-radius:8px;margin:16px 0 0}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:.89rem}td,th{text-align:right;border-bottom:1px solid #dde7ea;padding:9px 8px}td:first-child,th:first-child{text-align:left;padding-left:4px}th{font-size:.81rem;color:#48616f}tbody tr:last-child{background:#e2f5ee;color:#006052;font-weight:700}tfoot{font-weight:700}#meterout{font-weight:600;margin:12px 0 0;color:#00665b}a{color:#006456}footer{margin-top:16px}code{color:#003c57;background:#f0f3f5;border-radius:3px;padding:1px 5px}form{margin:0}#amp{font-size:.92rem;margin:12px 0 0}.sub{color:#46606d;font-size:.94rem}#std{margin-top:11px}
+@media(max-width:740px){main{padding:14px}section{padding:14px}.controls{grid-template-columns:1fr;gap:16px}.inputs,.metrics{grid-template-columns:1fr 1fr}.metric{padding:12px}.inputs{gap:10px}td,th{padding:7px 6px}}
+@media print{body{background:white;font-size:10pt}main{padding:0}section{break-inside:avoid;padding:12px;margin:12px 0 0}input[type=range],button{display:none}.metrics,.metric,.metric:last-child,.metric span{background:none;color:#142e40}.metrics{border:1px solid #cad7df}.metric{padding:8px}h1{font-size:20pt}.controls{margin-bottom:5px}input[type=number]{border:none;padding:0}a{color:inherit}}
+</style>
+<main>
+<header>
+<div class="flex"><span>España 100 &nbsp; / &nbsp; Rev. 2.0 E2</span><button type="button" id="reset">Beispielwerte zurücksetzen</button></div>
+<h1>Strom, Leistung und Energiekosten</h1>
+<p class="sub">Je Stadt leuchten zwei blaue LEDs. Die 5-V-Versorgung speist beide Zweige über je 330 Ω. Die USB-Versorgung des XIAO wird separat erfasst.</p>
+</header>
+<form id="settings">
+<section>
+<div class="controls">
+<div><div class="flex"><label for="cities"><b>Aktive Städte</b></label><output id="nc"></output></div><input id="cities" type="range" min="0" max="100" step="1" value="100">
+<div class="options"><button type="button" data-city="1">Eine Stadt</button><button type="button" data-city="10">10 Städte</button><button type="button" data-city="100">Alle</button></div></div>
+<div><div class="flex"><label for="pwm"><b>PWM · Einschaltdauer</b></label><output id="np"></output></div><input id="pwm" type="range" min="0" max="100" step="1" value="100">
+<div class="options"><button type="button" data-pwm="10">10 %</button><button type="button" data-pwm="25">25 %</button><button type="button" data-pwm="50">50 %</button><button type="button" data-pwm="100">100 %</button></div></div>
+</div>
+<div class="inputs">
+<label>Strompreis in €/kWh<input type="number" step="any" min="0" required id="price" value="0.25"></label>
+<label>Stunden pro Tag<input type="number" min="0" max="24" step="any" required id="hours" value="4"></label>
+<label>R1 am Bedienfeld in V<input type="number" step="any" min="0" max="5" required id="r1" value="1.65"></label>
+<label>R301 zur Karte in V<input type="number" step="any" min="0" max="5" required id="r301" value="1.65"></label>
+</div>
+<p class="hint" id="std">Die beiden Spannungen sind Rechenbeispiele. Messwerte jeweils bei 100 % PWM eintragen. Bei abgesteckter Karte für R301 den Wert 0 eingeben.</p>
+</section>
+<div id="alert" role="alert" class="warn" hidden>Bitte gültige Werte eintragen. Die Messspannungen müssen zwischen 0 und 5 V liegen, die Tagesdauer zwischen 0 und 24 Stunden.</div>
+<div id="result">
+<div class="metrics" aria-live="polite">
+<div class="metric"><span>Strom im Mittel</span><strong id="amps"></strong></div>
+<div class="metric"><span>Leistung an 5 V</span><strong id="power"></strong></div>
+<div class="metric"><span>Energie pro Jahr</span><strong id="energy"></strong></div>
+<div class="metric"><span>Kosten pro Jahr</span><strong id="cost"></strong></div>
+</div>
+<p id="amp"></p>
+<section><h2>Vergleich der LED-Zweige</h2>
+<p class="sub" id="basis"></p>
+<div class="scroll"><table><thead><tr><th>Auswahl</th><th>Ø Strom</th><th>Ø Leistung</th><th>kWh/Jahr</th><th>€/Jahr</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="hint">Die Zeilen für einzelne LEDs und für jede Seite zeigen rechnerische Anteile. Das Bedienfeld schaltet die LEDs jeder Stadt gemeinsam. Die Leistung umfasst die LED-Zweige einschließlich Widerständen und Spannungsverlusten im Strompfad.</p>
+</section>
+<section>
+<h2>Leistung der Vorwiderstände</h2>
+<p id="diss"></p>
+<p class="hint">Bei 100 % PWM gilt I = U am Widerstand / 330 Ω und P am Widerstand = U² / 330 Ω. Die mittlere Leistung folgt aus der Einschaltleistung mal PWM-Anteil. Für den Jahresverbrauch gilt P in W × Stunden pro Tag × 365 / 1.000.</p>
+</section>
+</div>
+<section>
+<h2>Tatsächlicher Verbrauch an der Steckdose</h2>
+<p class="sub">Optional mit einem Energiekostenmessgerät die gemeinsame Wirkleistung von Labornetzteil und USB-Netzteil messen. Die Werte müssen zur gewählten Einstellung passen. Nach einer Änderung der Helligkeit oder Stadtanzahl erneut messen.</p>
+<div class="inputs"><label>Im Betrieb in W<input id="run" type="number" min="0" step="any" placeholder="Messwert"></label><label>Übrige Zeit in W<input id="idle" type="number" min="0" step="any" placeholder="Messwert"></label></div>
+<p id="meterout" aria-live="polite"></p>
+<p class="hint">Bei vollständiger Netztrennung außerhalb der Betriebszeit 0 W eintragen. Die Steckdosenmessung enthält bereits den LED-Verbrauch. Die beiden Ergebnisse getrennt betrachten.</p>
+</section>
+</form>
+<footer>
+<b>Messung am ersten Städtepaar</b> · Bei angeschlossener Karte <code>STADT 1</code> und danach <code>PWM 100</code> senden. Fluke 175 auf Gleichspannung stellen, Leitungen in COM und V/Ω. Jeweils direkt zwischen beiden Enden von R1 und R301 messen. Den Betrag eintragen. Für alle Städte werden dieselben Zweigströme angenommen. Streuung und gemeinsame Leitungsverluste können das Ergebnis ändern.<br><br>
+<b>Rechengrundlage</b> · España 100 E2 mit 5,0 V, 100 Ausgängen, R1–R100 und R301–R400. Näherung für konstante Auswahl, 365 Tage. Der Treibereigenbedarf, USB-Strom und Netzteilverluste fehlen im 5-V-Modell. Voreingestellt sind 0,25 €/kWh ohne Grundpreis. Die 4,0 V der <a href="https://cdn-reichelt.de/documents/datenblatt/A500/L-7104MBDK_ENG_TDS.pdf">Kingbright L-7104MBDK</a> gelten bei 20 mA. Die <a href="https://media.soselectronic.com/KatList/Kingbright/L-7104MBDK%28Ver.9B%29.pdf">Kennlinie auf Seite 3</a> dient zur Orientierung bei kleinerem Strom.
+</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id),put=(id,val)=>el(id).textContent=val,num=id=>Number(el(id).value);
+const fmt=(x,min=0,max=3)=>Number(x.toPrecision(14)).toLocaleString("de-DE",{minimumFractionDigits:min,maximumFractionDigits:max});
+const costText=v=>v>0&&v<.10?fmt(v*100,2,4)+' ct':fmt(v,2,2)+' €';
+const curr=v=>v>=1?fmt(v,2,3)+' A':fmt(1000*v,0,3)+' mA';
+const watts=v=>v>=1?fmt(v,2,3)+' W':fmt(v*1000,0,3)+' mW';
+const led=(count,duty,hours,rate,a,b)=>{
+ const peak=count*(a+b)/330, i=peak*duty, w=5*i, kwh=w*hours*365/1000;
+ return {peak,i,w,kwh,cost:kwh*rate,wr:count*(a*a+b*b)*duty/330};
+};
+const mains=(on,off,h)=>365*(on*h+off*(24-h))/1000;
+function refresh(){
+ const c=num('cities'),p=num('pwm')/100,h=num('hours'),r=num('price'),a=num('r1'),b=num('r301');
+ put('nc',c+' / 100');put('np',num('pwm')+' %');
+ const invalid=['hours','price','r1','r301'].some(k=>!el(k).validity.valid);
+ el('alert').hidden=!invalid;el('result').hidden=invalid;
+ if(!invalid){
+ const calc=(n,v1=a,v2=b)=>led(n,p,h,r,v1,v2);
+ const val=calc(c);
+ put('amps',curr(val.i));put('power',watts(val.w));put('energy',fmt(val.kwh,2,5)+' kWh');put('cost',costText(val.cost));
+ put('amp',(p&&c?'Während der Einschaltzeit fließen '+curr(val.peak)+'. ':'Die LED-Ausgänge sind aus. ')+'Die LED-Zweige kosten '+costText(val.cost/365)+' pro Tag.');
+ put('basis','Bei '+fmt(p*100)+' % PWM, '+fmt(h)+' h täglich und '+fmt(r*100)+' ct/kWh.');
+ el('rows').innerHTML=[['1 Kontroll-LED',calc(1,a,0)],['1 Stadt-LED',calc(1,0,b)],['1 Stadt · 2 LEDs',calc(1)],['10 Städte · 20 LEDs',calc(10)],['100 Kontroll-LEDs',calc(100,a,0)],['100 Stadt-LEDs',calc(100,0,b)],['100 Städte · 200 LEDs',calc(100)],['Eigene Auswahl',val]].map(([name,z])=>'<tr>'+[name,curr(z.i),watts(z.w),fmt(z.kwh,2,5),fmt(z.cost,2,6)].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
+ put('diss','Pro aktivem Städtepaar entstehen im Mittel '+watts(a*a/330*p)+' am Widerstand der Kontroll-LED und '+watts(b*b/330*p)+' am Widerstand für die Karte. Bei der Auswahl entfallen insgesamt '+watts(val.wr)+' auf die Widerstände. Dieser Wert ist in der Leistung an 5 V enthalten.');
+ }
+ if(['run','idle'].every(k=>el(k).value!==''&&el(k).validity.valid)&&el('hours').validity.valid&&el('price').validity.valid){
+ const use=mains(num('run'),num('idle'),h);put('meterout',fmt(use,2,4)+' kWh/Jahr · '+costText(use*r)+' pro Jahr einschließlich Netzteilen.');
+ }else put('meterout','Für die Rechnung beide Messwerte eintragen.');
+}
+el('settings').addEventListener('input',refresh);
+document.querySelectorAll('[data-city],[data-pwm]').forEach(b=>b.onclick=()=>{if(b.dataset.city)el('cities').value=b.dataset.city;else el('pwm').value=b.dataset.pwm;refresh()});
+el('reset').onclick=()=>{el('settings').reset();refresh()};refresh();
+</script>
+</html>

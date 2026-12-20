@@ -1,0 +1,4 @@
+Bestanden. Alle 1865 logischen Pins entsprechen der Sollzuordnung.
+100 Taster, 100 Kontroll-LEDs, 100 Kartenausgänge und 100 Einträge aus Staedte.csv geprüft.
+13 Register je Kette, 13 Treiber, alle Reservepins, Entkopplungen und Versorgungspins geprüft.
+Bewusst offene Schaltplanpins: 41

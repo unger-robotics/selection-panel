@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "SP_THT")(type "KiCad")(uri "${KIPRJMOD}/SP_THT.pretty")(options "")(descr "Selection Panel F04 / KiCad THT")))

@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "name": "Selection-F04",
+    "version": 5
+  },
+  "schematic": {
+    "background": "rgb(255, 255, 255)",
+    "component_body": "rgb(238, 245, 248)",
+    "component_outline": "rgb(18, 51, 77)",
+    "component_pin": "rgb(18, 51, 77)",
+    "pin": "rgb(18, 51, 77)",
+    "pin_name": "rgb(18, 51, 77)",
+    "pin_number": "rgb(67, 87, 108)",
+    "wire": "rgb(0, 101, 100)",
+    "worksheet": "rgb(18, 51, 77)",
+    "drawing_sheet": "rgb(18, 51, 77)",
+    "fields": "rgb(18, 51, 77)",
+    "generic_field": "rgb(18, 51, 77)",
+    "reference": "rgb(67, 87, 108)",
+    "value": "rgb(18, 51, 77)",
+    "junction": "rgb(0, 101, 100)",
+    "local_label": "rgb(18, 51, 77)",
+    "no_connect": "rgb(67, 87, 108)",
+    "sheet": "rgb(0, 101, 100)",
+    "sheet_name": "rgb(0, 101, 100)",
+    "notes": "rgb(18, 51, 77)",
+    "label": "rgb(18, 51, 77)",
+    "hierarchical_label": "rgb(67, 87, 108)",
+    "sheet_filename": "rgb(67, 87, 108)",
+    "bus": "rgb(67, 87, 108)",
+    "sheet_background": "rgba(255,255,255,0.0)"
+  }
+}

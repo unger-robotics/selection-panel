@@ -1,0 +1,11 @@
+﻿Ader -W1;M1 Aufdruck;M1 Anschluss;Netz M1;M2 Aufdruck;M2 Anschluss;Netz M2;Funktion;Blatt 2 / Feld der Leitung
+1;J4.1;-K101-X4:1;3V3;J3.1;-K102-X3:1;3V3;Versorgung M1 → M2, rote Ader;B3
+2;J4.2;-K101-X4:2;GND;J3.2;-K102-X3:2;GND;Masse;B3
+3;J4.3;-K101-X4:3;/LED_RCK;J3.3;-K102-X3:3;/LED_RCK;LED-Speicher, M1 → M2;B3
+4;J4.4;-K101-X4:4;/LED_NEXT;J3.4;-K102-X3:4;/LED_MOSI;LED-Daten, M1 → M2;C3
+5;J4.5;-K101-X4:5;/LED_OE;J3.5;-K102-X3:5;/LED_OE;LED-Freigabe aktiv LOW, M1 → M2;C3
+6;J4.6;-K101-X4:6;/BTN_PS;J3.6;-K102-X3:6;/BTN_PS;Taster laden, M1 → M2;C3
+7;J4.7;-K101-X4:7;/BTN_NEXT;J3.7;-K102-X3:7;/BTN_MISO;Tasterdaten, M2 → M1;C3
+8;J4.8;-K101-X4:8;GND;J3.8;-K102-X3:8;GND;Masse neben SCK;D3
+9;J4.9;-K101-X4:9;/SCK;J3.9;-K102-X3:9;/SCK;Gemeinsamer Takt, M1 → M2;D3
+10;J4.10;-K101-X4:10;GND;J3.10;-K102-X3:10;GND;Masse neben SCK;D3

@@ -1,0 +1,193 @@
+﻿Kennzeichen;Pin;Funktion;Elektrischer Typ;Netz;Status;Gegenstellen im Netz
+C1;1;;passive;GND;verbunden;C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+C1;2;;passive;3V3;verbunden;C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+C2;1;;passive;GND;verbunden;C1.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+C2;2;;passive;3V3;verbunden;C1.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+C3;1;;passive;GND;verbunden;C1.1, C2.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+C3;2;;passive;3V3;verbunden;C1.2, C2.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+C4;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+C4;2;;passive;GND;verbunden;C1.1, C2.1, C3.1, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+D1;1;K;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+D1;2;A;passive;Net-(D1-A);verbunden;R1.2
+D2;1;K;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+D2;2;A;passive;Net-(D2-A);verbunden;R2.2
+D3;1;K;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+D3;2;A;passive;Net-(D3-A);verbunden;R3.2
+D4;1;K;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+D4;2;A;passive;Net-(D4-A);verbunden;R4.2
+D5;1;K;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+D5;2;A;passive;Net-(D5-A);verbunden;R5.2
+D6;1;K;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+D6;2;A;passive;Net-(D6-A);verbunden;R6.2
+D7;1;K;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+D7;2;A;passive;Net-(D7-A);verbunden;R7.2
+D8;1;K;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+D8;2;A;passive;Net-(D8-A);verbunden;R8.2
+D9;1;K;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+D9;2;A;passive;Net-(D9-A);verbunden;R9.2
+D10;1;K;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+D10;2;A;passive;Net-(D10-A);verbunden;R10.2
+J1;1;D0;output;/LED_RCK;verbunden;J3.3, J4.3, R22.1, U1.12, U2.12
+J1;2;D1;output;/BTN_PS;verbunden;J3.6, J4.6, U3.9, U4.9
+J1;3;D2;output;/LED_OE;verbunden;J3.5, J4.5, R21.2, U1.13, U2.13
+J1;4;D3;passive+no_connect;unconnected-(J1-D3-Pad4);bewusst frei;
+J1;5;D4;passive+no_connect;unconnected-(J1-D4-Pad5);bewusst frei;
+J1;6;D5;passive+no_connect;unconnected-(J1-D5-Pad6);bewusst frei;
+J1;7;D6;passive+no_connect;unconnected-(J1-D6-Pad7);bewusst frei;
+J2;1;5V;passive;+5V;VBUS lokal / ohne Abgang;
+J2;2;GND;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+J2;3;3V3;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+J2;4;D10;output;/LED_MOSI;verbunden;J3.4, U1.14
+J2;5;D9;input;/BTN_MISO;verbunden;J3.7, U3.3
+J2;6;D8;output;/SCK;verbunden;J3.9, J4.9, U1.11, U2.11, U3.10, U4.10
+J2;7;D7;passive+no_connect;unconnected-(J2-D7-Pad7);bewusst frei;
+J3;1;Pin_1;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+J3;2;Pin_2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+J3;3;Pin_3;passive;/LED_RCK;verbunden;J1.1, J4.3, R22.1, U1.12, U2.12
+J3;4;Pin_4;passive;/LED_MOSI;verbunden;J2.4, U1.14
+J3;5;Pin_5;passive;/LED_OE;verbunden;J1.3, J4.5, R21.2, U1.13, U2.13
+J3;6;Pin_6;passive;/BTN_PS;verbunden;J1.2, J4.6, U3.9, U4.9
+J3;7;Pin_7;passive;/BTN_MISO;verbunden;J2.5, U3.3
+J3;8;Pin_8;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+J3;9;Pin_9;passive;/SCK;verbunden;J2.6, J4.9, U1.11, U2.11, U3.10, U4.10
+J3;10;Pin_10;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+J4;1;Pin_1;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+J4;2;Pin_2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+J4;3;Pin_3;passive;/LED_RCK;verbunden;J1.1, J3.3, R22.1, U1.12, U2.12
+J4;4;Pin_4;passive;/LED_NEXT;verbunden;U2.9
+J4;5;Pin_5;passive;/LED_OE;verbunden;J1.3, J3.5, R21.2, U1.13, U2.13
+J4;6;Pin_6;passive;/BTN_PS;verbunden;J1.2, J3.6, U3.9, U4.9
+J4;7;Pin_7;passive;/BTN_NEXT;verbunden;R23.2, U4.11
+J4;8;Pin_8;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+J4;9;Pin_9;passive;/SCK;verbunden;J2.6, J3.9, U1.11, U2.11, U3.10, U4.10
+J4;10;Pin_10;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+R1;1;;passive;Net-(U1-QA);verbunden;U1.15
+R1;2;;passive;Net-(D1-A);verbunden;D1.2
+R2;1;;passive;Net-(U1-QB);verbunden;U1.1
+R2;2;;passive;Net-(D2-A);verbunden;D2.2
+R3;1;;passive;Net-(U1-QC);verbunden;U1.2
+R3;2;;passive;Net-(D3-A);verbunden;D3.2
+R4;1;;passive;Net-(U1-QD);verbunden;U1.3
+R4;2;;passive;Net-(D4-A);verbunden;D4.2
+R5;1;;passive;Net-(U1-QE);verbunden;U1.4
+R5;2;;passive;Net-(D5-A);verbunden;D5.2
+R6;1;;passive;Net-(U1-QF);verbunden;U1.5
+R6;2;;passive;Net-(D6-A);verbunden;D6.2
+R7;1;;passive;Net-(U1-QG);verbunden;U1.6
+R7;2;;passive;Net-(D7-A);verbunden;D7.2
+R8;1;;passive;Net-(U1-QH);verbunden;U1.7
+R8;2;;passive;Net-(D8-A);verbunden;D8.2
+R9;1;;passive;Net-(U2-QA);verbunden;U2.15
+R9;2;;passive;Net-(D9-A);verbunden;D9.2
+R10;1;;passive;Net-(U2-QB);verbunden;U2.1
+R10;2;;passive;Net-(D10-A);verbunden;D10.2
+R11;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R11;2;;passive;Net-(U3-PI-8);verbunden;SW1.1, U3.1
+R12;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R12;2;;passive;Net-(U3-PI-7);verbunden;SW2.1, U3.15
+R13;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R13;2;;passive;Net-(U3-PI-6);verbunden;SW3.1, U3.14
+R14;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R14;2;;passive;Net-(U3-PI-5);verbunden;SW4.1, U3.13
+R15;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R15;2;;passive;Net-(U3-PI-4);verbunden;SW5.1, U3.4
+R16;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R16;2;;passive;Net-(U3-PI-3);verbunden;SW6.1, U3.5
+R17;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R17;2;;passive;Net-(U3-PI-2);verbunden;SW7.1, U3.6
+R18;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R18;2;;passive;Net-(U3-PI-1);verbunden;SW8.1, U3.7
+R19;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R19;2;;passive;Net-(U4-PI-8);verbunden;SW9.1, U4.1
+R20;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R20;2;;passive;Net-(U4-PI-7);verbunden;SW10.1, U4.15
+R21;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R21;2;;passive;/LED_OE;verbunden;J1.3, J3.5, J4.5, U1.13, U2.13
+R22;1;;passive;/LED_RCK;verbunden;J1.1, J3.3, J4.3, U1.12, U2.12
+R22;2;;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+R23;1;;passive;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+R23;2;;passive;/BTN_NEXT;verbunden;J4.7, U4.11
+SW1;1;1;passive;Net-(U3-PI-8);verbunden;R11.2, U3.1
+SW1;2;2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+SW2;1;1;passive;Net-(U3-PI-7);verbunden;R12.2, U3.15
+SW2;2;2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+SW3;1;1;passive;Net-(U3-PI-6);verbunden;R13.2, U3.14
+SW3;2;2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+SW4;1;1;passive;Net-(U3-PI-5);verbunden;R14.2, U3.13
+SW4;2;2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+SW5;1;1;passive;Net-(U3-PI-4);verbunden;R15.2, U3.4
+SW5;2;2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+SW6;1;1;passive;Net-(U3-PI-3);verbunden;R16.2, U3.5
+SW6;2;2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+SW7;1;1;passive;Net-(U3-PI-2);verbunden;R17.2, U3.6
+SW7;2;2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+SW8;1;1;passive;Net-(U3-PI-1);verbunden;R18.2, U3.7
+SW8;2;2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+SW9;1;1;passive;Net-(U4-PI-8);verbunden;R19.2, U4.1
+SW9;2;2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+SW10;1;1;passive;Net-(U4-PI-7);verbunden;R20.2, U4.15
+SW10;2;2;passive;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, U1.8, U2.8, U3.8, U4.8
+U1;1;QB;tri_state;Net-(U1-QB);verbunden;R2.1
+U1;2;QC;tri_state;Net-(U1-QC);verbunden;R3.1
+U1;3;QD;tri_state;Net-(U1-QD);verbunden;R4.1
+U1;4;QE;tri_state;Net-(U1-QE);verbunden;R5.1
+U1;5;QF;tri_state;Net-(U1-QF);verbunden;R6.1
+U1;6;QG;tri_state;Net-(U1-QG);verbunden;R7.1
+U1;7;QH;tri_state;Net-(U1-QH);verbunden;R8.1
+U1;8;GND;power_in;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U2.8, U3.8, U4.8
+U1;9;QH';output;Net-(U1-QH');verbunden;U2.14
+U1;10;~{SRCLR};input;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+U1;11;SCK;input;/SCK;verbunden;J2.6, J3.9, J4.9, U2.11, U3.10, U4.10
+U1;12;RCK;input;/LED_RCK;verbunden;J1.1, J3.3, J4.3, R22.1, U2.12
+U1;13;~{OE};input;/LED_OE;verbunden;J1.3, J3.5, J4.5, R21.2, U2.13
+U1;14;SER;input;/LED_MOSI;verbunden;J2.4, J3.4
+U1;15;QA;tri_state;Net-(U1-QA);verbunden;R1.1
+U1;16;VCC;power_in;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+U2;1;QB;tri_state;Net-(U2-QB);verbunden;R10.1
+U2;2;QC;tri_state+no_connect;unconnected-(U2-QC-Pad2);bewusst frei;
+U2;3;QD;tri_state+no_connect;unconnected-(U2-QD-Pad3);bewusst frei;
+U2;4;QE;tri_state+no_connect;unconnected-(U2-QE-Pad4);bewusst frei;
+U2;5;QF;tri_state+no_connect;unconnected-(U2-QF-Pad5);bewusst frei;
+U2;6;QG;tri_state+no_connect;unconnected-(U2-QG-Pad6);bewusst frei;
+U2;7;QH;tri_state+no_connect;unconnected-(U2-QH-Pad7);bewusst frei;
+U2;8;GND;power_in;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U3.8, U4.8
+U2;9;QH';output;/LED_NEXT;verbunden;J4.4
+U2;10;~{SRCLR};input;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+U2;11;SCK;input;/SCK;verbunden;J2.6, J3.9, J4.9, U1.11, U3.10, U4.10
+U2;12;RCK;input;/LED_RCK;verbunden;J1.1, J3.3, J4.3, R22.1, U1.12
+U2;13;~{OE};input;/LED_OE;verbunden;J1.3, J3.5, J4.5, R21.2, U1.13
+U2;14;SER;input;Net-(U1-QH');verbunden;U1.9
+U2;15;QA;tri_state;Net-(U2-QA);verbunden;R9.1
+U2;16;VCC;power_in;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+U3;1;PI-8;input;Net-(U3-PI-8);verbunden;R11.2, SW1.1
+U3;2;Q6;output+no_connect;unconnected-(U3-Q6-Pad2);bewusst frei;
+U3;3;Q8;output;/BTN_MISO;verbunden;J2.5, J3.7
+U3;4;PI-4;input;Net-(U3-PI-4);verbunden;R15.2, SW5.1
+U3;5;PI-3;input;Net-(U3-PI-3);verbunden;R16.2, SW6.1
+U3;6;PI-2;input;Net-(U3-PI-2);verbunden;R17.2, SW7.1
+U3;7;PI-1;input;Net-(U3-PI-1);verbunden;R18.2, SW8.1
+U3;8;VSS;power_in;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U4.8
+U3;9;P/S;input;/BTN_PS;verbunden;J1.2, J3.6, J4.6, U4.9
+U3;10;CLOCK;input;/SCK;verbunden;J2.6, J3.9, J4.9, U1.11, U2.11, U4.10
+U3;11;SERIN;input;Net-(U3-SERIN);verbunden;U4.3
+U3;12;Q7;output+no_connect;unconnected-(U3-Q7-Pad12);bewusst frei;
+U3;13;PI-5;input;Net-(U3-PI-5);verbunden;R14.2, SW4.1
+U3;14;PI-6;input;Net-(U3-PI-6);verbunden;R13.2, SW3.1
+U3;15;PI-7;input;Net-(U3-PI-7);verbunden;R12.2, SW2.1
+U3;16;VDD;power_in;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+U4;1;PI-8;input;Net-(U4-PI-8);verbunden;R19.2, SW9.1
+U4;2;Q6;output+no_connect;unconnected-(U4-Q6-Pad2);bewusst frei;
+U4;3;Q8;output;Net-(U3-SERIN);verbunden;U3.11
+U4;4;PI-4;input;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+U4;5;PI-3;input;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.6, U4.7, U4.13, U4.14, U4.16
+U4;6;PI-2;input;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.7, U4.13, U4.14, U4.16
+U4;7;PI-1;input;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.13, U4.14, U4.16
+U4;8;VSS;power_in;GND;verbunden;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8
+U4;9;P/S;input;/BTN_PS;verbunden;J1.2, J3.6, J4.6, U3.9
+U4;10;CLOCK;input;/SCK;verbunden;J2.6, J3.9, J4.9, U1.11, U2.11, U3.10
+U4;11;SERIN;input;/BTN_NEXT;verbunden;J4.7, R23.2
+U4;12;Q7;output+no_connect;unconnected-(U4-Q7-Pad12);bewusst frei;
+U4;13;PI-5;input;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.14, U4.16
+U4;14;PI-6;input;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.16
+U4;15;PI-7;input;Net-(U4-PI-7);verbunden;R20.2, SW10.1
+U4;16;VDD;power_in;3V3;verbunden;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14

@@ -1,0 +1,41 @@
+España 100  •  E3 / D1  •  KiCad 10.0.8  •  20.12.2026
+Technischer Datenvergleich mit der gelieferten E3-Fassung
+
+Schaltung und Layout
+A0 → 15 A3-Blätter. Alle 601 Referenzen, Werte, Footprints und Symbol-UUIDs identisch.
+1 865 logische Anschlüsse mit E3 und 2 065 elektrische Pads mit der XML-Netzliste abgeglichen.
+Die 100 Taster haben je zwei Pads pro Anschluss. 9 mechanische Bohrungen separat.
+581 Netze einschließlich 41 explizit unbeschalteter Pins. 100 lokale Anodennetze haben
+einen Blattpfad erhalten. Beispiel /AN001 → /K01/AN001. 0 elektrische Differenzen.
+Die CSV unter 04-Verzeichnisse enthält Alt- und Neunamen für jeden Anschluss.
+100 Kanäle zusätzlich gegen Sollregeln geprüft. Siehe Kanaltest.txt und Test/kanaltest.py.
+
+Bestückung
+601 eindeutige Referenzen in CAD, BOM und CPL. 591 oben, 10 unten.
+Gehäusemitten aus Fab-Konturen, LED-Mitten aus Padpaaren, CPL-Y invertiert.
+601 Mittelpunkte, Seiten und Drehwinkel stimmen innerhalb 0,0001 mm bzw. modulo 360°.
+Mindestabstand Gehäuse / Kante, nominal in mm, links, oben, rechts, unten
+3,320  |  3,620  |  3,530  |  3,450. 0 unter 2,50 mm. Siehe Positionsabgleich.csv.
+Kein Nachweis für reale Gehäusetoleranzen, Lieferteile oder die Ausrichtung beim Fertiger.
+
+Bohrungen und Fertigung
+2 305 metallisierte Bohrungen, davon 450 Vias. 9 nichtmetallisierte Bohrungen.
+Alle 2 314 Koordinaten und Durchmesser einschließlich Mehrfachvorkommen stimmen auf 0,001 mm mit CAD überein.
+Beide angelieferten Gerber-Archive sind bytegleich. Die elf neuen Ausgaben sind nach
+Entfernen der Zeitstempelzeilen und Normalisieren der 100 lokalen AN-Pfade zeilenidentisch
+mit den E3-Vorlagen. Fertigungsgeometrie unverändert. Kein CAM-Import beim Hersteller.
+Original-ZIP SHA-256  fc79db33bac5ad525bd6aceb62eb465b365b3fa4dfc14a4548f65f4e6a9b7c71
+D1-ZIP SHA-256        598175b0f579bfd39a40130ffb9b314ba9543d616fce393acdf5bbfac7e7c9de
+
+Neu erzeugte Dateien   |   Vergleich   |   SHA-256 vor Normalisierung
+Espana100-B_Cu.gbr               OK   efcc3ec8bfc47790da86518c697daa7a1db419c3ab6a7128dee7d61bd91858c8
+Espana100-B_Mask.gbr             OK   06d40dd23eb9c3940a2be35734714290291bacfe857efc858159579aff39af4a
+Espana100-B_Silkscreen.gbr       OK   ed597a1887e4ded8de04347989d50f174cc68d55895c831dcf082ba7b66b1771
+Espana100-Edge_Cuts.gbr          OK   0551af586760690195fa43dc92d631b86287e571148de63f3553f5a54376494b
+Espana100-F_Cu.gbr               OK   7161a297bbdfe67dd375e1587aeb71b5aa04f3a26c2403cd2e73b9bbf091126e
+Espana100-F_Mask.gbr             OK   e2f06fb5c3bc0fa795546b15ee3eff86526d6614df1f8cd9f4fcdcd4f2faa0e7
+Espana100-F_Silkscreen.gbr       OK   c6c9bbf6501a05b3f88fcf7377864026fc8575fa54f02570469c974be18b8a8f
+Espana100-In1_Cu.gbr             OK   e50c3774e055a2b8d9efeb673a57b094c6a4c77e859fd9e1b5083e2eb402b5be
+Espana100-In2_Cu.gbr             OK   98fa907ca2fd339e66c203ec530bb9e4fa3ca2dcabf47d1e7d4c4b02dd2a40b1
+Espana100-NPTH.drl               OK   916a83369ae1e86f26666a56404b3755f637b28b1ca69c37b244d341e140b07f
+Espana100-PTH.drl                OK   ce18f413e584ea232a9872897d69ff308cbd5d76529811182a54cf78e663eb4c

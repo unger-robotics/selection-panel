@@ -1,0 +1,59 @@
+﻿Netz;Anzahl Pins;Anschlüsse
++5V;1;J2.1
+/BTN_MISO;3;J2.5, J3.7, U3.3
+/BTN_NEXT;3;J4.7, R23.2, U4.11
+/BTN_PS;5;J1.2, J3.6, J4.6, U3.9, U4.9
+/LED_MOSI;3;J2.4, J3.4, U1.14
+/LED_NEXT;2;J4.4, U2.9
+/LED_OE;6;J1.3, J3.5, J4.5, R21.2, U1.13, U2.13
+/LED_RCK;6;J1.1, J3.3, J4.3, R22.1, U1.12, U2.12
+/SCK;7;J2.6, J3.9, J4.9, U1.11, U2.11, U3.10, U4.10
+3V3;31;C1.2, C2.2, C3.2, C4.1, J2.3, J3.1, J4.1, R11.1, R12.1, R13.1, R14.1, R15.1, R16.1, R17.1, R18.1, R19.1, R20.1, R21.1, R23.1, U1.10, U1.16, U2.10, U2.16, U3.16, U4.4, U4.5, U4.6, U4.7, U4.13, U4.14, U4.16
+GND;36;C1.1, C2.1, C3.1, C4.2, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1, D10.1, J2.2, J3.2, J3.8, J3.10, J4.2, J4.8, J4.10, R22.2, SW1.2, SW2.2, SW3.2, SW4.2, SW5.2, SW6.2, SW7.2, SW8.2, SW9.2, SW10.2, U1.8, U2.8, U3.8, U4.8
+Net-(D1-A);2;D1.2, R1.2
+Net-(D2-A);2;D2.2, R2.2
+Net-(D3-A);2;D3.2, R3.2
+Net-(D4-A);2;D4.2, R4.2
+Net-(D5-A);2;D5.2, R5.2
+Net-(D6-A);2;D6.2, R6.2
+Net-(D7-A);2;D7.2, R7.2
+Net-(D8-A);2;D8.2, R8.2
+Net-(D9-A);2;D9.2, R9.2
+Net-(D10-A);2;D10.2, R10.2
+Net-(U1-QA);2;R1.1, U1.15
+Net-(U1-QB);2;R2.1, U1.1
+Net-(U1-QC);2;R3.1, U1.2
+Net-(U1-QD);2;R4.1, U1.3
+Net-(U1-QE);2;R5.1, U1.4
+Net-(U1-QF);2;R6.1, U1.5
+Net-(U1-QG);2;R7.1, U1.6
+Net-(U1-QH');2;U1.9, U2.14
+Net-(U1-QH);2;R8.1, U1.7
+Net-(U2-QA);2;R9.1, U2.15
+Net-(U2-QB);2;R10.1, U2.1
+Net-(U3-PI-1);3;R18.2, SW8.1, U3.7
+Net-(U3-PI-2);3;R17.2, SW7.1, U3.6
+Net-(U3-PI-3);3;R16.2, SW6.1, U3.5
+Net-(U3-PI-4);3;R15.2, SW5.1, U3.4
+Net-(U3-PI-5);3;R14.2, SW4.1, U3.13
+Net-(U3-PI-6);3;R13.2, SW3.1, U3.14
+Net-(U3-PI-7);3;R12.2, SW2.1, U3.15
+Net-(U3-PI-8);3;R11.2, SW1.1, U3.1
+Net-(U3-SERIN);2;U3.11, U4.3
+Net-(U4-PI-7);3;R20.2, SW10.1, U4.15
+Net-(U4-PI-8);3;R19.2, SW9.1, U4.1
+unconnected-(J1-D3-Pad4);1;J1.4
+unconnected-(J1-D4-Pad5);1;J1.5
+unconnected-(J1-D5-Pad6);1;J1.6
+unconnected-(J1-D6-Pad7);1;J1.7
+unconnected-(J2-D7-Pad7);1;J2.7
+unconnected-(U2-QC-Pad2);1;U2.2
+unconnected-(U2-QD-Pad3);1;U2.3
+unconnected-(U2-QE-Pad4);1;U2.4
+unconnected-(U2-QF-Pad5);1;U2.5
+unconnected-(U2-QG-Pad6);1;U2.6
+unconnected-(U2-QH-Pad7);1;U2.7
+unconnected-(U3-Q6-Pad2);1;U3.2
+unconnected-(U3-Q7-Pad12);1;U3.12
+unconnected-(U4-Q6-Pad2);1;U4.2
+unconnected-(U4-Q7-Pad12);1;U4.12
