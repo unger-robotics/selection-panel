@@ -48,7 +48,8 @@ selection-panel/
 ├── dashboard/      # Web-Frontend (index.html, static/)
 ├── doc/            # Dokumentation (md/, latex/, html/)
 ├── scripts/        # Hilfsskripte (Testmedien, Bild-/Audio-Konvertierung)
-└── hardwaretest/   # Hardware-Testphasen 1–7
+├── hardwaretest/   # Hardware-Testphasen 1–7
+└── stromlaufplan-leiterplatine/  # Schaltpläne und Platinen (KiCad 10)
 ```
 
 ## Hardware
@@ -269,6 +270,16 @@ Steht der Server noch auf 10 Medien, verwirft er die Taster 11 bis 100 mit der W
 | [firmware/docs/DEVELOPER.md](firmware/docs/DEVELOPER.md)                | Firmware-API, Timing            |
 | [firmware/docs/ALGORITHM.md](firmware/docs/ALGORITHM.md)                | Entprellung, Bit-Mapping        |
 | [hardwaretest/README.md](hardwaretest/README.md)                        | Hardware-Testphasen             |
+
+### Stromlaufpläne und Leiterplatten
+
+| Ordner | Inhalt |
+|--------|--------|
+| [Prototyp10](stromlaufplan-leiterplatine/Prototyp10/) | Lochraster-Prototyp Rev. 1.4 mit 10 Kanälen: Funktionsschaltplan, Schaltplan-PDF, Fotos mit Pin-1- und Sockelbelegung |
+| [Selection-Panel-F04](stromlaufplan-leiterplatine/Selection-Panel-F04/) | 20 Kanäle aus zwei Zehnermodulen und Kabel K1: KiCad-Projekt, Stromlauf- und Verbindungsplan, Stücklisten, Gerber-Daten, Prüfberichte |
+| [Espana100-E3](stromlaufplan-leiterplatine/Espana100-E3/) | 100 Kanäle auf einer vierlagigen Platine (Entwurf, keine Fertigungsfreigabe): KiCad-Projekt, Stromlaufplan, Layout, Maßzeichnungen, Prüfbericht, Fertigungsdaten |
+
+Die KiCad-Projekte sind mit KiCad 10 erstellt. Einstieg und Prüfstatus stehen jeweils in der README des Ordners.
 
 Die LaTeX-Quellen der PDF-Dokumentation liegen in [`doc/latex/`](doc/latex/) (Build mit `make`, XeLaTeX + latexmk).
 

@@ -45,9 +45,19 @@ selection-panel/
 │   └── html/           # Pandoc-HTML aus doc/md (_site/ generiert, nicht im Repo)
 ├── scripts/            # Hilfsskripte
 ├── hardwaretest/       # Hardware-Testphasen 1-7 → siehe hardwaretest/CLAUDE.md
+├── stromlaufplan-leiterplatine/  # Schaltpläne und Platinen (KiCad 10)
+│   ├── Prototyp10/           # Lochraster-Prototyp Rev. 1.4 (10 Kanäle)
+│   ├── Selection-Panel-F04/  # 20 Kanäle, zwei Zehnermodule + Kabel K1
+│   └── Espana100-E3/         # 100 Kanäle, vierlagige Platine, Entwurf
 ├── CHANGELOG.md        # Keep a Changelog, SemVer
 └── README.md
 ```
+
+### Stromlaufpläne und Leiterplatten
+
+- Jedes KiCad-Projekt (`Selection-Panel-F04/02-Modul/`, `Espana100-E3/`) hat eigene Symbol- und Footprint-Bibliotheken (`*.kicad_sym`, `*.pretty/`, `sym-lib-table`, `fp-lib-table`). Gleiche Footprints in beiden Projekten sind gewollt, nicht zusammenlegen.
+- Einstieg und Prüfstatus stehen in der `README.md` des jeweiligen Projekts. Die CSV-Verzeichnisse und Prüfberichte sind Momentaufnahmen. Neu erzeugen mit `python3 export_f04.py` (F04) bzw. `sh Test/pruefen.sh` (España 100), beides braucht KiCad 10 mit `kicad-cli`.
+- CSV-Dateien: UTF-8, Semikolon als Trennzeichen; IDs und Kennzeichen als Text behandeln (führende Nullen, `-J11:1`).
 
 ## Build-Befehle
 

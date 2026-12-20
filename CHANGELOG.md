@@ -32,6 +32,13 @@ PATCH - Bugfixes (rueckwaertskompatibel)
 
 ## [Unreleased]
 
+### Hinzugefügt
+
+- **Stromlaufpläne und Leiterplatten** in `stromlaufplan-leiterplatine/`:
+  - `Prototyp10/`: Lochraster-Prototyp Rev. 1.4 mit Funktionsschaltplan, Schaltplan-PDF und Fotos mit Pin-1- und Sockelbelegung
+  - `Selection-Panel-F04/`: 20 Kanäle aus zwei Zehnermodulen (M1, M2) mit Kabel K1; KiCad-10-Projekt, Stromlauf- und Verbindungsplan, Maßblatt, Stücklisten mit Reichelt-Import, Gerber-Archiv, Prüfberichte und Exportskript `export_f04.py`. LED-Vorwiderstände R1–R10 jetzt 330 Ω statt 3 kΩ.
+  - `Espana100-E3/`: vierlagige Platine für 100 Kanäle (Kontroll-LED und Stadt-LED je Kanal) mit KiCad-10-Projekt, Stromlaufplan, Layout, Maßzeichnungen, Verzeichnissen, Prüfprotokollen und Fertigungsdaten. Entwurf ohne Fertigungsfreigabe.
+
 ### Geändert
 
 - README: Hinweis, dass Firmware und Server zusammengehören und nicht zum gleichnamigen 10-Kanal-Panel in `embedded_projekt` (binäres Protokoll) passen; Skalierung auf 100 Taster als Liste der drei Stellen Firmware, Server und Medien
