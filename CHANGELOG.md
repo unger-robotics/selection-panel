@@ -34,6 +34,8 @@ PATCH - Bugfixes (rueckwaertskompatibel)
 
 ### Hinzugefügt
 
+- España 100 E3 – [Fertigungsarchiv und Prüfprotokoll](stromlaufplan-leiterplatine/Espana100-E3/06-Fertigung/README.md) für fünf unbestückte Platinen zur Selbstbestückung. Kostenlose technische Vorprüfung am 25.12.2026 angefragt. Keine Fertigungsfreigabe.
+
 - **Stromlaufpläne und Leiterplatten** in `stromlaufplan-leiterplatine/`:
   - `Prototyp10/`: Lochraster-Prototyp Rev. 1.4 mit Funktionsschaltplan, Schaltplan-PDF und Fotos mit Pin-1- und Sockelbelegung
   - `Selection-Panel-F04/`: 20 Kanäle aus zwei Zehnermodulen (M1, M2) mit Kabel K1; KiCad-10-Projekt, Stromlauf- und Verbindungsplan, Maßblatt, Stücklisten mit Reichelt-Import, Gerber-Archiv, Prüfberichte und Exportskript `export_f04.py`. LED-Vorwiderstände R1–R10 jetzt 330 Ω statt 3 kΩ.

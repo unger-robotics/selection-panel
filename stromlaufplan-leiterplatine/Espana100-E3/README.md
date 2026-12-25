@@ -1,8 +1,12 @@
 # España 100 · Bedienfeld und Spanienkarte
 
-**Hardware E3 · Dokumentation D1 · 20.12.2026 · KiCad 10.0.8**
+**Hardware E3 · CAD-Stand D1 · Dokumentation vom 25.12.2026 · KiCad 10.0.8**
 
 Die vierlagige Platine steuert 100 Paare aus Kontroll-LED und externer Stadt-LED. Für das Bedienfeld liegt ein gerouteter Entwurf vor. Die Karte wird über J11 bis J20 und die gemeinsame Rückleitung J3.3 verdrahtet.
+
+## Fertigungsstatus
+
+Für fünf unbestückte Platinen zur Selbstbestückung ist [E3.zip](06-Fertigung/E3.zip) der aktuelle Upload. Das [Prüfprotokoll](06-Fertigung/README.md) enthält Lagenfolge, Bohrdaten, lokale Warnungen und offene Punkte. Die kostenlose, unverbindliche Vorprüfung bei JLCPCB ist angefragt. Herstellerbericht und Freigabe stehen aus. Es wurde keine Bestellung ausgelöst.
 
 ## Projekt öffnen
 
@@ -22,7 +26,7 @@ Das gesamte Archiv entpacken und **Espana100.kicad_pro** öffnen. Hauptblatt, 14
 | [03-Mechanik](03-Mechanik) | Bemaßte Gesamtansichten in A3 und überlappende A4-Blätter, jeweils 1:1 |
 | [04-Verzeichnisse](04-Verzeichnisse) | Stücklisten, 117 Steckkontakte, 1 865 logische Pins, Kanalzuordnung, Padkoordinaten, [Normen und Datenblätter](04-Verzeichnisse/Quellen.md) |
 | [05-Pruefung](05-Pruefung) | KiCad-Protokolle, XML-Netzliste, Positions- und Geometrievergleich, E3-Randabstände und Testausgaben |
-| [06-Fertigung](06-Fertigung) | Neu exportiertes Gerber- und Bohrarchiv für ein Einzelboard. Stückliste (BOM) und Bestückungskoordinaten (CPL) der E3-Anfrage sind unverändert übernommen. |
+| [06-Fertigung](06-Fertigung) | E3.zip für JLCPCB und ursprünglicher D1-Export zum Vergleich. Stückliste (BOM) und Positionsliste (CPL) liegen separat. |
 | [Software](Software) | XIAO-Sketch, Zuordnung der Städte und Gruppengenerator aus E3 |
 | [Test](Test) | Elektrischer Sollvergleich und Simulation der Bedienlogik auf dem Rechner |
 

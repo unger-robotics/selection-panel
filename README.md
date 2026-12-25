@@ -277,7 +277,7 @@ Steht der Server noch auf 10 Medien, verwirft er die Taster 11 bis 100 mit der W
 |--------|--------|
 | [Prototyp10](stromlaufplan-leiterplatine/Prototyp10/) | Lochraster-Prototyp Rev. 1.4 mit 10 Kanälen: Funktionsschaltplan, Schaltplan-PDF, Fotos mit Pin-1- und Sockelbelegung |
 | [Selection-Panel-F04](stromlaufplan-leiterplatine/Selection-Panel-F04/) | 20 Kanäle aus zwei Zehnermodulen und Kabel K1: KiCad-Projekt, Stromlauf- und Verbindungsplan, Stücklisten, Gerber-Daten, Prüfberichte |
-| [Espana100-E3](stromlaufplan-leiterplatine/Espana100-E3/) | 100 Kanäle auf einer vierlagigen Platine (Entwurf, keine Fertigungsfreigabe): KiCad-Projekt, Stromlaufplan, Layout, Maßzeichnungen, Prüfbericht, Fertigungsdaten |
+| [Espana100-E3](stromlaufplan-leiterplatine/Espana100-E3/) | 100 Kanäle auf einer vierlagigen Platine. [E3.zip](stromlaufplan-leiterplatine/Espana100-E3/06-Fertigung/E3.zip) für die unbestückte Platine und [Prüfstatus vom 25.12.2026](stromlaufplan-leiterplatine/Espana100-E3/06-Fertigung/README.md). Herstellerfreigabe ausstehend. |
 
 Die KiCad-Projekte sind mit KiCad 10 erstellt. Einstieg und Prüfstatus stehen jeweils in der README des Ordners.
 
